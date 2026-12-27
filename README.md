@@ -1,7 +1,8 @@
 # Spamik
 
 Program do automatycznego usuwania spamu od znanych nadawców.
-*100% Claude Code Opus 5.6 - patrz PROMPT.md*
+
+> UWAGA: Program został stworzony w ramach eksperymentu w 100% przez Claude Code Opus 5.6 - patrz PROMPT.md. Ani jedna linia kodu ani tekstu pomocy nie została napisana przez człowieka.
 
 ## Opis
 
