@@ -1,0 +1,11 @@
+@* Root of the page. An error in the shell leaves help and dialogs working, and an error outside of them is caught by the outer boundary. *@
+
+<ReportingBoundary>
+    <ReportingBoundary>
+        <Shell />
+    </ReportingBoundary>
+    <ReportingBoundary>
+        <HelpWindow />
+    </ReportingBoundary>
+    <DialogHost />
+</ReportingBoundary>

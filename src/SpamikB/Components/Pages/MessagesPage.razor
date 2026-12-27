@@ -1,0 +1,75 @@
+@* Messages of one folder and the editor of rules that match the selected message. *@
+@inherits ViewComponent
+
+<DxGridLayout CssClass="page-layout" RowSpacing="0.5rem">
+    <Rows>
+        <DxGridLayoutRow Height="auto" />
+        <DxGridLayoutRow Height="minmax(0, 1fr)" />
+    </Rows>
+    <Columns>
+        <DxGridLayoutColumn Width="minmax(0, 1fr)" />
+    </Columns>
+    <Items>
+        <DxGridLayoutItem Row="0" Column="0">
+            <Template>
+                <PageHeader Title="@Messages.Title" Description="@Messages.Note">
+                    <Buttons>
+                        <CommandButton Text="@Strings.TrustSender" Icon="@Icons.Shield" Hint="@Strings.TrustSenderHint"
+                                       Command="Messages.TrustSenderCommand" />
+                        <ColumnsButton Table="() => table" />
+                    </Buttons>
+                </PageHeader>
+            </Template>
+        </DxGridLayoutItem>
+        <DxGridLayoutItem Row="1" Column="0">
+            <Template>
+                <RuleSplitter Editor="Messages.Editor">
+                    <Table @ref="table" LayoutName="Messages" Columns="Columns" Rows="rows" SearchPrompt="@Strings.SearchMessages"
+                           CurrentRow="Messages.CurrentRow" CurrentRowChanged="row => Messages.CurrentRow = (MessageRow?)row"
+                           ConfirmLeaving="@(Messages.Editor.HasChanges ? Messages.Editor.ConfirmDiscardAsync : null)" />
+                </RuleSplitter>
+            </Template>
+        </DxGridLayoutItem>
+    </Items>
+</DxGridLayout>
+
+@code {
+    private Table? table;
+    private IReadOnlyList<object> rows = [];
+
+    private static IReadOnlyList<TableColumn> Columns =>
+    [
+        new(nameof(MessageRow.RuleNumbers), Strings.ColumnRules, 70) { SortProperty = nameof(MessageRow.FirstRule) },
+        new(nameof(MessageRow.SenderName), Strings.FieldSenderName, 170),
+        new(nameof(MessageRow.SenderAddress), Strings.FieldSenderAddress, 210),
+        new(nameof(MessageRow.Subject), Strings.FieldSubject, 320),
+        new(nameof(MessageRow.ReceivedAt), Strings.ColumnReceivedAt, 130) { Format = "g", SortIndex = 0, IsDescending = true },
+        new(nameof(MessageRow.SpfDomain), Strings.FieldSpfDomain, 150),
+        new(nameof(MessageRow.SpfOutcome), Strings.ColumnSpfOutcome, 90) { IsVisible = false },
+        new(nameof(MessageRow.DkimDomain), Strings.FieldDkimDomain, 150),
+        new(nameof(MessageRow.DkimOutcome), Strings.ColumnDkimOutcome, 90) { IsVisible = false },
+        new(nameof(MessageRow.RecipientName), Strings.FieldRecipientName, 150),
+        new(nameof(MessageRow.RecipientAddress), Strings.FieldRecipientAddress, 190),
+    ];
+
+    [CascadingParameter]
+    private MessagesViewModel Messages { get; set; } = null!;
+
+    protected override void OnInitialized()
+    {
+        rows = [.. Messages.Rows];
+        Observe(Messages);
+        Observe(Messages.Editor);
+    }
+
+    protected override void OnSourceChanged(string? propertyName)
+    {
+        // The table gets all changes at once instead of a separate one for every message.
+        if (propertyName == nameof(MessagesViewModel.Rows))
+        {
+            rows = [.. Messages.Rows];
+        }
+
+        base.OnSourceChanged(propertyName);
+    }
+}

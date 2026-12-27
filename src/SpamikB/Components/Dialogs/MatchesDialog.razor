@@ -1,0 +1,56 @@
+@* Downloaded messages that match the edited rule. The user can move and resize the window. *@
+@inherits ViewComponent
+@inject BlazorDialogs Dialogs
+@inject IJSRuntime JavaScript
+
+@if (placement is not null)
+{
+    <DxPopup Visible="true" HeaderText="@Strings.MatchesTitle" CssClass="table-dialog"
+             PositionX="(int)placement.Left" PositionY="(int)placement.Top"
+             Width="@PagePlacement.ToPixels(placement.Width)" Height="@PagePlacement.ToPixels(placement.Height)"
+             MinWidth="31rem" MinHeight="16rem" MaxWidth="100vw" MaxHeight="100vh"
+             AllowDrag="true" AllowDragByHeaderOnly="true" AllowResize="true"
+             DragCompleted="OnMoved" ResizeCompleted="OnResized"
+             Closed="() => Dialogs.Close(Dialog, isAccepted: true)">
+        <BodyContentTemplate>
+            <Table Columns="Columns" Rows="Matches.Rows" LayoutName="Matches" />
+        </BodyContentTemplate>
+    </DxPopup>
+}
+
+@code {
+    /// <summary>The window is displayed when the size of the page is known.</summary>
+    private WindowPlacement? placement;
+
+    private static IReadOnlyList<TableColumn> Columns =>
+    [
+        new(nameof(MatchRow.Account), Strings.ColumnAccount, 120),
+        new(nameof(MatchRow.Folder), Strings.ColumnFolder, 80),
+        new(nameof(MatchRow.SenderName), Strings.FieldSenderName, 150),
+        new(nameof(MatchRow.SenderAddress), Strings.FieldSenderAddress, 190),
+        new(nameof(MatchRow.Subject), Strings.FieldSubject, 230),
+        new(nameof(MatchRow.ReceivedAt), Strings.ColumnReceivedAt, 130) { Format = "g", SortIndex = 0, IsDescending = true },
+    ];
+
+    [CascadingParameter]
+    private Dialog Dialog { get; set; } = null!;
+
+    [CascadingParameter]
+    private MatchesViewModel Matches { get; set; } = null!;
+
+    protected override async Task OnInitializedAsync() => placement = PagePlacement.Fit(
+        Matches.Settings.Current.MatchesWindow,
+        defaultSize: new(960, 480),
+        await PagePlacement.GetPageSizeAsync(JavaScript));
+
+    private void OnMoved(PopupDragCompletedEventArgs e) => Save(placement! with { Left = e.End.X, Top = e.End.Y });
+
+    private void OnResized(PopupResizeCompletedEventArgs e) =>
+        Save(placement! with { Width = e.Size.Width, Height = e.Size.Height });
+
+    private void Save(WindowPlacement changed)
+    {
+        placement = changed;
+        Matches.Settings.Update(settings => settings with { MatchesWindow = changed });
+    }
+}

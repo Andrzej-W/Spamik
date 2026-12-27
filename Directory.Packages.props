@@ -1,0 +1,35 @@
+<Project>
+
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <DevExpressVersion>26.2.3</DevExpressVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- All DevExpress packages must share one version. -->
+    <PackageVersion Include="DevExpress.Blazor" Version="$(DevExpressVersion)" />
+    <PackageVersion Include="DevExpress.Drawing" Version="$(DevExpressVersion)" />
+    <PackageVersion Include="DevExpress.Images" Version="$(DevExpressVersion)" />
+    <PackageVersion Include="DevExpress.Images.Blazor" Version="$(DevExpressVersion)" />
+    <PackageVersion Include="DevExpress.Mvvm" Version="$(DevExpressVersion)" />
+    <PackageVersion Include="DevExpress.Mvvm.CodeGenerators" Version="$(DevExpressVersion)" />
+    <PackageVersion Include="DevExpress.Wpf.Accordion" Version="$(DevExpressVersion)" />
+    <PackageVersion Include="DevExpress.Wpf.Core" Version="$(DevExpressVersion)" />
+    <PackageVersion Include="DevExpress.Wpf.Grid.Core" Version="$(DevExpressVersion)" />
+    <PackageVersion Include="DevExpress.Wpf.ThemesLW" Version="$(DevExpressVersion)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageVersion Include="MailKit" Version="5.2.0" />
+    <PackageVersion Include="Markdig" Version="1.8.0" />
+    <PackageVersion Include="Microsoft.AspNetCore.Components.WebView.WindowsForms" Version="11.0.20" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageVersion Include="bunit" Version="2.15.2" />
+    <PackageVersion Include="NUnit" Version="5.0.0" />
+    <PackageVersion Include="NUnit.Analyzers" Version="4.16.0" />
+    <PackageVersion Include="NUnit3TestAdapter" Version="6.4.0" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,51 @@
+@* Messages deleted by the application. *@
+@inherits ViewComponent
+
+<DxGridLayout CssClass="page-layout" RowSpacing="0.5rem">
+    <Rows>
+        <DxGridLayoutRow Height="auto" />
+        <DxGridLayoutRow Height="minmax(0, 1fr)" />
+    </Rows>
+    <Columns>
+        <DxGridLayoutColumn Width="minmax(0, 1fr)" />
+    </Columns>
+    <Items>
+        <DxGridLayoutItem Row="0" Column="0">
+            <Template>
+                <PageHeader Title="@Strings.NavHistory" Description="@Strings.HistoryDescription">
+                    <Buttons>
+                        <CommandButton Text="@Strings.ClearHistory" Icon="@Icons.ClearHistory" Command="History.ClearCommand" />
+                        <ColumnsButton Table="() => table" />
+                    </Buttons>
+                </PageHeader>
+            </Template>
+        </DxGridLayoutItem>
+        <DxGridLayoutItem Row="1" Column="0">
+            <Template>
+                <Table @ref="table" LayoutName="History" Columns="Columns" Rows="History.Rows" SearchPrompt="@Strings.SearchMessages" />
+            </Template>
+        </DxGridLayoutItem>
+    </Items>
+</DxGridLayout>
+
+@code {
+    private Table? table;
+
+    private static IReadOnlyList<TableColumn> Columns =>
+    [
+        new(nameof(HistoryRow.DeletedAt), Strings.ColumnDeletedAt, 130) { Format = "g", SortIndex = 0, IsDescending = true },
+        new(nameof(HistoryRow.RuleNumbers), Strings.ColumnRules, 70) { SortProperty = nameof(HistoryRow.FirstRule) },
+        new(nameof(HistoryRow.SenderName), Strings.FieldSenderName, 170),
+        new(nameof(HistoryRow.SenderAddress), Strings.FieldSenderAddress, 210),
+        new(nameof(HistoryRow.Subject), Strings.FieldSubject, 300),
+        new(nameof(HistoryRow.ReceivedAt), Strings.ColumnReceivedAt, 130) { Format = "g" },
+        new(nameof(HistoryRow.Account), Strings.ColumnAccount, 130),
+        new(nameof(HistoryRow.Folder), Strings.ColumnFolder, 90),
+        new(nameof(HistoryRow.Mode), Strings.ColumnDeletionMode, 110),
+    ];
+
+    [CascadingParameter]
+    private HistoryViewModel History { get; set; } = null!;
+
+    protected override void OnInitialized() => Observe(History);
+}

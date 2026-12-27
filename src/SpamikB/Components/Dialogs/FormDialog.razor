@@ -1,0 +1,52 @@
+@* Window with a form. The Enter key presses the default button and the Esc key closes the window. *@
+@inherits ViewComponent
+@inject BlazorDialogs Dialogs
+
+<DxPopup Visible="true" HeaderText="@Title" Width="@Width" MaxWidth="calc(100vw - 2rem)" MaxHeight="calc(100vh - 2rem)"
+         CloseOnOutsideClick="false" CloseOnEscape="true" Scrollable="true" CssClass="form-dialog"
+         Closed="() => Dialogs.Close(Dialog, isAccepted: false)">
+    <BodyContentTemplate>
+        <form @onsubmit="OnSubmit" autocomplete="off">
+            @ChildContent
+            <div class="bar form-buttons">
+                @ExtraButtons
+                <span class="bar-space"></span>
+                <CommandButton Text="@AcceptText" Command="AcceptCommand" IsDefault="true" IsPrimary="true" />
+                <DxButton Text="@Strings.Cancel" RenderStyle="ButtonRenderStyle.Secondary" RenderStyleMode="ButtonRenderStyleMode.Outline"
+                          Click="() => Dialogs.Close(Dialog, isAccepted: false)" />
+            </div>
+        </form>
+    </BodyContentTemplate>
+</DxPopup>
+
+@code {
+    [CascadingParameter]
+    private Dialog Dialog { get; set; } = null!;
+
+    [Parameter, EditorRequired]
+    public string Title { get; set; } = "";
+
+    [Parameter, EditorRequired]
+    public string Width { get; set; } = "";
+
+    [Parameter, EditorRequired]
+    public string AcceptText { get; set; } = "";
+
+    [Parameter, EditorRequired]
+    public ICommand AcceptCommand { get; set; } = null!;
+
+    /// <summary>Buttons displayed on the left side.</summary>
+    [Parameter]
+    public RenderFragment? ExtraButtons { get; set; }
+
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+
+    private void OnSubmit()
+    {
+        if (AcceptCommand.CanExecute(null))
+        {
+            AcceptCommand.Execute(null);
+        }
+    }
+}

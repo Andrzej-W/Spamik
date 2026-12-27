@@ -1,0 +1,45 @@
+@* Panel at the top of a page: the title with an optional description, buttons on the right and other elements below. *@
+
+<header class="panel page-header">
+    <DxGridLayout CssClass="page-title" ColumnSpacing="0.75rem">
+        <Rows>
+            <DxGridLayoutRow Height="auto" />
+        </Rows>
+        <Columns>
+            <DxGridLayoutColumn Width="minmax(0, 1fr)" />
+            <DxGridLayoutColumn Width="auto" />
+        </Columns>
+        <Items>
+            <DxGridLayoutItem Row="0" Column="0">
+                <Template>
+                    <h1>@Title</h1>
+                    @if (!string.IsNullOrEmpty(Description))
+                    {
+                        <p class="hint">@Description</p>
+                    }
+                </Template>
+            </DxGridLayoutItem>
+            <DxGridLayoutItem Row="0" Column="1">
+                <Template>
+                    <div class="buttons">@Buttons</div>
+                </Template>
+            </DxGridLayoutItem>
+        </Items>
+    </DxGridLayout>
+    @ChildContent
+</header>
+
+@code {
+    [Parameter, EditorRequired]
+    public string Title { get; set; } = "";
+
+    [Parameter]
+    public string? Description { get; set; }
+
+    [Parameter]
+    public RenderFragment? Buttons { get; set; }
+
+    /// <summary>Elements displayed below the title.</summary>
+    [Parameter]
+    public RenderFragment? ChildContent { get; set; }
+}

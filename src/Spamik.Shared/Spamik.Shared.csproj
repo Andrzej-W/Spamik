@@ -1,0 +1,62 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <!-- Only for the icon in the notification area. -->
+    <UseWindowsForms>true</UseWindowsForms>
+
+    <!-- CA2007: view models must continue on the user interface thread. -->
+    <NoWarn>$(NoWarn);CA2007</NoWarn>
+
+    <!-- Makes the class generated from the .resx file available to the compiler. -->
+    <CoreCompileDependsOn>PrepareResourceNames;ResGen;$(CoreCompileDependsOn)</CoreCompileDependsOn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The library only serves the applications in this solution, so its types stay internal. -->
+    <InternalsVisibleTo Include="Spamik" />
+    <InternalsVisibleTo Include="Spamik.Shared.Tests" />
+    <InternalsVisibleTo Include="Spamik.Tests" />
+    <InternalsVisibleTo Include="SpamikB" />
+    <InternalsVisibleTo Include="SpamikB.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- These namespaces contain classes with names that are also used here. -->
+    <Using Remove="System.Drawing" />
+    <Using Remove="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DevExpress.Drawing" />
+    <PackageReference Include="DevExpress.Mvvm" />
+    <PackageReference Include="DevExpress.Mvvm.CodeGenerators" PrivateAssets="all" />
+    <PackageReference Include="Markdig" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Spamik.Core\Spamik.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\*" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Both languages stay in this assembly. A culture in the name would move the Polish texts to a satellite assembly. -->
+    <EmbeddedResource Include="Help\*.md" WithCulture="false" LogicalName="Help.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- XAML can use only public classes. -->
+    <EmbeddedResource Update="Resources\Strings.resx">
+      <Generator>MSBuild:Compile</Generator>
+      <StronglyTypedFileName>$(IntermediateOutputPath)Strings.Designer.cs</StronglyTypedFileName>
+      <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+      <StronglyTypedNamespace>Spamik.Shared.Resources</StronglyTypedNamespace>
+      <StronglyTypedClassName>Strings</StronglyTypedClassName>
+      <PublicClass>true</PublicClass>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>

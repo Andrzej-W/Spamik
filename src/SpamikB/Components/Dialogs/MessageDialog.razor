@@ -1,0 +1,25 @@
+@* Question that can be answered with yes or no, or information about an error. *@
+@inherits ViewComponent
+@inject BlazorDialogs Dialogs
+
+<DxMessageBox Visible="true" Title="@AppIdentity.SpamikB.Name" CssClass="message"
+              Type="@(IsQuestion ? MessageBoxType.Confirmation : MessageBoxType.Alert)"
+              RenderStyle="@(IsQuestion ? MessageBoxRenderStyle.Primary : MessageBoxRenderStyle.Danger)"
+              OkButtonText="@(IsQuestion ? Strings.Yes : Strings.Close)" CancelButtonText="@Strings.No"
+              Closed="(bool isAccepted) => Dialogs.Close(Dialog, isAccepted)">
+    @Text
+</DxMessageBox>
+
+@code {
+    [CascadingParameter]
+    private Dialog Dialog { get; set; } = null!;
+
+    private bool IsQuestion => Dialog.Content is Question;
+
+    private string Text => Dialog.Content switch
+    {
+        Question question => question.Text,
+        ErrorMessage error => error.Text,
+        _ => "",
+    };
+}

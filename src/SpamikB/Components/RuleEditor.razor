@@ -1,0 +1,126 @@
+@* Editor of a single rule. *@
+@inherits ViewComponent
+
+@if (!Editor.IsOpen)
+{
+    <div class="nothing-selected hint">@Strings.NothingSelected</div>
+}
+else
+{
+    <DxGridLayout CssClass="rule-editor" RowSpacing="0.5rem">
+        <Rows>
+            <DxGridLayoutRow Height="auto" />
+            <DxGridLayoutRow Height="1fr" />
+            <DxGridLayoutRow Height="auto" />
+        </Rows>
+        <Columns>
+            <DxGridLayoutColumn Width="minmax(0, 1fr)" />
+        </Columns>
+        <Items>
+            <DxGridLayoutItem Row="0" Column="0">
+                <Template>
+                    <div class="bar">
+                        <h2>@Editor.Title</h2>
+                        @if (Editor.HasManyMatches)
+                        {
+                            <CommandButton Icon="@Icons.ChevronLeft" Hint="@Strings.PreviousRule" Command="Editor.ShowPreviousCommand" />
+                            <CommandButton Icon="@Icons.ChevronRight" Hint="@Strings.NextRule" Command="Editor.ShowNextCommand" />
+                        }
+                        <span class="bar-space"></span>
+                        @if (Editor.CanAddRule)
+                        {
+                            <CommandButton Text="@Strings.AnotherRule" Icon="@Icons.Add" Command="Editor.AddRuleCommand" />
+                        }
+                        <span title="@Strings.RuleEnabledHint">
+                            <DxCheckBox CheckType="CheckType.Switch" LabelPosition="LabelPosition.Left"
+                                        Checked="Editor.IsEnabled" CheckedChanged="(bool value) => Editor.IsEnabled = value">
+                                @(Editor.IsEnabled ? Strings.RuleEnabled : Strings.RuleDisabled)
+                            </DxCheckBox>
+                        </span>
+                    </div>
+                </Template>
+            </DxGridLayoutItem>
+            <DxGridLayoutItem Row="1" Column="0" CssClass="scrollable">
+                <Template>
+                    <div class="bar">
+                        <label for="@modeId">@Strings.RuleModeLabel</label>
+                        <DxComboBox InputId="@modeId" Data="RuleEditorViewModel.Modes" CssClass="mode"
+                                    ValueFieldName="@nameof(Option<>.Value)" TextFieldName="@nameof(Option<>.Text)"
+                                    Value="Editor.Mode" ValueChanged="(MatchMode value) => Editor.Mode = value" />
+                    </div>
+                    <DxGridLayout CssClass="conditions" ColumnSpacing="0.375rem" RowSpacing="0.375rem">
+                        <Rows>
+                            @foreach (var condition in Editor.Conditions)
+                            {
+                                <DxGridLayoutRow @key="condition" Height="auto" />
+                            }
+                        </Rows>
+                        <Columns>
+                            <DxGridLayoutColumn Width="minmax(6rem, 11.5rem)" />
+                            <DxGridLayoutColumn Width="minmax(6rem, 11.5rem)" />
+                            <DxGridLayoutColumn Width="minmax(6rem, 1fr)" />
+                            <DxGridLayoutColumn Width="auto" />
+                        </Columns>
+                        <Items>
+                            @foreach (var (row, condition) in Editor.Conditions.Index())
+                            {
+                                <DxGridLayoutItem @key="(condition, 0)" Row="row" Column="0">
+                                    <Template>
+                                        <DxComboBox Data="ConditionViewModel.Fields" aria-label="@Strings.ConditionField"
+                                                    ValueFieldName="@nameof(Option<>.Value)" TextFieldName="@nameof(Option<>.Text)"
+                                                    Value="condition.ComparedField"
+                                                    ValueChanged="(MailField value) => condition.ComparedField = value" />
+                                    </Template>
+                                </DxGridLayoutItem>
+                                <DxGridLayoutItem @key="(condition, 1)" Row="row" Column="1">
+                                    <Template>
+                                        <DxComboBox Data="ConditionViewModel.Operators" aria-label="@Strings.ConditionOperator"
+                                                    ValueFieldName="@nameof(Option<>.Value)" TextFieldName="@nameof(Option<>.Text)"
+                                                    Value="condition.MatchOperator"
+                                                    ValueChanged="(MatchOperator value) => condition.MatchOperator = value" />
+                                    </Template>
+                                </DxGridLayoutItem>
+                                <DxGridLayoutItem @key="(condition, 2)" Row="row" Column="2">
+                                    <Template>
+                                        <DxTextBox Text="@condition.Value" TextChanged="value => condition.Value = value"
+                                                   BindValueMode="BindValueMode.OnInput" NullText="@Strings.ValueRequired"
+                                                   aria-label="@Strings.ConditionValue" />
+                                    </Template>
+                                </DxGridLayoutItem>
+                                <DxGridLayoutItem @key="(condition, 3)" Row="row" Column="3">
+                                    <Template>
+                                        <CommandButton Icon="@Icons.Close" Hint="@Strings.RemoveCondition"
+                                                       Command="Editor.RemoveConditionCommand" Argument="condition" />
+                                    </Template>
+                                </DxGridLayoutItem>
+                            }
+                        </Items>
+                    </DxGridLayout>
+                    <CommandButton Text="@Strings.AddCondition" Icon="@Icons.Add" Command="Editor.AddConditionCommand" />
+                    <Note Text="@Editor.Notes" IsWarning="true" />
+                </Template>
+            </DxGridLayoutItem>
+            <DxGridLayoutItem Row="2" Column="0">
+                <Template>
+                    <div class="bar">
+                        <CommandButton Text="@Editor.SaveText" Icon="@Icons.Save" Command="Editor.SaveCommand" />
+                        <CommandButton Text="@Strings.DiscardChanges" Command="Editor.DiscardCommand" />
+                        <CommandButton Text="@Strings.DeleteRule" Icon="@Icons.Delete" Command="Editor.DeleteCommand" />
+                        <span class="bar-space"></span>
+                        <span role="status">@Editor.PreviewText</span>
+                        <CommandButton Text="@Strings.ShowMatches" Command="Editor.ShowMatchesCommand" />
+                    </div>
+                </Template>
+            </DxGridLayoutItem>
+        </Items>
+    </DxGridLayout>
+}
+
+@code {
+    private readonly string modeId = $"mode-{Guid.NewGuid():N}";
+
+    [CascadingParameter]
+    private RuleEditorViewModel Editor { get; set; } = null!;
+
+    protected override void OnInitialized() => Observe(Editor);
+}

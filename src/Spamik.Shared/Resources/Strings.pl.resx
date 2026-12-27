@@ -1,0 +1,710 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccountActive" xml:space="preserve">
+    <value>Sprawdzaj to konto</value>
+  </data>
+  <data name="AccountName" xml:space="preserve">
+    <value>Nazwa</value>
+  </data>
+  <data name="AccountNamePrompt" xml:space="preserve">
+    <value>Taka jak nazwa użytkownika</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Dodaj</value>
+  </data>
+  <data name="AddCondition" xml:space="preserve">
+    <value>Dodaj warunek</value>
+  </data>
+  <data name="AddRule" xml:space="preserve">
+    <value>Dodaj regułę</value>
+  </data>
+  <data name="AnalyzeInbox" xml:space="preserve">
+    <value>Stosuj reguły także do folderu Odebrane (bez podfolderów)</value>
+  </data>
+  <data name="And" xml:space="preserve">
+    <value>i</value>
+  </data>
+  <data name="AnotherRule" xml:space="preserve">
+    <value>Nowa reguła dla tej wiadomości</value>
+  </data>
+  <data name="AppPassword" xml:space="preserve">
+    <value>Hasło aplikacji</value>
+  </data>
+  <data name="Autostart" xml:space="preserve">
+    <value>Uruchamiaj automatycznie po zalogowaniu do Windows</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Zmień hasło…</value>
+  </data>
+  <data name="CheckAll" xml:space="preserve">
+    <value>Zastosuj reguły do wszystkich wiadomości</value>
+  </data>
+  <data name="CheckAllHint" xml:space="preserve">
+    <value>Pobiera nowe wiadomości i stosuje aktualne reguły do wszystkich pobranych wiadomości ze wszystkich aktywnych serwerów</value>
+  </data>
+  <data name="CheckInterval" xml:space="preserve">
+    <value>Sprawdzaj serwery pocztowe co</value>
+  </data>
+  <data name="CheckNow" xml:space="preserve">
+    <value>Sprawdź teraz</value>
+  </data>
+  <data name="CheckNowHint" xml:space="preserve">
+    <value>Pobiera nowe wiadomości i stosuje do nich reguły (F5)</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Trwa sprawdzanie serwerów pocztowych…</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Wyczyść historię</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zamknij</value>
+  </data>
+  <data name="ColumnAccount" xml:space="preserve">
+    <value>Serwer</value>
+  </data>
+  <data name="ColumnActive" xml:space="preserve">
+    <value>Aktywny</value>
+  </data>
+  <data name="ColumnAnalyzeInbox" xml:space="preserve">
+    <value>Sprawdza Odebrane</value>
+  </data>
+  <data name="ColumnConditions" xml:space="preserve">
+    <value>Warunki</value>
+  </data>
+  <data name="ColumnCreatedAt" xml:space="preserve">
+    <value>Utworzona</value>
+  </data>
+  <data name="ColumnDeletedAt" xml:space="preserve">
+    <value>Usunięto</value>
+  </data>
+  <data name="ColumnDeletionMode" xml:space="preserve">
+    <value>Sposób</value>
+  </data>
+  <data name="ColumnDkimOutcome" xml:space="preserve">
+    <value>Wynik DKIM</value>
+  </data>
+  <data name="ColumnEnabled" xml:space="preserve">
+    <value>Włączona</value>
+  </data>
+  <data name="ColumnFolder" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="ColumnLastMatch" xml:space="preserve">
+    <value>Ostatnie trafienie</value>
+  </data>
+  <data name="ColumnModifiedAt" xml:space="preserve">
+    <value>Zmieniona</value>
+  </data>
+  <data name="ColumnMonth" xml:space="preserve">
+    <value>30 dni</value>
+  </data>
+  <data name="ColumnNumber" xml:space="preserve">
+    <value>Nr</value>
+  </data>
+  <data name="ColumnQuarter" xml:space="preserve">
+    <value>90 dni</value>
+  </data>
+  <data name="ColumnReceivedAt" xml:space="preserve">
+    <value>Odebrano</value>
+  </data>
+  <data name="ColumnRules" xml:space="preserve">
+    <value>Reguły</value>
+  </data>
+  <data name="ColumnServer" xml:space="preserve">
+    <value>Serwer pocztowy</value>
+  </data>
+  <data name="ColumnSpfOutcome" xml:space="preserve">
+    <value>Wynik SPF</value>
+  </data>
+  <data name="ColumnStatus" xml:space="preserve">
+    <value>Stan</value>
+  </data>
+  <data name="ColumnUnused" xml:space="preserve">
+    <value>Nieużywana</value>
+  </data>
+  <data name="ColumnWeek" xml:space="preserve">
+    <value>7 dni</value>
+  </data>
+  <data name="Columns" xml:space="preserve">
+    <value>Kolumny…</value>
+  </data>
+  <data name="ConditionField" xml:space="preserve">
+    <value>Porównywana kolumna</value>
+  </data>
+  <data name="ConditionOperator" xml:space="preserve">
+    <value>Sposób porównania</value>
+  </data>
+  <data name="ConditionValue" xml:space="preserve">
+    <value>Porównywany tekst</value>
+  </data>
+  <data name="ConfirmCheckAllPermanent" xml:space="preserve">
+    <value>Wszystkie pobrane wiadomości pasujące do włączonych reguł zostaną trwale usunięte. Nie będzie można ich odzyskać.
+
+Czy chcesz kontynuować?</value>
+  </data>
+  <data name="ConfirmCheckAllTrash" xml:space="preserve">
+    <value>Wszystkie pobrane wiadomości pasujące do włączonych reguł zostaną przeniesione do kosza.
+
+Czy chcesz kontynuować?</value>
+  </data>
+  <data name="ConfirmClearHistory" xml:space="preserve">
+    <value>Czy wyczyścić listę usuniętych wiadomości? Wiadomości na serwerach pocztowych nie zmienią się.</value>
+  </data>
+  <data name="ConfirmDeleteAccount" xml:space="preserve">
+    <value>Czy usunąć serwer „{0}” razem z pobranymi z niego wiadomościami? Wiadomości na serwerze pocztowym nie zmienią się.</value>
+  </data>
+  <data name="ConfirmDeleteRule" xml:space="preserve">
+    <value>Czy usunąć regułę {0} razem z jej statystykami?</value>
+  </data>
+  <data name="ConfirmDeleteUnusedRules" xml:space="preserve">
+    <value>Reguły bez żadnego trafienia przez 90 dni: {0} (numery: {1}).
+
+Czy je usunąć?</value>
+  </data>
+  <data name="ConfirmDiscardRule" xml:space="preserve">
+    <value>Zmiany w regule nie zostały zapisane.
+
+Czy z nich zrezygnować?</value>
+  </data>
+  <data name="ConfirmDiscardRuleForMessage" xml:space="preserve">
+    <value>Nie skończono definiować reguły dla zaznaczonej wiadomości.
+
+Czy zrezygnować z tej reguły i przejść dalej?</value>
+  </data>
+  <data name="ConfirmPermanentDeletion" xml:space="preserve">
+    <value>Wiadomości pasujące do reguł będą usuwane z pominięciem kosza. Nie będzie można ich odzyskać, także gdy reguła okaże się błędna.
+
+Czy wybrać ten sposób?</value>
+  </data>
+  <data name="ConfirmRestart" xml:space="preserve">
+    <value>Język zmieni się po ponownym uruchomieniu programu.
+
+Czy uruchomić go ponownie teraz?</value>
+  </data>
+  <data name="ConfirmTrustSender" xml:space="preserve">
+    <value>Żadna reguła nie będzie obejmować wiadomości od {0}.
+
+Czy dodać ten adres do zaufanych nadawców?</value>
+  </data>
+  <data name="Connecting" xml:space="preserve">
+    <value>Łączenie z serwerem pocztowym…</value>
+  </data>
+  <data name="CurrentPassword" xml:space="preserve">
+    <value>Obecne hasło</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Usuń</value>
+  </data>
+  <data name="DeletePermanently" xml:space="preserve">
+    <value>Usuwaj z pominięciem kosza</value>
+  </data>
+  <data name="DeleteRule" xml:space="preserve">
+    <value>Usuń regułę</value>
+  </data>
+  <data name="DeleteSpam" xml:space="preserve">
+    <value>Usuwaj wiadomości pasujące do reguł</value>
+  </data>
+  <data name="DeleteSpamHint" xml:space="preserve">
+    <value>Gdy ta opcja jest wyłączona, wiadomości pozostają na serwerach, a program tylko liczy trafienia każdej reguły.</value>
+  </data>
+  <data name="DeleteToTrash" xml:space="preserve">
+    <value>Przenoś do kosza</value>
+  </data>
+  <data name="DeleteUnusedRules" xml:space="preserve">
+    <value>Usuń nieużywane</value>
+  </data>
+  <data name="DeleteUnusedRulesHint" xml:space="preserve">
+    <value>Usuwa reguły bez żadnego trafienia przez 90 dni</value>
+  </data>
+  <data name="DeletedPermanently" xml:space="preserve">
+    <value>Trwale</value>
+  </data>
+  <data name="DeletedToTrash" xml:space="preserve">
+    <value>Do kosza</value>
+  </data>
+  <data name="DetectedAutomatically" xml:space="preserve">
+    <value>Wykrywany automatycznie</value>
+  </data>
+  <data name="DiscardChanges" xml:space="preserve">
+    <value>Odrzuć zmiany</value>
+  </data>
+  <data name="DisplayFailed" xml:space="preserve">
+    <value>Nie można wyświetlić tej części okna.</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edytuj</value>
+  </data>
+  <data name="EditAccount" xml:space="preserve">
+    <value>Edycja serwera pocztowego</value>
+  </data>
+  <data name="Encryption" xml:space="preserve">
+    <value>Szyfrowanie</value>
+  </data>
+  <data name="EnterPassword" xml:space="preserve">
+    <value>Podaj hasło…</value>
+  </data>
+  <data name="ErrorAuthentication" xml:space="preserve">
+    <value>Serwer odrzucił nazwę użytkownika lub hasło.</value>
+  </data>
+  <data name="ErrorCertificate" xml:space="preserve">
+    <value>Certyfikat serwera nie jest zaufany.</value>
+  </data>
+  <data name="ErrorConnection" xml:space="preserve">
+    <value>Nie można połączyć się z serwerem.</value>
+  </data>
+  <data name="ErrorDeletion" xml:space="preserve">
+    <value>Serwer odmówił usunięcia wiadomości.</value>
+  </data>
+  <data name="ErrorEncryptionRequired" xml:space="preserve">
+    <value>Połączenie bez szyfrowania jest dozwolone tylko z tym komputerem.</value>
+  </data>
+  <data name="ErrorPasswordMissing" xml:space="preserve">
+    <value>Brakuje hasła. Podaj je w edycji serwera.</value>
+  </data>
+  <data name="ErrorSpamFolderNotFound" xml:space="preserve">
+    <value>Nie znaleziono folderu ze spamem. Wskaż go w edycji serwera.</value>
+  </data>
+  <data name="ErrorTrashFolderNotFound" xml:space="preserve">
+    <value>Nie znaleziono kosza. Wskaż go w edycji serwera.</value>
+  </data>
+  <data name="ErrorUnexpected" xml:space="preserve">
+    <value>Wystąpił nieoczekiwany błąd. Szczegóły są w dzienniku.</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Zamknij</value>
+  </data>
+  <data name="FieldDkimDomain" xml:space="preserve">
+    <value>Domena DKIM</value>
+  </data>
+  <data name="FieldRecipientAddress" xml:space="preserve">
+    <value>Adres adresata</value>
+  </data>
+  <data name="FieldRecipientName" xml:space="preserve">
+    <value>Nazwa adresata</value>
+  </data>
+  <data name="FieldSenderAddress" xml:space="preserve">
+    <value>Adres nadawcy</value>
+  </data>
+  <data name="FieldSenderName" xml:space="preserve">
+    <value>Nazwa nadawcy</value>
+  </data>
+  <data name="FieldSpfDomain" xml:space="preserve">
+    <value>Domena SPF</value>
+  </data>
+  <data name="FieldSubject" xml:space="preserve">
+    <value>Tytuł</value>
+  </data>
+  <data name="FolderInbox" xml:space="preserve">
+    <value>Odebrane</value>
+  </data>
+  <data name="FolderSpam" xml:space="preserve">
+    <value>Spam</value>
+  </data>
+  <data name="ForgottenPassword" xml:space="preserve">
+    <value>Nie pamiętam hasła…</value>
+  </data>
+  <data name="Help" xml:space="preserve">
+    <value>Pomoc</value>
+  </data>
+  <data name="HelpHint" xml:space="preserve">
+    <value>Wyświetla pomoc dla bieżącego widoku (F1)</value>
+  </data>
+  <data name="HistoryDescription" xml:space="preserve">
+    <value>Wiadomości usunięte przez program w ostatnich 90 dniach</value>
+  </data>
+  <data name="Host" xml:space="preserve">
+    <value>Adres serwera i port</value>
+  </data>
+  <data name="HostRequired" xml:space="preserve">
+    <value>Podaj adres serwera.</value>
+  </data>
+  <data name="InterfaceLanguage" xml:space="preserve">
+    <value>Język</value>
+  </data>
+  <data name="InterfaceTheme" xml:space="preserve">
+    <value>Motyw</value>
+  </data>
+  <data name="LanguageOfWindows" xml:space="preserve">
+    <value>Taki jak w Windows</value>
+  </data>
+  <data name="LastCheck" xml:space="preserve">
+    <value>Ostatnie sprawdzenie: {0:g}. Nowe wiadomości: {1}, pasujące do reguł: {2}, usunięte: {3}</value>
+  </data>
+  <data name="MatchesTitle" xml:space="preserve">
+    <value>Wiadomości pasujące do reguły</value>
+  </data>
+  <data name="MatchingMessages" xml:space="preserve">
+    <value>Pasujące pobrane wiadomości: {0}</value>
+  </data>
+  <data name="MessageAge" xml:space="preserve">
+    <value>Pobieraj wiadomości z ostatnich dni (1–30)</value>
+  </data>
+  <data name="Minutes" xml:space="preserve">
+    <value>{0} min</value>
+  </data>
+  <data name="ModeAll" xml:space="preserve">
+    <value>wszystkie warunki</value>
+  </data>
+  <data name="ModeAny" xml:space="preserve">
+    <value>dowolny z warunków</value>
+  </data>
+  <data name="ModePermanent" xml:space="preserve">
+    <value>Spam jest trwale usuwany</value>
+  </data>
+  <data name="ModeStatistics" xml:space="preserve">
+    <value>Tylko zliczanie trafień, nic nie jest usuwane</value>
+  </data>
+  <data name="ModeTrash" xml:space="preserve">
+    <value>Spam jest przenoszony do kosza</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>W dół</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>W górę</value>
+  </data>
+  <data name="NavAccounts" xml:space="preserve">
+    <value>Serwery pocztowe</value>
+  </data>
+  <data name="NavHistory" xml:space="preserve">
+    <value>Usunięte wiadomości</value>
+  </data>
+  <data name="NavRules" xml:space="preserve">
+    <value>Reguły</value>
+  </data>
+  <data name="NavSettings" xml:space="preserve">
+    <value>Ustawienia</value>
+  </data>
+  <data name="NavTrustedSenders" xml:space="preserve">
+    <value>Zaufani nadawcy</value>
+  </data>
+  <data name="NewAccount" xml:space="preserve">
+    <value>Nowy serwer pocztowy</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>Nowe hasło</value>
+  </data>
+  <data name="NewRule" xml:space="preserve">
+    <value>Nowa reguła</value>
+  </data>
+  <data name="NextRule" xml:space="preserve">
+    <value>Następna reguła pasująca do tej wiadomości</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="NoAccounts" xml:space="preserve">
+    <value>Brak serwerów pocztowych</value>
+  </data>
+  <data name="NoAccountsDescription" xml:space="preserve">
+    <value>Nie ma jeszcze żadnego serwera pocztowego. Dodaj pierwszy, aby rozpocząć sprawdzanie poczty.</value>
+  </data>
+  <data name="NotCheckedYet" xml:space="preserve">
+    <value>Jeszcze nie sprawdzano</value>
+  </data>
+  <data name="NoteAccountInactive" xml:space="preserve">
+    <value>Ten serwer jest nieaktywny, więc jego wiadomości nie są pobierane.</value>
+  </data>
+  <data name="NoteFolderNotAnalyzed" xml:space="preserve">
+    <value>Reguły nie są stosowane do tego folderu. Możesz to zmienić w edycji serwera.</value>
+  </data>
+  <data name="NoteGmailPassword" xml:space="preserve">
+    <value>Gmail nie przyjmuje tu zwykłego hasła. Utwórz hasło aplikacji na swoim koncie Google. Wymaga to włączonej weryfikacji dwuetapowej.</value>
+  </data>
+  <data name="NoteICloudPassword" xml:space="preserve">
+    <value>iCloud nie przyjmuje tu zwykłego hasła. Utwórz hasło dla aplikacji na swoim koncie Apple.</value>
+  </data>
+  <data name="NoteNoMatch" xml:space="preserve">
+    <value>Zaznaczona wiadomość nie spełnia tych warunków.</value>
+  </data>
+  <data name="NoteTrustedSender" xml:space="preserve">
+    <value>Nadawca tej wiadomości jest zaufany, więc nie obejmuje jej żadna reguła.</value>
+  </data>
+  <data name="NothingSelected" xml:space="preserve">
+    <value>Zaznacz wiersz w tabeli, aby zdefiniować lub zmienić regułę.</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Otwórz</value>
+  </data>
+  <data name="OpenAppPasswordPage" xml:space="preserve">
+    <value>Otwórz stronę z hasłami aplikacji</value>
+  </data>
+  <data name="OpenDownloadPage" xml:space="preserve">
+    <value>Otwórz stronę pobierania</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>Otwórz folder</value>
+  </data>
+  <data name="OperatorContains" xml:space="preserve">
+    <value>zawiera</value>
+  </data>
+  <data name="OperatorEndsWith" xml:space="preserve">
+    <value>kończy się na</value>
+  </data>
+  <data name="OperatorExact" xml:space="preserve">
+    <value>jest równe</value>
+  </data>
+  <data name="OperatorStartsWith" xml:space="preserve">
+    <value>zaczyna się od</value>
+  </data>
+  <data name="Or" xml:space="preserve">
+    <value>lub</value>
+  </data>
+  <data name="OutcomeError" xml:space="preserve">
+    <value>błąd</value>
+  </data>
+  <data name="OutcomeFail" xml:space="preserve">
+    <value>niezgodny</value>
+  </data>
+  <data name="OutcomeNeutral" xml:space="preserve">
+    <value>neutralny</value>
+  </data>
+  <data name="OutcomeNone" xml:space="preserve">
+    <value>brak</value>
+  </data>
+  <data name="OutcomePass" xml:space="preserve">
+    <value>zgodny</value>
+  </data>
+  <data name="OutcomeSoftFail" xml:space="preserve">
+    <value>raczej niezgodny</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Hasło</value>
+  </data>
+  <data name="PasswordChangeDescription" xml:space="preserve">
+    <value>Nowe hasło będzie chronić te same dane. Nic nie zostanie usunięte.</value>
+  </data>
+  <data name="PasswordChangeTitle" xml:space="preserve">
+    <value>Zmiana hasła</value>
+  </data>
+  <data name="PasswordCreateDescription" xml:space="preserve">
+    <value>Tym hasłem zostaną zaszyfrowane hasła do poczty i dane pobranych wiadomości. Windows zapamięta je dla Twojego konta. Będzie potrzebne po przeniesieniu danych na inny komputer lub ponownej instalacji Windows.</value>
+  </data>
+  <data name="PasswordCreateTitle" xml:space="preserve">
+    <value>Ustaw hasło</value>
+  </data>
+  <data name="PasswordIncorrect" xml:space="preserve">
+    <value>Hasło jest nieprawidłowe.</value>
+  </data>
+  <data name="PasswordLocked" xml:space="preserve">
+    <value>Dane są zablokowane. Podaj hasło, aby je odblokować.</value>
+  </data>
+  <data name="PasswordNotSet" xml:space="preserve">
+    <value>Hasło zostanie ustawione przy dodawaniu pierwszego serwera.</value>
+  </data>
+  <data name="PasswordRequired" xml:space="preserve">
+    <value>Podaj hasło.</value>
+  </data>
+  <data name="PasswordResetDescription" xml:space="preserve">
+    <value>Użyj tego tylko wtedy, gdy nie możesz przypomnieć sobie hasła. Z tego komputera zostaną usunięte hasła do poczty, dane pobranych wiadomości i historia usuniętych wiadomości. Reguły i lista serwerów pozostaną, ale trzeba będzie ponownie podać hasła do serwerów.</value>
+  </data>
+  <data name="PasswordResetTitle" xml:space="preserve">
+    <value>Ustaw nowe hasło bez znajomości starego</value>
+  </data>
+  <data name="PasswordSet" xml:space="preserve">
+    <value>Hasło jest ustawione i zapamiętane przez Windows.</value>
+  </data>
+  <data name="PasswordTooShort" xml:space="preserve">
+    <value>Hasło musi mieć co najmniej {0} znaków.</value>
+  </data>
+  <data name="PasswordUnchanged" xml:space="preserve">
+    <value>Bez zmian</value>
+  </data>
+  <data name="PasswordUnlockDescription" xml:space="preserve">
+    <value>Windows nie może odblokować danych programu. Dzieje się tak na przykład po przeniesieniu danych na inny komputer. Podaj hasło ustawione w programie.</value>
+  </data>
+  <data name="PasswordUnlockTitle" xml:space="preserve">
+    <value>Odblokowanie danych</value>
+  </data>
+  <data name="PasswordsDiffer" xml:space="preserve">
+    <value>Podane hasła są różne.</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="PreviousRule" xml:space="preserve">
+    <value>Poprzednia reguła pasująca do tej wiadomości</value>
+  </data>
+  <data name="Provider" xml:space="preserve">
+    <value>Usługa</value>
+  </data>
+  <data name="ProviderImap" xml:space="preserve">
+    <value>Inna (IMAP)</value>
+  </data>
+  <data name="RemoveCondition" xml:space="preserve">
+    <value>Usuń warunek</value>
+  </data>
+  <data name="RepeatedPassword" xml:space="preserve">
+    <value>Powtórz nowe hasło</value>
+  </data>
+  <data name="RiskSharedDomain" xml:space="preserve">
+    <value>Ta reguła obejmuje całą domenę, z której korzysta wielu nadawców, więc może objąć także chciane wiadomości. Dodaj warunek z adresem nadawcy lub tytułem.</value>
+  </data>
+  <data name="RiskShortText" xml:space="preserve">
+    <value>Tekst jest bardzo krótki, więc reguła może objąć także chciane wiadomości.</value>
+  </data>
+  <data name="RuleDisabled" xml:space="preserve">
+    <value>Wyłączona</value>
+  </data>
+  <data name="RuleEnabled" xml:space="preserve">
+    <value>Włączona</value>
+  </data>
+  <data name="RuleEnabledHint" xml:space="preserve">
+    <value>Wyłączona reguła pozostaje na liście, ale nie jest stosowana</value>
+  </data>
+  <data name="RuleIncomplete" xml:space="preserve">
+    <value>Każdy warunek musi mieć podany tekst.</value>
+  </data>
+  <data name="RuleModeLabel" xml:space="preserve">
+    <value>Wiadomość jest spamem, gdy spełnia</value>
+  </data>
+  <data name="RuleTitle" xml:space="preserve">
+    <value>Reguła {0}</value>
+  </data>
+  <data name="RuleTitleWithPosition" xml:space="preserve">
+    <value>Reguła {0} ({1} z {2} pasujących do tej wiadomości)</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Zapisz</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>Zapisz zmiany</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>Nie udało się zapisać zmiany.
+
+{0}</value>
+  </data>
+  <data name="SearchMessages" xml:space="preserve">
+    <value>Szukaj w wiadomościach</value>
+  </data>
+  <data name="SearchRules" xml:space="preserve">
+    <value>Szukaj w regułach</value>
+  </data>
+  <data name="SectionChecking" xml:space="preserve">
+    <value>Sprawdzanie poczty</value>
+  </data>
+  <data name="SectionData" xml:space="preserve">
+    <value>Dane i wersja</value>
+  </data>
+  <data name="SectionDeletion" xml:space="preserve">
+    <value>Usuwanie spamu</value>
+  </data>
+  <data name="SectionGeneral" xml:space="preserve">
+    <value>Ogólne</value>
+  </data>
+  <data name="SectionSecurity" xml:space="preserve">
+    <value>Hasło chroniące dane</value>
+  </data>
+  <data name="SecurityNone" xml:space="preserve">
+    <value>Brak (tylko na tym komputerze)</value>
+  </data>
+  <data name="SecurityStartTls" xml:space="preserve">
+    <value>STARTTLS (zwykle port 143)</value>
+  </data>
+  <data name="SecurityTls" xml:space="preserve">
+    <value>TLS (zwykle port 993)</value>
+  </data>
+  <data name="SetPassword" xml:space="preserve">
+    <value>Ustaw hasło</value>
+  </data>
+  <data name="ShowMatches" xml:space="preserve">
+    <value>Pokaż…</value>
+  </data>
+  <data name="SpamFolder" xml:space="preserve">
+    <value>Folder ze spamem</value>
+  </data>
+  <data name="StatusChecked" xml:space="preserve">
+    <value>Sprawdzono {0:g}</value>
+  </data>
+  <data name="StatusInactive" xml:space="preserve">
+    <value>Nieaktywny</value>
+  </data>
+  <data name="StatusNotChecked" xml:space="preserve">
+    <value>Jeszcze nie sprawdzano</value>
+  </data>
+  <data name="TestConnection" xml:space="preserve">
+    <value>Sprawdź połączenie</value>
+  </data>
+  <data name="TestSucceeded" xml:space="preserve">
+    <value>Połączenie działa. Folder ze spamem: {0}. Kosz: {1}.</value>
+  </data>
+  <data name="TestWithoutFolder" xml:space="preserve">
+    <value>Połączenie działa, ale nie znaleziono folderu: {0}. Wybierz go z listy.</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Ciemny</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Jasny</value>
+  </data>
+  <data name="ThemeOfWindows" xml:space="preserve">
+    <value>Taki jak w Windows</value>
+  </data>
+  <data name="TrashFolder" xml:space="preserve">
+    <value>Kosz</value>
+  </data>
+  <data name="TrustSender" xml:space="preserve">
+    <value>Zaufaj nadawcy</value>
+  </data>
+  <data name="TrustSenderHint" xml:space="preserve">
+    <value>Chroni wiadomości z tego adresu przed wszystkimi regułami</value>
+  </data>
+  <data name="TrustedSenderPrompt" xml:space="preserve">
+    <value>anna@example.com lub example.com</value>
+  </data>
+  <data name="TrustedSendersDescription" xml:space="preserve">
+    <value>Żadna reguła nie obejmuje wiadomości z tych adresów i domen. Domena obejmuje także swoje poddomeny.</value>
+  </data>
+  <data name="TryAgain" xml:space="preserve">
+    <value>Spróbuj ponownie</value>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>Wystąpił nieoczekiwany błąd. Szczegóły są w dzienniku.
+
+{0}</value>
+  </data>
+  <data name="Unlock" xml:space="preserve">
+    <value>Odblokuj</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>Nazwa użytkownika</value>
+  </data>
+  <data name="UserNameRequired" xml:space="preserve">
+    <value>Podaj nazwę użytkownika.</value>
+  </data>
+  <data name="ValueRequired" xml:space="preserve">
+    <value>Podaj tekst</value>
+  </data>
+  <data name="VersionText" xml:space="preserve">
+    <value>Wersja {0}</value>
+  </data>
+  <data name="WarningLocked" xml:space="preserve">
+    <value>Dane są zablokowane, dlatego poczta nie jest sprawdzana.</value>
+  </data>
+  <data name="WebViewMissing" xml:space="preserve">
+    <value>Brakuje składnika Microsoft Edge WebView2 Runtime</value>
+  </data>
+  <data name="WebViewMissingHint" xml:space="preserve">
+    <value>Program potrzebuje tego bezpłatnego składnika, aby wyświetlić okno. Poczta jest sprawdzana także bez niego. Po zainstalowaniu składnika otwórz okno ponownie.</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Tak</value>
+  </data>
+</root>

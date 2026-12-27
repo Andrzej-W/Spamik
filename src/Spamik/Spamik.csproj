@@ -1,0 +1,62 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <!-- Only for the icon in the notification area. -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>Assets\Spamik.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <SatelliteResourceLanguages>en;pl</SatelliteResourceLanguages>
+
+    <!-- The rule is meant for Windows Forms. A WPF application sets the DPI mode in the manifest. -->
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+    <!-- CA1812: views are created in XAML. CA2007: view models must continue on the user interface thread. -->
+    <NoWarn>$(NoWarn);CA1812;CA2007</NoWarn>
+
+    <!--
+      Makes the classes generated from .resx files available to the compiler. The more general PrepareResources target
+      must not be used here: it also compiles XAML, which compiles the project again and never ends.
+    -->
+    <CoreCompileDependsOn>PrepareResourceNames;ResGen;$(CoreCompileDependsOn)</CoreCompileDependsOn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Spamik.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- These namespaces contain classes with the same names as WPF. -->
+    <Using Remove="System.Drawing" />
+    <Using Remove="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DevExpress.Images" />
+    <PackageReference Include="DevExpress.Wpf.Accordion" />
+    <PackageReference Include="DevExpress.Wpf.Core" />
+    <PackageReference Include="DevExpress.Wpf.Grid.Core" />
+    <PackageReference Include="DevExpress.Wpf.ThemesLW" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Spamik.Shared\Spamik.Shared.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\*.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Texts of DevExpress controls. The neutral file is empty, because the controls contain English texts. -->
+    <EmbeddedResource Update="Resources\DevExpressTexts.resx">
+      <Generator>MSBuild:Compile</Generator>
+      <StronglyTypedFileName>$(IntermediateOutputPath)DevExpressTexts.Designer.cs</StronglyTypedFileName>
+      <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+      <StronglyTypedNamespace>Spamik.Resources</StronglyTypedNamespace>
+      <StronglyTypedClassName>DevExpressTexts</StronglyTypedClassName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>

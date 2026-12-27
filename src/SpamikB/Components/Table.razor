@@ -1,0 +1,172 @@
+@* Table with the features common to the whole application: remembered layout of columns, search and one current row. *@
+@inherits ViewComponent
+@inject SettingsStore Settings
+
+<DxGrid @ref="grid" Data="Rows" CssClass="table" SizeMode="SizeMode.Small"
+        VirtualScrollingEnabled="true" ColumnResizeMode="GridColumnResizeMode.ColumnsContainer" TextWrapEnabled="false"
+        AllowSort="!IsPlain" AllowColumnReorder="true"
+        FilterMenuButtonDisplayMode="@(IsPlain ? GridFilterMenuButtonDisplayMode.Never : GridFilterMenuButtonDisplayMode.VisibleOnHover)"
+        FilterPanelDisplayMode="@(IsPlain ? GridFilterPanelDisplayMode.Never : GridFilterPanelDisplayMode.Auto)"
+        ShowSearchBox="@(SearchPrompt is not null)" SearchBoxNullText="@SearchPrompt"
+        HighlightRowOnHover="true" FocusedRowEnabled="true" FocusedRowChanged="OnFocusedRowChanged"
+        RowDoubleClick="() => RowOpened.InvokeAsync()"
+        AllowDragRows="RowMoved.HasDelegate" ItemsDropped="OnItemsDropped"
+        CustomSort="Compare" LayoutAutoSaving="SaveLayout">
+    <Columns>
+        @foreach (var column in displayedColumns)
+        {
+            <DxGridDataColumn @key="column.Name" FieldName="@column.Name" Caption="@column.Caption" Width="@($"{column.Width}px")" MinWidth="40"
+                              Visible="column.IsVisible" VisibleIndex="column.Position ?? -1"
+                              SortIndex="column.SortIndex ?? -1" SortOrder="column.SortOrder" DisplayFormat="@column.Format"
+                              SortMode="@(column.SortProperty is null ? GridColumnSortMode.Default : GridColumnSortMode.Custom)" />
+        }
+    </Columns>
+    <EmptyDataAreaTemplate>
+        <span class="hint">@EmptyText</span>
+    </EmptyDataAreaTemplate>
+</DxGrid>
+
+@code {
+    private IGrid? grid;
+    private IReadOnlyList<TableColumn> displayedColumns = [];
+    private IReadOnlyList<object>? displayedRows;
+    private object? focusedRow;
+    private bool mustRestoreFocus;
+    private bool isAsking;
+
+    [Parameter, EditorRequired]
+    public IReadOnlyList<object> Rows { get; set; } = [];
+
+    /// <summary>Columns with the default layout. They must not change later.</summary>
+    [Parameter, EditorRequired]
+    public IReadOnlyList<TableColumn> Columns { get; set; } = [];
+
+    /// <summary>Name under which the layout is saved.</summary>
+    [Parameter, EditorRequired]
+    public string LayoutName { get; set; } = "";
+
+    /// <summary>Text displayed in the empty search box, or <see langword="null"/> when the table has no search box.</summary>
+    [Parameter]
+    public string? SearchPrompt { get; set; }
+
+    /// <summary>Text displayed instead of rows.</summary>
+    [Parameter]
+    public string? EmptyText { get; set; }
+
+    /// <summary>The order of rows is important, so they cannot be sorted or filtered.</summary>
+    [Parameter]
+    public bool IsPlain { get; set; }
+
+    [Parameter]
+    public object? CurrentRow { get; set; }
+
+    [Parameter]
+    public EventCallback<object?> CurrentRowChanged { get; set; }
+
+    /// <summary>
+    /// Asks whether another row can become the current one. <see langword="null"/> means that there is nothing to ask about.
+    /// </summary>
+    [Parameter]
+    public Func<Task<bool>>? ConfirmLeaving { get; set; }
+
+    /// <summary>Occurs when the user double-clicks a row.</summary>
+    [Parameter]
+    public EventCallback RowOpened { get; set; }
+
+    /// <summary>Occurs when the user drags a row to another place. Without a handler rows cannot be dragged.</summary>
+    [Parameter]
+    public EventCallback<RowMove> RowMoved { get; set; }
+
+    private bool HasCurrentRow => CurrentRow is not null && Rows.Contains(CurrentRow);
+
+    /// <summary>Displays the list of columns under a button at the right edge of the page.</summary>
+    public void ShowColumnChooser(string buttonId) => grid!.ShowColumnChooser(
+        new DialogDisplayOptions($"#{buttonId}", HorizontalAlignment.Right, VerticalAlignment.Bottom));
+
+    protected override void OnInitialized() => displayedColumns = TableLayout.Restore(
+        Columns, Settings.Current.Tables.GetValueOrDefault(LayoutName));
+
+    protected override void OnParametersSet()
+    {
+        // After a change of data the table focuses the row at the same position, which can be another one.
+        // The application also selects rows by itself, for example after an account has been added.
+        if (displayedRows != Rows || !ReferenceEquals(focusedRow, CurrentRow))
+        {
+            displayedRows = Rows;
+            focusedRow = CurrentRow;
+            mustRestoreFocus = HasCurrentRow;
+        }
+    }
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (mustRestoreFocus)
+        {
+            await grid!.SetFocusedDataItemAsync(CurrentRow);
+            mustRestoreFocus = false;
+        }
+    }
+
+    private async Task OnFocusedRowChanged(GridFocusedRowChangedEventArgs e)
+    {
+        if (e.DataItem == CurrentRow || mustRestoreFocus)
+        {
+            return;
+        }
+
+        if (HasCurrentRow && (isAsking || e.DataItem is null))
+        {
+            await grid!.SetFocusedDataItemAsync(CurrentRow);
+            return;
+        }
+
+        var confirmation = ConfirmLeaving is null || !HasCurrentRow ? Task.FromResult(true) : ConfirmLeaving();
+        if (confirmation.IsCompletedSuccessfully)
+        {
+            // The table already focuses this row. Doing it again could take back the next press of an arrow key.
+            focusedRow = e.DataItem;
+        }
+        else
+        {
+            isAsking = true;
+            await grid!.SetFocusedDataItemAsync(CurrentRow);
+        }
+
+        try
+        {
+            if (await confirmation)
+            {
+                await CurrentRowChanged.InvokeAsync(e.DataItem);
+            }
+        }
+        finally
+        {
+            isAsking = false;
+        }
+    }
+
+    private Task OnItemsDropped(GridItemsDroppedEventArgs e) => RowMoved.InvokeAsync(
+        new RowMove(e.DroppedItems[0], e.TargetItem, e.DropPosition == GridItemDropPosition.After));
+
+    private void Compare(GridCustomSortEventArgs e)
+    {
+        var property = Columns.First(column => column.Name == e.FieldName).SortProperty!;
+        e.Result = Comparer<object>.Default.Compare(e.GetRow1Value(property), e.GetRow2Value(property));
+        e.Handled = true;
+    }
+
+    private Task SaveLayout(GridPersistentLayoutEventArgs e)
+    {
+        var layout = TableLayout.Read(Columns, e.Layout);
+        var saved = Settings.Current.Tables.GetValueOrDefault(LayoutName);
+        if (saved is null || !saved.SequenceEqual(layout))
+        {
+            Settings.Update(settings => settings with
+            {
+                Tables = new Dictionary<string, IReadOnlyList<ColumnLayout>>(settings.Tables) { [LayoutName] = layout },
+            });
+        }
+
+        return Task.CompletedTask;
+    }
+}

@@ -1,0 +1,3506 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CommonStringId.UriSecurityAccessExceptionMessage" xml:space="preserve">
+    <value>Odmowa dostępu. URI: {0}. Aby zarządzać ustawieniami dostępu, użyj klasy DevExpress.Security.Resources.{1}.</value>
+  </data>
+  <data name="CommonStringId.UriSecurityAccessExceptionMessageShort" xml:space="preserve">
+    <value>Odmowa dostępu. URI: {0}.</value>
+  </data>
+  <data name="CommonStringId.InvalidUriExceptionMessage" xml:space="preserve">
+    <value>Nie można wygenerować prawidłowego bezwzględnego identyfikatora URI z ciągu znaków URI: {0}.</value>
+  </data>
+  <data name="CommonStringId.ConnectionNotFoundInConfig_ExceptionMessage" xml:space="preserve">
+    <value>Nie można znaleźć następującego połączenia w pliku konfiguracji: {0}.</value>
+  </data>
+  <data name="FilteringLocalizerStringId.FromName" xml:space="preserve">
+    <value>Od</value>
+  </data>
+  <data name="FilteringLocalizerStringId.ToName" xml:space="preserve">
+    <value>Do</value>
+  </data>
+  <data name="FilteringLocalizerStringId.TrueName" xml:space="preserve">
+    <value>Prawda</value>
+  </data>
+  <data name="FilteringLocalizerStringId.FalseName" xml:space="preserve">
+    <value>Fałsz</value>
+  </data>
+  <data name="FilteringLocalizerStringId.DefaultName" xml:space="preserve">
+    <value>Domyślne</value>
+  </data>
+  <data name="FilteringLocalizerStringId.SelectAllName" xml:space="preserve">
+    <value>(Wszystkie)</value>
+  </data>
+  <data name="FilteringLocalizerStringId.NullName" xml:space="preserve">
+    <value>(Null)</value>
+  </data>
+  <data name="FilteringLocalizerStringId.EmptyName" xml:space="preserve">
+    <value>(Puste)</value>
+  </data>
+  <data name="FilteringLocalizerStringId.BlanksName" xml:space="preserve">
+    <value>(Puste)</value>
+  </data>
+  <data name="FilteringLocalizerStringId.NonBlanksName" xml:space="preserve">
+    <value>(Niepuste)</value>
+  </data>
+  <data name="FilteringLocalizerStringId.MenuSelectAllName" xml:space="preserve">
+    <value>Zaznaczyć wszystko</value>
+  </data>
+  <data name="FilteringLocalizerStringId.MenuClearSelectionName" xml:space="preserve">
+    <value>Wyczyść zaznaczenie</value>
+  </data>
+  <data name="FilteringLocalizerStringId.MenuInvertSelectionName" xml:space="preserve">
+    <value>Odwróć zaznaczenie</value>
+  </data>
+  <data name="FilteringLocalizerStringId.MenuResetFilter" xml:space="preserve">
+    <value>Zresetuj filtr</value>
+  </data>
+  <data name="FilteringLocalizerStringId.MenuResetAllFilters" xml:space="preserve">
+    <value>Zresetuj wszystkie filtry</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersNumericName" xml:space="preserve">
+    <value>Filtry liczb</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersNumericDescription" xml:space="preserve">
+    <value>Opis filtrów liczb</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersDateTimeName" xml:space="preserve">
+    <value>Filtry dat</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersDateTimeDescription" xml:space="preserve">
+    <value>Opis filtrów dat</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersDurationName" xml:space="preserve">
+    <value>Filtry</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersDurationDescription" xml:space="preserve">
+    <value>Opis filtrów</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersTimeName" xml:space="preserve">
+    <value>Filtry godzin</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersTimeDescription" xml:space="preserve">
+    <value>Opis filtrów godzin</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersTextName" xml:space="preserve">
+    <value>Filtry tekstu</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersTextDescription" xml:space="preserve">
+    <value>Opis filtrów tekstu</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersBooleanName" xml:space="preserve">
+    <value>Filtry</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersBooleanDescription" xml:space="preserve">
+    <value>Opis filtrów</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersEnumName" xml:space="preserve">
+    <value>Filtry</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFiltersEnumDescription" xml:space="preserve">
+    <value>Opis filtrów</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterCustomName" xml:space="preserve">
+    <value>Filtr niestandardowy</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterCustomDescription" xml:space="preserve">
+    <value>Dwa warunki połączone operatorem AND lub OR</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterUserName" xml:space="preserve">
+    <value>Wstępnie zdefiniowane filtry</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterUserDescription" xml:space="preserve">
+    <value>Wstępnie zdefiniowane filtry</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterConditionalName" xml:space="preserve">
+    <value>Filtry formatów warunkowych</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterConditionalDescription" xml:space="preserve">
+    <value>Filtry formatów warunkowych</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNoneName" xml:space="preserve">
+    <value>Wybór jednego</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNoneDescription" xml:space="preserve">
+    <value>Opis wyboru jednego</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterEqualsName" xml:space="preserve">
+    <value>Równa się</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterEqualsDescription" xml:space="preserve">
+    <value>Równa się wartości</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDoesNotEqualName" xml:space="preserve">
+    <value>Nie równa się</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDoesNotEqualDescription" xml:space="preserve">
+    <value>Nie równa się wartości</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterBetweenName" xml:space="preserve">
+    <value>Między</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterBetweenDescription" xml:space="preserve">
+    <value>Wartości w zakresie</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsNullName" xml:space="preserve">
+    <value>Jest null</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsNullDescription" xml:space="preserve">
+    <value>Jest puste</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsNotNullName" xml:space="preserve">
+    <value>Nie jest null</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsNotNullDescription" xml:space="preserve">
+    <value>Niepuste</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsBlankName" xml:space="preserve">
+    <value>Jest puste</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsBlankDescription" xml:space="preserve">
+    <value>Puste lub nieokreślone</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsNotBlankName" xml:space="preserve">
+    <value>Nie jest puste</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsNotBlankDescription" xml:space="preserve">
+    <value>Niepuste</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLikeName" xml:space="preserve">
+    <value>Pasuje do</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLikeDescription" xml:space="preserve">
+    <value>Pasuje do określonego wzorca</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNotLikeName" xml:space="preserve">
+    <value>Nie pasuje do</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNotLikeDescription" xml:space="preserve">
+    <value>Nie pasuje do określonego wzorca</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterGreaterThanName" xml:space="preserve">
+    <value>Większe niż</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterGreaterThanDescription" xml:space="preserve">
+    <value>Większe niż wartość</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterGreaterThanOrEqualToName" xml:space="preserve">
+    <value>Większe lub równe</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterGreaterThanOrEqualToDescription" xml:space="preserve">
+    <value>Większe niż wartość lub równe wartości</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLessThanName" xml:space="preserve">
+    <value>Mniejsze niż</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLessThanDescription" xml:space="preserve">
+    <value>Mniejsze niż wartość</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLessThanOrEqualToName" xml:space="preserve">
+    <value>Mniejsze lub równe</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLessThanOrEqualToDescription" xml:space="preserve">
+    <value>Mniejsze od wartości lub jej równe</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterTopNName" xml:space="preserve">
+    <value>Pierwsze N</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterTopNDescription" xml:space="preserve">
+    <value>Największe wartości</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterBottomNName" xml:space="preserve">
+    <value>N najmniejszych</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterBottomNDescription" xml:space="preserve">
+    <value>Najmniejsze wartości</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterSequenceQualifierItemsName" xml:space="preserve">
+    <value>Elementy</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterSequenceQualifierItemsDescription" xml:space="preserve">
+    <value>Opis elementów</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterSequenceQualifierPercentsName" xml:space="preserve">
+    <value>Procenty</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterSequenceQualifierPercentsDescription" xml:space="preserve">
+    <value>Opis procentów</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAboveAverageName" xml:space="preserve">
+    <value>Powyżej średniej</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAboveAverageDescription" xml:space="preserve">
+    <value>Wartości powyżej średniej</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterBelowAverageName" xml:space="preserve">
+    <value>Poniżej średniej</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterBelowAverageDescription" xml:space="preserve">
+    <value>Wartości poniżej średniej</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterInRangeName" xml:space="preserve">
+    <value>Wartości w zakresie</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterInRangeDescription" xml:space="preserve">
+    <value>Wartości w zakresie</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterInDateRangeName" xml:space="preserve">
+    <value>Daty w zakresie</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterInDateRangeDescription" xml:space="preserve">
+    <value>Daty w zakresie</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterBeginsWithName" xml:space="preserve">
+    <value>Zaczyna się od</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterBeginsWithDescription" xml:space="preserve">
+    <value>Zaczyna się od określonego tekstu</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterEndsWithName" xml:space="preserve">
+    <value>Kończy się na</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterEndsWithDescription" xml:space="preserve">
+    <value>Kończy się na określonym tekście</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDoesNotBeginWithName" xml:space="preserve">
+    <value>Nie zaczyna się od</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDoesNotBeginWithDescription" xml:space="preserve">
+    <value>Nie zaczyna się od określonego tekstu</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDoesNotEndWithName" xml:space="preserve">
+    <value>Nie kończy się na</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDoesNotEndWithDescription" xml:space="preserve">
+    <value>Nie kończy się na określonym tekście</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDoesNotBeginsWithName" xml:space="preserve">
+    <value>Nie zaczyna się od</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDoesNotBeginsWithDescription" xml:space="preserve">
+    <value>Nie zaczyna się od określonego tekstu</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDoesNotEndsWithName" xml:space="preserve">
+    <value>Nie kończy się na</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDoesNotEndsWithDescription" xml:space="preserve">
+    <value>Nie kończy się na określonym tekście</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterContainsName" xml:space="preserve">
+    <value>Zawiera</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterContainsDescription" xml:space="preserve">
+    <value>Zawiera określony tekst</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDoesNotContainName" xml:space="preserve">
+    <value>Nie zawiera</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDoesNotContainDescription" xml:space="preserve">
+    <value>Nie zawiera określonego tekstu</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsSameDayName" xml:space="preserve">
+    <value>Ten sam dzień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsSameDayDescription" xml:space="preserve">
+    <value>Ta sama data</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterBeforeName" xml:space="preserve">
+    <value>Przed</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterBeforeDescription" xml:space="preserve">
+    <value>Przed datą</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAfterName" xml:space="preserve">
+    <value>Po</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAfterDescription" xml:space="preserve">
+    <value>Po dacie</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterTomorrowName" xml:space="preserve">
+    <value>Jutro</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterTomorrowDescription" xml:space="preserve">
+    <value>Jutro</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterTodayName" xml:space="preserve">
+    <value>Dzisiaj</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterTodayDescription" xml:space="preserve">
+    <value>Dzisiaj</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterYesterdayName" xml:space="preserve">
+    <value>Wczoraj</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterYesterdayDescription" xml:space="preserve">
+    <value>Wczoraj</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNextWeekName" xml:space="preserve">
+    <value>Następny tydzień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNextWeekDescription" xml:space="preserve">
+    <value>Następny tydzień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterThisWeekName" xml:space="preserve">
+    <value>Ten tydzień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterThisWeekDescription" xml:space="preserve">
+    <value>W tym tygodniu</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLastWeekName" xml:space="preserve">
+    <value>Poprzedni tydzień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLastWeekDescription" xml:space="preserve">
+    <value>Poprzedni tydzień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNextMonthName" xml:space="preserve">
+    <value>Następny miesiąc</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNextMonthDescription" xml:space="preserve">
+    <value>Następny miesiąc</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterThisMonthName" xml:space="preserve">
+    <value>Ten miesiąc</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterThisMonthDescription" xml:space="preserve">
+    <value>W tym miesiącu</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLastMonthName" xml:space="preserve">
+    <value>Poprzedni miesiąc</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLastMonthDescription" xml:space="preserve">
+    <value>Poprzedni miesiąc</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNextQuarterName" xml:space="preserve">
+    <value>Następny kwartał</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNextQuarterDescription" xml:space="preserve">
+    <value>Następny kwartał</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterThisQuarterName" xml:space="preserve">
+    <value>Ten kwartał</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterThisQuarterDescription" xml:space="preserve">
+    <value>W tym kwartale</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLastQuarterName" xml:space="preserve">
+    <value>Poprzedni kwartał</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLastQuarterDescription" xml:space="preserve">
+    <value>Poprzedni kwartał</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNextYearName" xml:space="preserve">
+    <value>Następny rok</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNextYearDescription" xml:space="preserve">
+    <value>Następny rok</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterThisYearName" xml:space="preserve">
+    <value>Ten rok</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterThisYearDescription" xml:space="preserve">
+    <value>W tym roku</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLastYearName" xml:space="preserve">
+    <value>Poprzedni rok</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLastYearDescription" xml:space="preserve">
+    <value>Poprzedni rok</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterYearToDateName" xml:space="preserve">
+    <value>Od początku roku do dziś</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterYearToDateDescription" xml:space="preserve">
+    <value>Od początku roku do chwili obecnej</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAllDatesInThePeriodName" xml:space="preserve">
+    <value>Wszystkie daty w okresie</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAllDatesInThePeriodDescription" xml:space="preserve">
+    <value>Daty w zakresie</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterQuarter1Name" xml:space="preserve">
+    <value>Kwartał 1</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterQuarter1Description" xml:space="preserve">
+    <value>Pierwszy kwartał</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterQuarter2Name" xml:space="preserve">
+    <value>Kwartał 2</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterQuarter2Description" xml:space="preserve">
+    <value>Drugi kwartał</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterQuarter3Name" xml:space="preserve">
+    <value>Kwartał 3</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterQuarter3Description" xml:space="preserve">
+    <value>Trzeci kwartał</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterQuarter4Name" xml:space="preserve">
+    <value>Kwartał 4</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterQuarter4Description" xml:space="preserve">
+    <value>Czwarty kwartał</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterJanuaryName" xml:space="preserve">
+    <value>Styczeń</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterJanuaryDescription" xml:space="preserve">
+    <value>Styczeń</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterFebruaryName" xml:space="preserve">
+    <value>Luty</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterFebruaryDescription" xml:space="preserve">
+    <value>Luty</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterMarchName" xml:space="preserve">
+    <value>Marzec</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterMarchDescription" xml:space="preserve">
+    <value>Marzec</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAprilName" xml:space="preserve">
+    <value>Kwiecień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAprilDescription" xml:space="preserve">
+    <value>Kwiecień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterMayName" xml:space="preserve">
+    <value>Maj</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterMayDescription" xml:space="preserve">
+    <value>Maj</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterJuneName" xml:space="preserve">
+    <value>Czerwiec</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterJuneDescription" xml:space="preserve">
+    <value>Czerwiec</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterJulyName" xml:space="preserve">
+    <value>Lipiec</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterJulyDescription" xml:space="preserve">
+    <value>Lipiec</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAugustName" xml:space="preserve">
+    <value>Sierpień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAugustDescription" xml:space="preserve">
+    <value>Sierpień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterSeptemberName" xml:space="preserve">
+    <value>Wrzesień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterSeptemberDescription" xml:space="preserve">
+    <value>Wrzesień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterOctoberName" xml:space="preserve">
+    <value>Październik</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterOctoberDescription" xml:space="preserve">
+    <value>Październik</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNovemberName" xml:space="preserve">
+    <value>Listopad</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNovemberDescription" xml:space="preserve">
+    <value>Listopad</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDecemberName" xml:space="preserve">
+    <value>Grudzień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDecemberDescription" xml:space="preserve">
+    <value>Grudzień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDatePeriodsName" xml:space="preserve">
+    <value>Określone okresy kalendarzowe</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterDatePeriodsDescription" xml:space="preserve">
+    <value>Typowe zakresy dat</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterTimePeriodsName" xml:space="preserve">
+    <value>Określone przedziały czasu</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterTimePeriodsDescription" xml:space="preserve">
+    <value>Typowe przedziały czasu</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsSameTimeName" xml:space="preserve">
+    <value>Ta sama pora</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsSameTimeDescription" xml:space="preserve">
+    <value>Ta sama pora dnia (godzina i minuta)</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsSameHourName" xml:space="preserve">
+    <value>Ta sama godzina</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterIsSameHourDescription" xml:space="preserve">
+    <value>Ta sama godzina dnia</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterBeforeMiddayName" xml:space="preserve">
+    <value>Przed południem</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterBeforeMiddayDescription" xml:space="preserve">
+    <value>Dowolna godzina przed 12:00</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAfterMiddayName" xml:space="preserve">
+    <value>Po 12:00</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAfterMiddayDescription" xml:space="preserve">
+    <value>Dowolna godzina po 12:00</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLastHourName" xml:space="preserve">
+    <value>Poprzednia godzina</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLastHourDescription" xml:space="preserve">
+    <value>Dowolna pora w ciągu poprzedniej godziny</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterThisHourName" xml:space="preserve">
+    <value>Ta godzina</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterThisHourDescription" xml:space="preserve">
+    <value>Dowolny moment w bieżącej godzinie</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNextHourName" xml:space="preserve">
+    <value>Następna godzina</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNextHourDescription" xml:space="preserve">
+    <value>Dowolna pora w ciągu następnej godziny</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterMorningName" xml:space="preserve">
+    <value>Poranek</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterMorningDescription" xml:space="preserve">
+    <value>Dowolna pora między 6:00 a 12:00</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAfternoonName" xml:space="preserve">
+    <value>Popołudnie</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterAfternoonDescription" xml:space="preserve">
+    <value>Dowolna godzina między 12:00 a 18:00</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterEveningName" xml:space="preserve">
+    <value>Wieczór</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterEveningDescription" xml:space="preserve">
+    <value>Dowolna pora między 18:00 a 21:00</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNightName" xml:space="preserve">
+    <value>Noc</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterNightDescription" xml:space="preserve">
+    <value>Dowolna pora między 21:00 a 9:00</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterWorkTimeName" xml:space="preserve">
+    <value>Godziny pracy</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterWorkTimeDescription" xml:space="preserve">
+    <value>Dowolny moment w standardowych godzinach pracy (np. od 9:00 do 17:00)</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterFreeTimeName" xml:space="preserve">
+    <value>Poza godzinami pracy</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterFreeTimeDescription" xml:space="preserve">
+    <value>Dowolna pora poza standardowymi godzinami pracy (np. od 9:00 do 17:00)</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLunchTimeName" xml:space="preserve">
+    <value>Pora obiadowa</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFilterLunchTimeDescription" xml:space="preserve">
+    <value>Dowolna pora w typowych godzinach obiadowych (np. od 12:00 do 13:00)</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUINullValuePromptChooseOne" xml:space="preserve">
+    <value>Wybierz jedną...</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUINullValuePromptEnterADate" xml:space="preserve">
+    <value>Wprowadź datę...</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUINullValuePromptEnterADuration" xml:space="preserve">
+    <value>Wprowadź czas trwania...</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUINullValuePromptEnterATime" xml:space="preserve">
+    <value>Wprowadź godzinę...</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUINullValuePromptEnterAValue" xml:space="preserve">
+    <value>Wprowadź wartość...</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUINullValuePromptSelectADate" xml:space="preserve">
+    <value>Wybierz datę...</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUINullValuePromptSelectADuration" xml:space="preserve">
+    <value>Wybierz czas trwania...</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUINullValuePromptSelectATime" xml:space="preserve">
+    <value>Wybierz godzinę...</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUINullValuePromptSelectAValue" xml:space="preserve">
+    <value>Wybierz wartość...</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUINullValuePromptSearchControl" xml:space="preserve">
+    <value>Wprowadź tekst do wyszukania...</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIFirstLabel" xml:space="preserve">
+    <value>Pierwszy</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUISecondLabel" xml:space="preserve">
+    <value>Drugi</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.FilteringUITabValues" xml:space="preserve">
+    <value>Wartości</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.FilteringUITabGroups" xml:space="preserve">
+    <value>Grupy</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.FilteringUIClearFilter" xml:space="preserve">
+    <value>Wyczyść filtr</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.FilteringUIClose" xml:space="preserve">
+    <value>Zamknij</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.FilteringUISearchByYearCaption" xml:space="preserve">
+    <value>Rok</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.FilteringUISearchByMonthCaption" xml:space="preserve">
+    <value>Miesiąc</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.FilteringUISearchByDayCaption" xml:space="preserve">
+    <value>Dzień</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.FilteringUIMoreButtonCaption" xml:space="preserve">
+    <value>Więcej...</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.FilteringUIFewerButtonCaption" xml:space="preserve">
+    <value>Mniej...</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUIValueLabel" xml:space="preserve">
+    <value>Wartość</value>
+  </data>
+  <data name="FilterUIElementLocalizerStringId.CustomUITypeLabel" xml:space="preserve">
+    <value>Typ</value>
+  </data>
+  <data name="DialogsStringId.DragDrop_MoveTooltip" xml:space="preserve">
+    <value>Przenieś do</value>
+  </data>
+  <data name="DialogsStringId.DragDrop_LinkTooltip" xml:space="preserve">
+    <value>Utwórz skrót w</value>
+  </data>
+  <data name="DialogsStringId.DragDrop_CopyTooltip" xml:space="preserve">
+    <value>Skopiuj do</value>
+  </data>
+  <data name="DialogsStringId.PathError_Caption" xml:space="preserve">
+    <value>Eksplorator plików</value>
+  </data>
+  <data name="DialogsStringId.PathError_MessageFormatString" xml:space="preserve">
+    <value>System Windows nie może znaleźć '{0}'. Sprawdź pisownię i spróbuj ponownie.</value>
+  </data>
+  <data name="DialogsStringId.PathNotExistsMessage" xml:space="preserve">
+    <value>Ścieżka nie istnieje.
+Sprawdź ścieżkę i spróbuj ponownie.</value>
+  </data>
+  <data name="DialogsStringId.FileNotFoundMessage" xml:space="preserve">
+    <value>Nie znaleziono pliku.
+Sprawdź nazwę pliku i spróbuj ponownie.</value>
+  </data>
+  <data name="DialogsStringId.InvalidFileNameMessage" xml:space="preserve">
+    <value>Nazwa pliku jest nieprawidłowa.</value>
+  </data>
+  <data name="DialogsStringId.CancelButtonText" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="DialogsStringId.OkButtonText" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="DialogsStringId.MakeNewFolderButtonText" xml:space="preserve">
+    <value>Utwórz nowy folder</value>
+  </data>
+  <data name="DialogsStringId.OpenFileDialogOkButtonText" xml:space="preserve">
+    <value>Otworzyć</value>
+  </data>
+  <data name="DialogsStringId.SaveFileDialogOkButtonText" xml:space="preserve">
+    <value>Zapisz</value>
+  </data>
+  <data name="DialogsStringId.OpenFileDialogDefaultTitle" xml:space="preserve">
+    <value>Otworzyć</value>
+  </data>
+  <data name="DialogsStringId.SaveFileDialogDefaultTitle" xml:space="preserve">
+    <value>Zapisz jako</value>
+  </data>
+  <data name="DialogsStringId.FolderBrowserDialogDefaultTitle" xml:space="preserve">
+    <value>Przeglądanie w poszukiwaniu folderu</value>
+  </data>
+  <data name="DialogsStringId.NewStyleFolderBrowserFileNameLabelText" xml:space="preserve">
+    <value>Folder:</value>
+  </data>
+  <data name="DialogsStringId.OverwritePromptMessage" xml:space="preserve">
+    <value>{0} już istnieje.
+Czy chcesz go zastąpić?</value>
+  </data>
+  <data name="DialogsStringId.CreatePromptMessage" xml:space="preserve">
+    <value>{0} nie istnieje.
+Czy chcesz go utworzyć?</value>
+  </data>
+  <data name="DialogsStringId.InvalidFolderNameMessage" xml:space="preserve">
+    <value>Nazwa folderu jest nieprawidłowa.</value>
+  </data>
+  <data name="DialogsStringId.WideFolderBrowserInvalidFolderLocation" xml:space="preserve">
+    <value>Nie można otworzyć tej lokalizacji za pomocą tego programu.
+Spróbuj użyć innej lokalizacji.</value>
+  </data>
+  <data name="DialogsStringId.SaveFileDialogFolderWritePermissionMessage" xml:space="preserve">
+    <value>{0}
+Brak uprawnień do zapisywania w tej lokalizacji.
+Skontaktuj się z administratorem, aby uzyskać uprawnienia.
+
+Czy chcesz zamiast tego zapisać w folderze {1}?</value>
+  </data>
+  <data name="DialogsStringId.PromptMessagesCaption" xml:space="preserve">
+    <value>Potwierdzenie „Zapisz jako”</value>
+  </data>
+  <data name="DialogsStringId.FileIsReadOnlyMessage" xml:space="preserve">
+    <value>Ten plik jest tylko do odczytu.
+Spróbuj ponownie z inną nazwą pliku.</value>
+  </data>
+  <data name="DialogsStringId.MessageBoxCaption" xml:space="preserve">
+    <value>Błąd!</value>
+  </data>
+  <data name="DialogsStringId.DragDropConfirmationDialog_Move" xml:space="preserve">
+    <value>Czy na pewno chcesz przenieść "{0};" do "{1}"?</value>
+  </data>
+  <data name="DialogsStringId.DragDropConfirmationDialog_CreateLink" xml:space="preserve">
+    <value>Czy na pewno chcesz dodać skrót do "{0}" w folderze "{1}"?</value>
+  </data>
+  <data name="DialogsStringId.DragDropConfirmationDialog_Copy" xml:space="preserve">
+    <value>Czy na pewno chcesz skopiować "{0}" do "{1}"?</value>
+  </data>
+  <data name="DialogsStringId.ExtraLargeViewMode" xml:space="preserve">
+    <value>Bardzo duże ikony</value>
+  </data>
+  <data name="DialogsStringId.LargeViewMode" xml:space="preserve">
+    <value>Duże ikony</value>
+  </data>
+  <data name="DialogsStringId.MediumViewMode" xml:space="preserve">
+    <value>Średnie ikony</value>
+  </data>
+  <data name="DialogsStringId.SmallViewMode" xml:space="preserve">
+    <value>Małe ikony</value>
+  </data>
+  <data name="DialogsStringId.ListViewMode" xml:space="preserve">
+    <value>Lista</value>
+  </data>
+  <data name="DialogsStringId.DetailsViewMode" xml:space="preserve">
+    <value>Szczegóły</value>
+  </data>
+  <data name="DialogsStringId.TilesViewMode" xml:space="preserve">
+    <value>Kafelki</value>
+  </data>
+  <data name="DialogsStringId.ContentViewMode" xml:space="preserve">
+    <value>Zawartość</value>
+  </data>
+  <data name="DialogsStringId.FileNameLabelText" xml:space="preserve">
+    <value>Nazwa pliku:</value>
+  </data>
+  <data name="DialogsStringId.NewFolderButtonText" xml:space="preserve">
+    <value>Nowy folder</value>
+  </data>
+  <data name="DialogsStringId.NewFolderText" xml:space="preserve">
+    <value>Nowy folder</value>
+  </data>
+  <data name="DialogsStringId.DetailsView_NameColumnCaption" xml:space="preserve">
+    <value>Nazwa</value>
+  </data>
+  <data name="DialogsStringId.DetailsView_DateModifiedColumnCaption" xml:space="preserve">
+    <value>Data modyfikacji</value>
+  </data>
+  <data name="DialogsStringId.DetailsView_TypeColumnCaption" xml:space="preserve">
+    <value>Typ</value>
+  </data>
+  <data name="DialogsStringId.DetailsView_SizeColumnCaption" xml:space="preserve">
+    <value>Rozmiar</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuSelectCommandText" xml:space="preserve">
+    <value>Wy&amp;bierz</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuExpandCommandText" xml:space="preserve">
+    <value>R&amp;ozwiń</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuCollapseCommandText" xml:space="preserve">
+    <value>Z&amp;wiń</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuOpenCommandText" xml:space="preserve">
+    <value>&amp;Otwórz</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuOpenAsCommandText" xml:space="preserve">
+    <value>Otwórz za &amp;pomocą</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuOpenContainingCommandText" xml:space="preserve">
+    <value>Otwórz lokal&amp;izację folderu</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuCutCommandText" xml:space="preserve">
+    <value>Wy&amp;tnij</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuCopyCommandText" xml:space="preserve">
+    <value>&amp;Kopiuj</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuPasteCommandText" xml:space="preserve">
+    <value>&amp;Wklej</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuRenameCommandText" xml:space="preserve">
+    <value>Z&amp;mień nazwę</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuDeleteCommandText" xml:space="preserve">
+    <value>&amp;Usuń</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuEditCommandText" xml:space="preserve">
+    <value>&amp;Edytuj</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuPrintCommandText" xml:space="preserve">
+    <value>&amp;Drukuj</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuFormatCommandText" xml:space="preserve">
+    <value>Form&amp;atuj...</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuEjectCommandText" xml:space="preserve">
+    <value>Wy&amp;suń</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuLinkCommandText" xml:space="preserve">
+    <value>Utwórz &amp;skrót</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuExtractCommandText" xml:space="preserve">
+    <value>Wypakuj wszys&amp;tko...</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuPreviousVersionsCommandText" xml:space="preserve">
+    <value>Przywróć poprzednie &amp;wersje</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuWindowsShareCommandText" xml:space="preserve">
+    <value>&amp;Udziel dostępu</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuUpdateEncryptionSettingsWorkCommandText" xml:space="preserve">
+    <value>Własność pliku</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuPinToHomeCommandText" xml:space="preserve">
+    <value>Przypnij do Szybkiego dostępu</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuManageCommandText" xml:space="preserve">
+    <value>Zarzą&amp;dzaj</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuConnectNetworkDriveCommandText" xml:space="preserve">
+    <value>Mapuj dysk &amp;sieciowy...</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuDisconnectNetworkDriveCommandText" xml:space="preserve">
+    <value>&amp;Rozłącz dysk sieciowy...</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuPersonalizeCommandText" xml:space="preserve">
+    <value>Pe&amp;rsonalizuj</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuDisplaySettingsCommandText" xml:space="preserve">
+    <value>Ustawienia &amp;ekranu</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuPropertiesCommandText" xml:space="preserve">
+    <value>W&amp;łaściwości</value>
+  </data>
+  <data name="DialogsStringId.ContextMenuAddNetworkPlaceCommandText" xml:space="preserve">
+    <value>Dodaj &amp;lokalizację sieciową</value>
+  </data>
+  <data name="DialogsStringId.ItemsEnumerationViewText" xml:space="preserve">
+    <value>Praca w toku...</value>
+  </data>
+  <data name="DialogsStringId.EmptyViewText" xml:space="preserve">
+    <value>Ten folder jest pusty.</value>
+  </data>
+  <data name="DialogsStringId.FileNotSelectedText" xml:space="preserve">
+    <value>Proszę wybrać plik do podglądu.</value>
+  </data>
+  <data name="DialogsStringId.NoPreviewAvailableText" xml:space="preserve">
+    <value>Podgląd niedostępny.</value>
+  </data>
+  <data name="DialogsStringId.UserCustomWildcard" xml:space="preserve">
+    <value>Niestandardowy</value>
+  </data>
+  <data name="DragDropLocalizerStringId.ItemsSelected" xml:space="preserve">
+    <value>Zaznaczone elementy: {0}</value>
+  </data>
+  <data name="UtilsUIStringId.Cmd_AddCalculatedField" xml:space="preserve">
+    <value>Dodaj pole obliczane</value>
+  </data>
+  <data name="UtilsUIStringId.Cmd_EditCalculatedFields" xml:space="preserve">
+    <value>Edytuj pola obliczeniowe...</value>
+  </data>
+  <data name="UtilsUIStringId.Cmd_ClearCalculatedFields" xml:space="preserve">
+    <value>Usuń wszystkie pola obliczane</value>
+  </data>
+  <data name="UtilsUIStringId.Cmd_AddParameter" xml:space="preserve">
+    <value>Dodaj parametr...</value>
+  </data>
+  <data name="UtilsUIStringId.Cmd_EditParameters" xml:space="preserve">
+    <value>Edytuj parametry...</value>
+  </data>
+  <data name="UtilsUIStringId.Cmd_ClearParameters" xml:space="preserve">
+    <value>Usuń wszystkie parametry</value>
+  </data>
+  <data name="UtilsUIStringId.Cmd_DeleteParameter" xml:space="preserve">
+    <value>Usuń</value>
+  </data>
+  <data name="UtilsUIStringId.Cmd_EditExpression" xml:space="preserve">
+    <value>Edytuj wyrażenie...</value>
+  </data>
+  <data name="UtilsUIStringId.Cmd_DeleteCalculatedField" xml:space="preserve">
+    <value>Usuń</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_String" xml:space="preserve">
+    <value>Ciąg znaków</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_DateTime" xml:space="preserve">
+    <value>Data i godzina</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_DateTimeOffset" xml:space="preserve">
+    <value>Data/godzina z przesunięciem</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_DateOnly" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_TimeOnly" xml:space="preserve">
+    <value>Czas</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_Int16" xml:space="preserve">
+    <value>Liczba (całkowita 16-bitowa)</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_Int32" xml:space="preserve">
+    <value>Liczba (całkowita 32-bitowa)</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_Int64" xml:space="preserve">
+    <value>Liczba (całkowita 64-bitowa)</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_Float" xml:space="preserve">
+    <value>Liczba (zmiennoprzecinkowa)</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_Double" xml:space="preserve">
+    <value>Liczba (zmiennoprzecinkowa podwójnej precyzji)</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_Decimal" xml:space="preserve">
+    <value>Liczba (ułamek dziesiętny)</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_Boolean" xml:space="preserve">
+    <value>Logiczny</value>
+  </data>
+  <data name="UtilsUIStringId.Parameter_Type_Guid" xml:space="preserve">
+    <value>Unikatowy identyfikator</value>
+  </data>
+  <data name="UtilsUIStringId.NonePickerNodeText" xml:space="preserve">
+    <value>Brak</value>
+  </data>
+  <data name="UtilsUIStringId.FSForm_Msg_BadSymbol" xml:space="preserve">
+    <value>Błąd: Niedozwolone znaki</value>
+  </data>
+  <data name="UtilsUIStringId.FSForm_Cat_Special" xml:space="preserve">
+    <value>Specjalne</value>
+  </data>
+  <data name="UtilsUIStringId.FSForm_Cat_Percent" xml:space="preserve">
+    <value>Procentowe</value>
+  </data>
+  <data name="UtilsUIStringId.FSForm_Cat_Number" xml:space="preserve">
+    <value>Liczbowe</value>
+  </data>
+  <data name="UtilsUIStringId.FSForm_Cat_Int32" xml:space="preserve">
+    <value>Liczba całkowita (32-bitowa)</value>
+  </data>
+  <data name="UtilsUIStringId.FSForm_Cat_General" xml:space="preserve">
+    <value>Ogólne</value>
+  </data>
+  <data name="UtilsUIStringId.FSForm_Cat_DateTime" xml:space="preserve">
+    <value>Data i godzina</value>
+  </data>
+  <data name="UtilsUIStringId.FSForm_Cat_Currency" xml:space="preserve">
+    <value>Walutowe</value>
+  </data>
+  <data name="UtilsUIStringId.Msg_ErrorTitle" xml:space="preserve">
+    <value>Błąd</value>
+  </data>
+  <data name="UtilsUIStringId.Msg_ContainsIllegalSymbols" xml:space="preserve">
+    <value>Wprowadzony ciąg formatu zawiera niedozwolone znaki.</value>
+  </data>
+  <data name="UtilsUIStringId.Msg_FormatStringNotFound" xml:space="preserve">
+    <value>Ciąg formatu nie należy do żadnej ze standardowych kategorii.</value>
+  </data>
+  <data name="UtilsUIStringId.PropGrid_TTip_Alphabetical" xml:space="preserve">
+    <value>Alfabetycznie</value>
+  </data>
+  <data name="UtilsUIStringId.PropGrid_TTip_Categorized" xml:space="preserve">
+    <value>Według kategorii</value>
+  </data>
+  <data name="UtilsUIStringId.PropGrid_TTip_Properties" xml:space="preserve">
+    <value>Właściwości</value>
+  </data>
+  <data name="UtilsUIStringId.PropGrid_TTip_FavoriteProperties" xml:space="preserve">
+    <value>Ulubione właściwości</value>
+  </data>
+  <data name="UtilsUIStringId.PropGrid_TTip_Expressions" xml:space="preserve">
+    <value>Wyrażenia</value>
+  </data>
+  <data name="UtilsUIStringId.PropGrid_Capt_ShowFavorites" xml:space="preserve">
+    <value>Pokazuj ulubione właściwości</value>
+  </data>
+  <data name="UtilsUIStringId.PropGrid_Capt_EditFavorites" xml:space="preserve">
+    <value>Edytuj listę ulubionych właściwości...</value>
+  </data>
+  <data name="UtilsUIStringId.CollectionEditor_Cancel" xml:space="preserve">
+    <value>Dodawanie lub usuwanie obiektów {0}</value>
+  </data>
+  <data name="UtilsUIStringId.ParameterCollectionEditor_Title" xml:space="preserve">
+    <value>Parametry</value>
+  </data>
+  <data name="HamburgerMenuStringId.SubMenuMoreButtonText" xml:space="preserve">
+    <value>Więcej</value>
+  </data>
+  <data name="HamburgerMenuStringId.ThemeSelectorCaption" xml:space="preserve">
+    <value>Motywy</value>
+  </data>
+  <data name="BarsStringId.HistoryItem_Undo" xml:space="preserve">
+    <value>Cofnąć</value>
+  </data>
+  <data name="BarsStringId.HistoryItem_Redo" xml:space="preserve">
+    <value>Ponowić</value>
+  </data>
+  <data name="BarsStringId.HistoryItem_UndoSingleAction" xml:space="preserve">
+    <value>Cofnięcie 1 akcji</value>
+  </data>
+  <data name="BarsStringId.HistoryItem_RedoSingleAction" xml:space="preserve">
+    <value>Ponowienie 1 akcji</value>
+  </data>
+  <data name="BarsStringId.HistoryItem_UndoMultipleFormat" xml:space="preserve">
+    <value>Cofnięcie {0} akcji</value>
+  </data>
+  <data name="BarsStringId.HistoryItem_RedoMultipleFormat" xml:space="preserve">
+    <value>Ponowienie {0} akcji</value>
+  </data>
+  <data name="BarsStringId.CustomizationMenu_AddOrRemoveItemCaption" xml:space="preserve">
+    <value>Dodaj lub usuń przyciski</value>
+  </data>
+  <data name="BarsStringId.CustomizationForm_Caption" xml:space="preserve">
+    <value>Dostosowywanie</value>
+  </data>
+  <data name="BarsStringId.CustomizationMenu_VisibleItemCaption" xml:space="preserve">
+    <value>Widoczny</value>
+  </data>
+  <data name="BarsStringId.CustomizationMenu_BeginGroupItemCaption" xml:space="preserve">
+    <value>Rozpocznij grupę</value>
+  </data>
+  <data name="BarsStringId.CustomizationMenu_DeleteItemCaption" xml:space="preserve">
+    <value>Usuń</value>
+  </data>
+  <data name="BarsStringId.CustomizationMenu_ResetItemCaption" xml:space="preserve">
+    <value>Resetuj</value>
+  </data>
+  <data name="BarsStringId.CustomizationMenu_LinkItemCaption" xml:space="preserve">
+    <value>Etykieta:</value>
+  </data>
+  <data name="BarsStringId.CustomizationMenu_DisplayModeItemCaption" xml:space="preserve">
+    <value>Tryb wyświetlania:</value>
+  </data>
+  <data name="BarsStringId.BarItemDisplayMode_Default" xml:space="preserve">
+    <value>Domyślny</value>
+  </data>
+  <data name="BarsStringId.BarItemDisplayMode_Content" xml:space="preserve">
+    <value>Zawartość</value>
+  </data>
+  <data name="BarsStringId.BarItemDisplayMode_ContentAndGlyph" xml:space="preserve">
+    <value>Zawartość i ikona</value>
+  </data>
+  <data name="BarsStringId.CustomizationMenu_GlyphAlignmentItemCaption" xml:space="preserve">
+    <value>Wyrównanie ikony:</value>
+  </data>
+  <data name="BarsStringId.CustomizationMenu_AlignmentItemCaption" xml:space="preserve">
+    <value>Wyrównanie:</value>
+  </data>
+  <data name="BarsStringId.CustomizationMenu_GlyphSizeItemCaption" xml:space="preserve">
+    <value>Rozmiar ikony:</value>
+  </data>
+  <data name="BarsStringId.Dock_Left" xml:space="preserve">
+    <value>Po lewej</value>
+  </data>
+  <data name="BarsStringId.Dock_Right" xml:space="preserve">
+    <value>Po prawej</value>
+  </data>
+  <data name="BarsStringId.Dock_Top" xml:space="preserve">
+    <value>Na górze</value>
+  </data>
+  <data name="BarsStringId.Dock_Bottom" xml:space="preserve">
+    <value>Na dole</value>
+  </data>
+  <data name="BarsStringId.BarItemAlignment_Default" xml:space="preserve">
+    <value>Domyślne</value>
+  </data>
+  <data name="BarsStringId.BarItemAlignment_Near" xml:space="preserve">
+    <value>Początkowe</value>
+  </data>
+  <data name="BarsStringId.BarItemAlignment_Far" xml:space="preserve">
+    <value>Końcowe</value>
+  </data>
+  <data name="BarsStringId.GlyphSize_Default" xml:space="preserve">
+    <value>Domyślny</value>
+  </data>
+  <data name="BarsStringId.GlyphSize_Small" xml:space="preserve">
+    <value>Mały</value>
+  </data>
+  <data name="BarsStringId.GlyphSize_Large" xml:space="preserve">
+    <value>Duży</value>
+  </data>
+  <data name="BarsStringId.GalleryControlFilterMenu_ShowAllItemCaption" xml:space="preserve">
+    <value>Pokaż wszystko</value>
+  </data>
+  <data name="BarsStringId.BarManagerCategory_UnassignedCategoryCaption" xml:space="preserve">
+    <value>Nieprzypisane elementy</value>
+  </data>
+  <data name="BarsStringId.BarManagerCategory_AllItemsCategoryCaption" xml:space="preserve">
+    <value>Wszystkie elementy</value>
+  </data>
+  <data name="BarsStringId.ToolbarsCustomizationControl_EditorWindowCaption" xml:space="preserve">
+    <value>Edytor nazwy paska narzędzi</value>
+  </data>
+  <data name="BarsStringId.LinkListItem_CustomizationItemCaption" xml:space="preserve">
+    <value>Dostosuj...</value>
+  </data>
+  <data name="BarsStringId.ToolbarListItem_CustomizationItemCaption" xml:space="preserve">
+    <value>Dostosuj...</value>
+  </data>
+  <data name="BarsStringId.ToolbarCaptionEditor_Caption" xml:space="preserve">
+    <value>Nazwa paska narzędzi:</value>
+  </data>
+  <data name="BarsStringId.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="BarsStringId.Cancel" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="BarsStringId.New" xml:space="preserve">
+    <value>Nowy</value>
+  </data>
+  <data name="BarsStringId.Rename" xml:space="preserve">
+    <value>Zmień nazwę</value>
+  </data>
+  <data name="BarsStringId.Delete" xml:space="preserve">
+    <value>Usuń</value>
+  </data>
+  <data name="BarsStringId.OptionsControl_IconsGroupCaption" xml:space="preserve">
+    <value>Ikony</value>
+  </data>
+  <data name="BarsStringId.OptionsControl_ScreenTipsGroupCaption" xml:space="preserve">
+    <value>Etykietki ekranowe</value>
+  </data>
+  <data name="BarsStringId.OptionsControl_LargeIconsInToolbarsCaption" xml:space="preserve">
+    <value>Duże ikony na paskach narzędzi</value>
+  </data>
+  <data name="BarsStringId.OptionsControl_LargeIconsInMenuCaption" xml:space="preserve">
+    <value>Duże ikony w menu</value>
+  </data>
+  <data name="BarsStringId.OptionsControl_ShowScreenTipsOnToolbarsCaption" xml:space="preserve">
+    <value>Pokazuj etykietki ekranowe na paskach narzędzi</value>
+  </data>
+  <data name="BarsStringId.OptionsControl_ShowShortcutKeysOnScreenTipsCaption" xml:space="preserve">
+    <value>Pokazuj klawisze skrótu w etykietkach ekranowych</value>
+  </data>
+  <data name="BarsStringId.CommandsCustomizationControl_CategoriesListCaption" xml:space="preserve">
+    <value>Kategorie:</value>
+  </data>
+  <data name="BarsStringId.CommandsCustomizationControl_CommandsListCaption" xml:space="preserve">
+    <value>Polecenia:</value>
+  </data>
+  <data name="BarsStringId.CommandsCustomizationControl_DescriptionCaption" xml:space="preserve">
+    <value>Opis</value>
+  </data>
+  <data name="BarsStringId.Close" xml:space="preserve">
+    <value>Zamknij</value>
+  </data>
+  <data name="BarsStringId.CustomizationControl_ToolbarsTabCaption" xml:space="preserve">
+    <value>Paski narzędzi</value>
+  </data>
+  <data name="BarsStringId.CustomizationControl_CommandsTabCaption" xml:space="preserve">
+    <value>Polecenia</value>
+  </data>
+  <data name="BarsStringId.CustomizationControl_OptionsTabCaption" xml:space="preserve">
+    <value>Ustawienia</value>
+  </data>
+  <data name="BarsStringId.ToolbarsCustomizationControl_ToolbarsListCaption" xml:space="preserve">
+    <value>Paski narzędzi:</value>
+  </data>
+  <data name="BarsStringId.BarItemSearchControl_NoResult" xml:space="preserve">
+    <value>Nie znaleziono dopasowań</value>
+  </data>
+  <data name="BarsStringId.BarItemSearchControl_NullText" xml:space="preserve">
+    <value>Wyszukiwanie</value>
+  </data>
+  <data name="SearchPanelStringId.ButtonText_Replace" xml:space="preserve">
+    <value>Zamień</value>
+  </data>
+  <data name="SearchPanelStringId.ButtonText_ReplaceAll" xml:space="preserve">
+    <value>Zamień wszystko</value>
+  </data>
+  <data name="SearchPanelStringId.ButtonTooltip_Close" xml:space="preserve">
+    <value>Zamknij</value>
+  </data>
+  <data name="SearchPanelStringId.ButtonTooltip_FindNext" xml:space="preserve">
+    <value>Znajdź następny</value>
+  </data>
+  <data name="SearchPanelStringId.ButtonTooltip_FindPrev" xml:space="preserve">
+    <value>Znajdź poprzedni</value>
+  </data>
+  <data name="SearchPanelStringId.ButtonTooltip_SearchOptions" xml:space="preserve">
+    <value>Opcje wyszukiwania</value>
+  </data>
+  <data name="SearchPanelStringId.LabelText_Find" xml:space="preserve">
+    <value>Znajdź</value>
+  </data>
+  <data name="SearchPanelStringId.LabelText_Replace" xml:space="preserve">
+    <value>Zamień na</value>
+  </data>
+  <data name="SearchPanelStringId.MenuCheckItem_CaseSensative" xml:space="preserve">
+    <value>Uwzględniaj wielkość liter</value>
+  </data>
+  <data name="SearchPanelStringId.MenuCheckItem_UseRegularExpression" xml:space="preserve">
+    <value>Wyrażenie regularne</value>
+  </data>
+  <data name="SearchPanelStringId.MenuCheckItem_WholeWord" xml:space="preserve">
+    <value>Całe słowo</value>
+  </data>
+  <data name="DXMessageBoxStringId.Cancel" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="DXMessageBoxStringId.No" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="DXMessageBoxStringId.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="DXMessageBoxStringId.Yes" xml:space="preserve">
+    <value>Tak</value>
+  </data>
+  <data name="EditorStringId.Cancel" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="EditorStringId.Clear" xml:space="preserve">
+    <value>Wyczyść</value>
+  </data>
+  <data name="EditorStringId.Today" xml:space="preserve">
+    <value>Dzisiaj</value>
+  </data>
+  <data name="EditorStringId.OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="EditorStringId.Apply" xml:space="preserve">
+    <value>Zastosuj</value>
+  </data>
+  <data name="EditorStringId.Yes" xml:space="preserve">
+    <value>Tak</value>
+  </data>
+  <data name="EditorStringId.No" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="EditorStringId.SelectAll" xml:space="preserve">
+    <value>(Zaznacz wszystko)</value>
+  </data>
+  <data name="EditorStringId.EmptyItem" xml:space="preserve">
+    <value>(Brak)</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringFunctionIsNullOrEmpty" xml:space="preserve">
+    <value>Jest null lub puste</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringFunctionStartsWith" xml:space="preserve">
+    <value>Zaczyna się od</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringFunctionEndsWith" xml:space="preserve">
+    <value>Kończy się na</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringFunctionContains" xml:space="preserve">
+    <value>Zawiera</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringBetween" xml:space="preserve">
+    <value>Między</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringBetweenDates" xml:space="preserve">
+    <value>Między datami</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringIn" xml:space="preserve">
+    <value>Należy do</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringIsOnDates" xml:space="preserve">
+    <value>Przypada na daty</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringIsNotNull" xml:space="preserve">
+    <value>Nie jest null</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringNotLike" xml:space="preserve">
+    <value>Nie pasuje do</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringTopItems" xml:space="preserve">
+    <value>Wśród {0} największych elementów</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringBottomItems" xml:space="preserve">
+    <value>Wśród {0} najmniejszych elementów</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringTopPercent" xml:space="preserve">
+    <value>Wśród największych {0}%</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringBottomPercent" xml:space="preserve">
+    <value>Wśród najmniejszych {0}%</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringAboveAverage" xml:space="preserve">
+    <value>Powyżej średniej</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringBelowAverage" xml:space="preserve">
+    <value>Poniżej średniej</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringUnique" xml:space="preserve">
+    <value>Jest unikatem</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringDuplicate" xml:space="preserve">
+    <value>Jest duplikatem</value>
+  </data>
+  <data name="EditorStringId.TopBottomValueTypeItems" xml:space="preserve">
+    <value>Elementy</value>
+  </data>
+  <data name="EditorStringId.TopBottomValueTypePercent" xml:space="preserve">
+    <value>Procent</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringBinaryOperatorLike" xml:space="preserve">
+    <value>Podobne do</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringUnaryOperatorIsNull" xml:space="preserve">
+    <value>Jest null</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringUnaryOperatorNot" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringGroupOperatorAnd" xml:space="preserve">
+    <value>I</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaToStringGroupOperatorOr" xml:space="preserve">
+    <value>Lub</value>
+  </data>
+  <data name="EditorStringId.CaptionError" xml:space="preserve">
+    <value>Błąd</value>
+  </data>
+  <data name="EditorStringId.CalculatorButtonMC" xml:space="preserve">
+    <value>MC</value>
+  </data>
+  <data name="EditorStringId.CalculatorButtonMR" xml:space="preserve">
+    <value>MR</value>
+  </data>
+  <data name="EditorStringId.CalculatorButtonMS" xml:space="preserve">
+    <value>MS</value>
+  </data>
+  <data name="EditorStringId.CalculatorButtonCancel" xml:space="preserve">
+    <value>CE</value>
+  </data>
+  <data name="EditorStringId.CalculatorDivisionByZeroError" xml:space="preserve">
+    <value>Nie można dzielić przez zero</value>
+  </data>
+  <data name="EditorStringId.CalculatorError" xml:space="preserve">
+    <value>Błąd</value>
+  </data>
+  <data name="EditorStringId.CalculatorInvalidInputError" xml:space="preserve">
+    <value>Nieprawidłowe dane wejściowe</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaInvalidExpression" xml:space="preserve">
+    <value>Podane wyrażenie zawiera nieprawidłowe znaki (wiersz {0}, znak {1}).</value>
+  </data>
+  <data name="EditorStringId.FilterCriteriaInvalidExpressionEx" xml:space="preserve">
+    <value>Podane wyrażenie jest nieprawidłowe.</value>
+  </data>
+  <data name="EditorStringId.FilterGroupAnd" xml:space="preserve">
+    <value>I</value>
+  </data>
+  <data name="EditorStringId.FilterGroupOr" xml:space="preserve">
+    <value>LUB</value>
+  </data>
+  <data name="EditorStringId.FilterGroupNotAnd" xml:space="preserve">
+    <value>NIE I</value>
+  </data>
+  <data name="EditorStringId.FilterGroupNotOr" xml:space="preserve">
+    <value>NIE LUB</value>
+  </data>
+  <data name="EditorStringId.FilterGroupAddCondition" xml:space="preserve">
+    <value>Dodaj warunek</value>
+  </data>
+  <data name="EditorStringId.FilterGroupAddGroup" xml:space="preserve">
+    <value>Dodaj grupę</value>
+  </data>
+  <data name="EditorStringId.FilterGroupAddCustomExpression" xml:space="preserve">
+    <value>Dodaj wyrażenie niestandardowe</value>
+  </data>
+  <data name="EditorStringId.FilterGroupRemoveGroup" xml:space="preserve">
+    <value>Usuń grupę</value>
+  </data>
+  <data name="EditorStringId.FilterGroupClearAll" xml:space="preserve">
+    <value>Wyczyść wszystko</value>
+  </data>
+  <data name="EditorStringId.FilterClauseAnyOf" xml:space="preserve">
+    <value>Jest jednym z</value>
+  </data>
+  <data name="EditorStringId.FilterClauseBeginsWith" xml:space="preserve">
+    <value>Zaczyna się od</value>
+  </data>
+  <data name="EditorStringId.FilterClauseBetween" xml:space="preserve">
+    <value>Jest między</value>
+  </data>
+  <data name="EditorStringId.FilterClauseBetweenAnd" xml:space="preserve">
+    <value>i</value>
+  </data>
+  <data name="EditorStringId.FilterClauseContains" xml:space="preserve">
+    <value>Zawiera</value>
+  </data>
+  <data name="EditorStringId.FilterClauseEndsWith" xml:space="preserve">
+    <value>Kończy się na</value>
+  </data>
+  <data name="EditorStringId.FilterClauseEquals" xml:space="preserve">
+    <value>Równa się</value>
+  </data>
+  <data name="EditorStringId.FilterClauseGreater" xml:space="preserve">
+    <value>Jest większe niż</value>
+  </data>
+  <data name="EditorStringId.FilterClauseGreaterOrEqual" xml:space="preserve">
+    <value>Jest większe lub równe</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotNull" xml:space="preserve">
+    <value>Nie jest null</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNull" xml:space="preserve">
+    <value>Jest null</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLess" xml:space="preserve">
+    <value>Jest mniejsze niż</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLessOrEqual" xml:space="preserve">
+    <value>Jest mniejsze lub równe</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLike" xml:space="preserve">
+    <value>Pasuje do</value>
+  </data>
+  <data name="EditorStringId.FilterClauseNoneOf" xml:space="preserve">
+    <value>Nie należy do</value>
+  </data>
+  <data name="EditorStringId.FilterClauseNotBetween" xml:space="preserve">
+    <value>Nie mieści się między</value>
+  </data>
+  <data name="EditorStringId.FilterClauseDoesNotContain" xml:space="preserve">
+    <value>Nie zawiera</value>
+  </data>
+  <data name="EditorStringId.FilterClauseDoesNotEqual" xml:space="preserve">
+    <value>Nie równa się</value>
+  </data>
+  <data name="EditorStringId.FilterClauseNotLike" xml:space="preserve">
+    <value>Nie pasuje do</value>
+  </data>
+  <data name="EditorStringId.FilterEmptyValueText" xml:space="preserve">
+    <value>&lt;wprowadź wartość&gt;</value>
+  </data>
+  <data name="EditorStringId.FilterEmptyPropertyText" xml:space="preserve">
+    <value>&lt;wybierz właściwość&gt;</value>
+  </data>
+  <data name="EditorStringId.FilterEmptyParameterText" xml:space="preserve">
+    <value>&lt;wybierz parametr&gt;</value>
+  </data>
+  <data name="EditorStringId.FilterEmptyDateTimeFunctionText" xml:space="preserve">
+    <value>&lt;wybierz funkcję daty i godziny&gt;</value>
+  </data>
+  <data name="EditorStringId.FilterRulesEmptyValueText" xml:space="preserve">
+    <value>Wprowadź wartość...</value>
+  </data>
+  <data name="EditorStringId.FilterNoPropertiesFoundText" xml:space="preserve">
+    <value>Nie znaleziono właściwości</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNullOrEmpty" xml:space="preserve">
+    <value>Jest puste</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotNullOrEmpty" xml:space="preserve">
+    <value>Nie jest puste</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsBeyondThisYear" xml:space="preserve">
+    <value>Po tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsLaterThisYear" xml:space="preserve">
+    <value>Później w tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsLaterThisMonth" xml:space="preserve">
+    <value>Później w tym miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNextWeek" xml:space="preserve">
+    <value>W następnym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsLaterThisWeek" xml:space="preserve">
+    <value>Później w tym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsTomorrow" xml:space="preserve">
+    <value>Jest jutro</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsToday" xml:space="preserve">
+    <value>Jest dzisiaj</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsYesterday" xml:space="preserve">
+    <value>Jest wczoraj</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsEarlierThisWeek" xml:space="preserve">
+    <value>Wcześniej w tym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsLastWeek" xml:space="preserve">
+    <value>W poprzednim tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsEarlierThisMonth" xml:space="preserve">
+    <value>Wcześniej w tym miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsEarlierThisYear" xml:space="preserve">
+    <value>Wcześniej w tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsPriorThisYear" xml:space="preserve">
+    <value>Jest przed bieżącym rokiem</value>
+  </data>
+  <data name="EditorStringId.FilterDateTimeOperatorMenuCaption" xml:space="preserve">
+    <value>Operatory daty/godziny</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalBeyondThisYear" xml:space="preserve">
+    <value>Po bieżącym roku</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalLaterThisYear" xml:space="preserve">
+    <value>Później w tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalLaterThisMonth" xml:space="preserve">
+    <value>Później w tym miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalNextWeek" xml:space="preserve">
+    <value>Następny tydzień</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalLaterThisWeek" xml:space="preserve">
+    <value>Później w tym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalTomorrow" xml:space="preserve">
+    <value>Jutro</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalToday" xml:space="preserve">
+    <value>Dzisiaj</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalYesterday" xml:space="preserve">
+    <value>Wczoraj</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalEarlierThisWeek" xml:space="preserve">
+    <value>Wcześniej w tym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalLastWeek" xml:space="preserve">
+    <value>Poprzedni tydzień</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalEarlierThisMonth" xml:space="preserve">
+    <value>Wcześniej w tym miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalEarlierThisYear" xml:space="preserve">
+    <value>Wcześniej w tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalPriorThisYear" xml:space="preserve">
+    <value>Przed bieżącym rokiem</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalBeforeMidday" xml:space="preserve">
+    <value>Przed południem</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalAfterMidday" xml:space="preserve">
+    <value>Po południu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalThisHour" xml:space="preserve">
+    <value>Bieżąca godzina</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalNextHour" xml:space="preserve">
+    <value>Następna godzina</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalLastHour" xml:space="preserve">
+    <value>Poprzednia godzina</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalIsMorning" xml:space="preserve">
+    <value>Poranek</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalIsAfternoon" xml:space="preserve">
+    <value>Popołudnie</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalIsEvening" xml:space="preserve">
+    <value>Wieczór</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalIsNight" xml:space="preserve">
+    <value>Noc</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalIsWorkTime" xml:space="preserve">
+    <value>Godziny pracy</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalIsFreeTime" xml:space="preserve">
+    <value>Poza godzinami pracy</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalIsLunchTime" xml:space="preserve">
+    <value>Pora obiadu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalIsSameHour" xml:space="preserve">
+    <value>Ta sama godzina</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOutlookIntervalIsSameTime" xml:space="preserve">
+    <value>Ta sama pora</value>
+  </data>
+  <data name="EditorStringId.DateIntervalsMenuCaption" xml:space="preserve">
+    <value>Przedziały dat</value>
+  </data>
+  <data name="EditorStringId.TimeIntervalsMenuCaption" xml:space="preserve">
+    <value>Przedziały czasowe</value>
+  </data>
+  <data name="EditorStringId.IsSameHourMenuCaption" xml:space="preserve">
+    <value>Ta sama godzina</value>
+  </data>
+  <data name="EditorStringId.IsSameTimeMenuCaption" xml:space="preserve">
+    <value>Ta sama pora</value>
+  </data>
+  <data name="EditorStringId.IsSameFiltersMenuCaption" xml:space="preserve">
+    <value>Filtry „To samo”</value>
+  </data>
+  <data name="EditorStringId.FilterEditorChecked" xml:space="preserve">
+    <value>Zaznaczone</value>
+  </data>
+  <data name="EditorStringId.FilterEditorUnchecked" xml:space="preserve">
+    <value>Niezaznaczone</value>
+  </data>
+  <data name="EditorStringId.FilterToolTipNodeAction" xml:space="preserve">
+    <value>Akcje</value>
+  </data>
+  <data name="EditorStringId.FilterToolTipNodeAdd" xml:space="preserve">
+    <value>Dodaje nowy warunek do tej grupy</value>
+  </data>
+  <data name="EditorStringId.FilterToolTipNodeRemove" xml:space="preserve">
+    <value>Usuwa ten warunek</value>
+  </data>
+  <data name="EditorStringId.FilterToolTipValueType" xml:space="preserve">
+    <value>Porównaj z wartością / wartością innego pola</value>
+  </data>
+  <data name="EditorStringId.FilterToolTipElementAdd" xml:space="preserve">
+    <value>Dodaje nowy element do listy</value>
+  </data>
+  <data name="EditorStringId.FilterToolTipElementEdit" xml:space="preserve">
+    <value>Edytuje ten warunek w edytorze wyrażeń</value>
+  </data>
+  <data name="EditorStringId.FilterToolTipKeysAdd" xml:space="preserve">
+    <value>(Użyj klawisza Insert lub +)</value>
+  </data>
+  <data name="EditorStringId.FilterToolTipKeysRemove" xml:space="preserve">
+    <value>(Użyj klawisza Delete lub −)</value>
+  </data>
+  <data name="EditorStringId.FilterPanelEditFilter" xml:space="preserve">
+    <value>Edytuj filtr</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClearFilter" xml:space="preserve">
+    <value>Wyczyść filtr</value>
+  </data>
+  <data name="EditorStringId.FilterPanelEnableFilter" xml:space="preserve">
+    <value>Włącz filtr</value>
+  </data>
+  <data name="EditorStringId.FilterPanelDisableFilter" xml:space="preserve">
+    <value>Wyłącz filtr</value>
+  </data>
+  <data name="EditorStringId.FilterPanelExpand" xml:space="preserve">
+    <value>Rozwiń panel</value>
+  </data>
+  <data name="EditorStringId.FilterPanelMRU" xml:space="preserve">
+    <value>Ostatnio używane</value>
+  </data>
+  <data name="EditorStringId.FilterPanelCollapse" xml:space="preserve">
+    <value>Zwiń panel</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_AutomaticButtonCaption" xml:space="preserve">
+    <value>Automatyczny</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_ColorChooserWindowTitle" xml:space="preserve">
+    <value>Kolory</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_MoreColorsButtonCaption" xml:space="preserve">
+    <value>Więcej kolorów...</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_NoColorButtonCaption" xml:space="preserve">
+    <value>Brak koloru</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_RecentColorsCaption" xml:space="preserve">
+    <value>Ostatnio używane kolory</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_ThemeColorsCaption" xml:space="preserve">
+    <value>Kolory motywu</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_StandardColorsCaption" xml:space="preserve">
+    <value>Kolory standardowe</value>
+  </data>
+  <data name="EditorStringId.Copy" xml:space="preserve">
+    <value>Kopiuj</value>
+  </data>
+  <data name="EditorStringId.Cut" xml:space="preserve">
+    <value>Wytnij</value>
+  </data>
+  <data name="EditorStringId.ImageEdit_OpenFileFilter" xml:space="preserve">
+    <value>Pliki obrazów(*.BMP;*.JPG;*.GIF;*.PNG)|*.BMP;*.JPG;*.GIF;*.PNG|Wszystkie pliki (*.*)|*.*</value>
+  </data>
+  <data name="EditorStringId.ImageEdit_OpenFileFilter_SL" xml:space="preserve">
+    <value>Pliki obrazów(*.JPG;*.PNG)|*.JPG;*.PNG|Wszystkie pliki (*.*)|*.*</value>
+  </data>
+  <data name="EditorStringId.ImageEdit_InvalidFormatMessage" xml:space="preserve">
+    <value>Nieprawidłowy format obrazu</value>
+  </data>
+  <data name="EditorStringId.ImageEdit_UndoToolTip" xml:space="preserve">
+    <value>Cofnąć</value>
+  </data>
+  <data name="EditorStringId.ImageEdit_RedoToolTip" xml:space="preserve">
+    <value>Ponowić</value>
+  </data>
+  <data name="EditorStringId.ImageEdit_ZoomInToolTip" xml:space="preserve">
+    <value>Powiększ</value>
+  </data>
+  <data name="EditorStringId.ImageEdit_ZoomOutToolTip" xml:space="preserve">
+    <value>Pomniejsz</value>
+  </data>
+  <data name="EditorStringId.ImageEdit_CropToolTip" xml:space="preserve">
+    <value>Przytnij</value>
+  </data>
+  <data name="EditorStringId.ImageEdit_RotateCounterClockwiseToolTip" xml:space="preserve">
+    <value>Obróć przeciwnie do ruchu wskazówek zegara</value>
+  </data>
+  <data name="EditorStringId.ImageEdit_MirrorHorizontallyToolTip" xml:space="preserve">
+    <value>Odbij lustrzanie w poziomie</value>
+  </data>
+  <data name="EditorStringId.Open" xml:space="preserve">
+    <value>Otworzyć</value>
+  </data>
+  <data name="EditorStringId.Paste" xml:space="preserve">
+    <value>Wklej</value>
+  </data>
+  <data name="EditorStringId.Save" xml:space="preserve">
+    <value>Zapisz</value>
+  </data>
+  <data name="EditorStringId.OutOfRange" xml:space="preserve">
+    <value>Wartość jest poza zakresem</value>
+  </data>
+  <data name="EditorStringId.MaskIncomplete" xml:space="preserve">
+    <value>Niekompletna maska</value>
+  </data>
+  <data name="EditorStringId.DisplayFormatTextControlExample" xml:space="preserve">
+    <value>Przykład: </value>
+  </data>
+  <data name="EditorStringId.DisplayFormatTextControlPrefix" xml:space="preserve">
+    <value>Prefiks:</value>
+  </data>
+  <data name="EditorStringId.DisplayFormatTextControlSuffix" xml:space="preserve">
+    <value>Sufiks:</value>
+  </data>
+  <data name="EditorStringId.DisplayFormatTextControlDisplayFormatText" xml:space="preserve">
+    <value>Tekst formatu wyświetlania:</value>
+  </data>
+  <data name="EditorStringId.DisplayFormatHelperWrongDisplayFormatValue" xml:space="preserve">
+    <value>Nieprawidłowy tekst formatu wyświetlania</value>
+  </data>
+  <data name="EditorStringId.DisplayFormatNullValue" xml:space="preserve">
+    <value>Brak</value>
+  </data>
+  <data name="EditorStringId.DisplayFormatGroupTypeDefault" xml:space="preserve">
+    <value>Domyślne</value>
+  </data>
+  <data name="EditorStringId.DisplayFormatGroupTypeNumber" xml:space="preserve">
+    <value>Liczbowe</value>
+  </data>
+  <data name="EditorStringId.DisplayFormatGroupTypePercent" xml:space="preserve">
+    <value>Procentowe</value>
+  </data>
+  <data name="EditorStringId.DisplayFormatGroupTypeCurrency" xml:space="preserve">
+    <value>Walutowe</value>
+  </data>
+  <data name="EditorStringId.DisplayFormatGroupTypeSpecial" xml:space="preserve">
+    <value>Specjalne</value>
+  </data>
+  <data name="EditorStringId.DisplayFormatGroupTypeDatetime" xml:space="preserve">
+    <value>Data i godzina</value>
+  </data>
+  <data name="EditorStringId.DisplayFormatGroupTypeCustom" xml:space="preserve">
+    <value>Niestandardowe</value>
+  </data>
+  <data name="EditorStringId.PasswordBoxEditToolTipHeader" xml:space="preserve">
+    <value>Caps Lock jest włączony</value>
+  </data>
+  <data name="EditorStringId.PasswordBoxEditToolTipContent" xml:space="preserve">
+    <value>Włączenie Caps Lock może spowodować nieprawidłowe wpisanie hasła.
+Przed wpisaniem hasła wyłącz Caps Lock.</value>
+  </data>
+  <data name="EditorStringId.CantModifySelectedDates" xml:space="preserve">
+    <value>Kolekcję SelectedDates można zmieniać tylko w trybie wyboru wielokrotnego. W trybie wyboru pojedynczego używaj FocusedDate.</value>
+  </data>
+  <data name="EditorStringId.Page" xml:space="preserve">
+    <value>Strona</value>
+  </data>
+  <data name="EditorStringId.Of" xml:space="preserve">
+    <value>z {0}</value>
+  </data>
+  <data name="EditorStringId.RefreshPage" xml:space="preserve">
+    <value>Odśwież</value>
+  </data>
+  <data name="EditorStringId.FirstPage" xml:space="preserve">
+    <value>Pierwsza strona</value>
+  </data>
+  <data name="EditorStringId.LastPage" xml:space="preserve">
+    <value>Ostatnia strona</value>
+  </data>
+  <data name="EditorStringId.NextPage" xml:space="preserve">
+    <value>Następna strona</value>
+  </data>
+  <data name="EditorStringId.PrevPage" xml:space="preserve">
+    <value>Poprzednia strona</value>
+  </data>
+  <data name="EditorStringId.WaitIndicatorText" xml:space="preserve">
+    <value>Ładowanie...</value>
+  </data>
+  <data name="EditorStringId.LookUpFind" xml:space="preserve">
+    <value>Znajdź</value>
+  </data>
+  <data name="EditorStringId.LookUpSearch" xml:space="preserve">
+    <value>Wyszukiwanie</value>
+  </data>
+  <data name="EditorStringId.LookUpClose" xml:space="preserve">
+    <value>Zamknij panel wyszukiwania</value>
+  </data>
+  <data name="EditorStringId.LookUpShow" xml:space="preserve">
+    <value>Pokaż panel wyszukiwania</value>
+  </data>
+  <data name="EditorStringId.LookUpAddNew" xml:space="preserve">
+    <value>Dodaj nowy</value>
+  </data>
+  <data name="EditorStringId.LookUpNext" xml:space="preserve">
+    <value>Następny</value>
+  </data>
+  <data name="EditorStringId.LookUpPrevious" xml:space="preserve">
+    <value>Poprzedni</value>
+  </data>
+  <data name="EditorStringId.SetNullValue" xml:space="preserve">
+    <value>Wyczyść</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_DefaultColors_Black" xml:space="preserve">
+    <value>Czarny</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_DefaultColors_Blue" xml:space="preserve">
+    <value>Niebieski</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_DefaultColors_DarkBlue" xml:space="preserve">
+    <value>Ciemnoniebieski</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_DefaultColors_DarkRed" xml:space="preserve">
+    <value>Ciemnoczerwony</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_DefaultColors_Green" xml:space="preserve">
+    <value>Zielony</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_DefaultColors_LightBlue" xml:space="preserve">
+    <value>Jasnoniebieski</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_DefaultColors_LightGreen" xml:space="preserve">
+    <value>Jasnozielony</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_DefaultColors_Orange" xml:space="preserve">
+    <value>Pomarańczowy</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_DefaultColors_Purple" xml:space="preserve">
+    <value>Purpurowy</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_DefaultColors_Red" xml:space="preserve">
+    <value>Czerwony</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_DefaultColors_White" xml:space="preserve">
+    <value>Biały</value>
+  </data>
+  <data name="EditorStringId.ColorEdit_DefaultColors_Yellow" xml:space="preserve">
+    <value>Żółty</value>
+  </data>
+  <data name="EditorStringId.ConfirmationDialogCaption" xml:space="preserve">
+    <value>Potwierdzenie</value>
+  </data>
+  <data name="EditorStringId.ConfirmationDialogMessage" xml:space="preserve">
+    <value>Czcionka „{0}” nie jest dostępna w systemie. Czy mimo to chcesz jej użyć?</value>
+  </data>
+  <data name="EditorStringId.CheckChecked" xml:space="preserve">
+    <value>Zaznaczone</value>
+  </data>
+  <data name="EditorStringId.CheckUnchecked" xml:space="preserve">
+    <value>Niezaznaczone</value>
+  </data>
+  <data name="EditorStringId.CheckIndeterminate" xml:space="preserve">
+    <value>Nieokreślone</value>
+  </data>
+  <data name="EditorStringId.InvalidValueConversion" xml:space="preserve">
+    <value>Nieprawidłowa konwersja wartości</value>
+  </data>
+  <data name="EditorStringId.SparklineViewArea" xml:space="preserve">
+    <value>Warstwowy</value>
+  </data>
+  <data name="EditorStringId.SparklineViewBar" xml:space="preserve">
+    <value>Słupkowy</value>
+  </data>
+  <data name="EditorStringId.SparklineViewLine" xml:space="preserve">
+    <value>Liniowy</value>
+  </data>
+  <data name="EditorStringId.SparklineViewWinLoss" xml:space="preserve">
+    <value>Zysk/strata</value>
+  </data>
+  <data name="EditorStringId.CMYK" xml:space="preserve">
+    <value>CMYK</value>
+  </data>
+  <data name="EditorStringId.RGB" xml:space="preserve">
+    <value>RGB</value>
+  </data>
+  <data name="EditorStringId.HLS" xml:space="preserve">
+    <value>HLS</value>
+  </data>
+  <data name="EditorStringId.HSB" xml:space="preserve">
+    <value>HSB</value>
+  </data>
+  <data name="EditorStringId.ColorPickerAlpha" xml:space="preserve">
+    <value>Alfa</value>
+  </data>
+  <data name="EditorStringId.ColorPickerBlue" xml:space="preserve">
+    <value>Niebieski</value>
+  </data>
+  <data name="EditorStringId.ColorPickerBrightness" xml:space="preserve">
+    <value>Jasność</value>
+  </data>
+  <data name="EditorStringId.ColorPickerCyan" xml:space="preserve">
+    <value>Błękit</value>
+  </data>
+  <data name="EditorStringId.ColorPickerGreen" xml:space="preserve">
+    <value>Zielony</value>
+  </data>
+  <data name="EditorStringId.ColorPickerHue" xml:space="preserve">
+    <value>Odcień</value>
+  </data>
+  <data name="EditorStringId.ColorPickerKeyColor" xml:space="preserve">
+    <value>Kolor czarny</value>
+  </data>
+  <data name="EditorStringId.ColorPickerLightness" xml:space="preserve">
+    <value>Jasność</value>
+  </data>
+  <data name="EditorStringId.ColorPickerMagenta" xml:space="preserve">
+    <value>Magenta</value>
+  </data>
+  <data name="EditorStringId.ColorPickerRed" xml:space="preserve">
+    <value>Czerwony</value>
+  </data>
+  <data name="EditorStringId.ColorPickerSaturation" xml:space="preserve">
+    <value>Nasycenie</value>
+  </data>
+  <data name="EditorStringId.ColorPickerYellow" xml:space="preserve">
+    <value>Żółty</value>
+  </data>
+  <data name="EditorStringId.Caption_CommonCharactersToggleButton" xml:space="preserve">
+    <value>Znaki zwykłe</value>
+  </data>
+  <data name="EditorStringId.Caption_SpecialCharactersToggleButton" xml:space="preserve">
+    <value>Znaki specjalne</value>
+  </data>
+  <data name="EditorStringId.Caption_SymbolFormSearchByCode" xml:space="preserve">
+    <value>Wyszukiwanie według kodu:</value>
+  </data>
+  <data name="EditorStringId.Caption_SymbolFormFontName" xml:space="preserve">
+    <value>Nazwa czcionki:</value>
+  </data>
+  <data name="EditorStringId.Caption_SymbolFormCharacterSet" xml:space="preserve">
+    <value>Zestaw znaków:</value>
+  </data>
+  <data name="EditorStringId.Caption_SymbolFormFilter" xml:space="preserve">
+    <value>Filtr:</value>
+  </data>
+  <data name="EditorStringId.DatePickerMinutes" xml:space="preserve">
+    <value>min</value>
+  </data>
+  <data name="EditorStringId.DatePickerSeconds" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="EditorStringId.DatePickerMilliseconds" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeThisYear" xml:space="preserve">
+    <value>Ten rok</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeThisMonth" xml:space="preserve">
+    <value>Ten miesiąc</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeLastWeek" xml:space="preserve">
+    <value>Poprzedni tydzień</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeThisWeek" xml:space="preserve">
+    <value>Ten tydzień</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeYesterday" xml:space="preserve">
+    <value>Wczoraj</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeToday" xml:space="preserve">
+    <value>Dzisiaj</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeNow" xml:space="preserve">
+    <value>Teraz</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeTomorrow" xml:space="preserve">
+    <value>Jutro</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeDayAfterTomorrow" xml:space="preserve">
+    <value>Pojutrze</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeNextWeek" xml:space="preserve">
+    <value>Następny tydzień</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeTwoWeeksAway" xml:space="preserve">
+    <value>Za dwa tygodnie</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeNextMonth" xml:space="preserve">
+    <value>Następny miesiąc</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeNextYear" xml:space="preserve">
+    <value>Następny rok</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeTwoMonthsAway" xml:space="preserve">
+    <value>Za dwa miesiące</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeTwoYearsAway" xml:space="preserve">
+    <value>Za dwa lata</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeLastMonth" xml:space="preserve">
+    <value>Poprzedni miesiąc</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeLastYear" xml:space="preserve">
+    <value>Poprzedni rok</value>
+  </data>
+  <data name="EditorStringId.FilterClauseLocalDateTimeYearBeforeToday" xml:space="preserve">
+    <value>Przed dniem dzisiejszym</value>
+  </data>
+  <data name="EditorStringId.FilterElementClauseFrom" xml:space="preserve">
+    <value>Od</value>
+  </data>
+  <data name="EditorStringId.FilterElementClauseTo" xml:space="preserve">
+    <value>Do</value>
+  </data>
+  <data name="EditorStringId.FilterElementFilterRules" xml:space="preserve">
+    <value>Reguły filtru</value>
+  </data>
+  <data name="EditorStringId.FilterElementFilterValues" xml:space="preserve">
+    <value>Wartości filtru</value>
+  </data>
+  <data name="EditorStringId.FilterElementAllItem" xml:space="preserve">
+    <value>(Wszystkie)</value>
+  </data>
+  <data name="EditorStringId.FilterElementBlanksItem" xml:space="preserve">
+    <value>(Puste)</value>
+  </data>
+  <data name="EditorStringId.FilterElementEmptyItem" xml:space="preserve">
+    <value>(Puste)</value>
+  </data>
+  <data name="EditorStringId.FilterElementRadioAllItem" xml:space="preserve">
+    <value>(Wszystkie)</value>
+  </data>
+  <data name="EditorStringId.FilterElementDateRangeFrom" xml:space="preserve">
+    <value>Od</value>
+  </data>
+  <data name="EditorStringId.FilterElementDateRangeTo" xml:space="preserve">
+    <value>Do</value>
+  </data>
+  <data name="EditorStringId.BrushEditNone" xml:space="preserve">
+    <value>Brak</value>
+  </data>
+  <data name="EditorStringId.BrushEditSolid" xml:space="preserve">
+    <value>Jednolity</value>
+  </data>
+  <data name="EditorStringId.BrushEditLinear" xml:space="preserve">
+    <value>Liniowy</value>
+  </data>
+  <data name="EditorStringId.BrushEditRadial" xml:space="preserve">
+    <value>Promieniowy</value>
+  </data>
+  <data name="EditorStringId.BrushEditStartPointDescription" xml:space="preserve">
+    <value>Pobiera lub ustawia dwuwymiarowe współrzędne punktu początkowego gradientu liniowego.</value>
+  </data>
+  <data name="EditorStringId.BrushEditEndPoint" xml:space="preserve">
+    <value>Punkt końcowy</value>
+  </data>
+  <data name="EditorStringId.BrushEditEndPointDescription" xml:space="preserve">
+    <value>Pobiera lub ustawia dwuwymiarowe współrzędne punktu końcowego gradientu liniowego.</value>
+  </data>
+  <data name="EditorStringId.BrushEditMappingMode" xml:space="preserve">
+    <value>Tryb mapowania</value>
+  </data>
+  <data name="EditorStringId.BrushEditMappingModeDescription" xml:space="preserve">
+    <value>Pobiera lub ustawia wartość określającą, czy współrzędne pozycjonowania pędzla gradientowego są bezwzględne, czy względne wobec obszaru wyjściowego.</value>
+  </data>
+  <data name="EditorStringId.BrushEditSpreadMethod" xml:space="preserve">
+    <value>Metoda rozprzestrzeniania</value>
+  </data>
+  <data name="EditorStringId.BrushEditSpreadMethodDescription" xml:space="preserve">
+    <value>Pobiera lub ustawia typ metody rozprzestrzeniania określającej sposób rysowania gradientu, który zaczyna się lub kończy w obrębie granic obiektu, który ma zostać wypełniony.</value>
+  </data>
+  <data name="EditorStringId.BrushEditGradientOriginDescription" xml:space="preserve">
+    <value>Pobiera lub ustawia dwuwymiarowy punkt ogniskowy określający początek gradientu.</value>
+  </data>
+  <data name="EditorStringId.BrushEditCenter" xml:space="preserve">
+    <value>Na środku</value>
+  </data>
+  <data name="EditorStringId.BrushEditCenterDescription" xml:space="preserve">
+    <value>Pobiera lub ustawia środek najbardziej zewnętrznego okręgu gradientu promieniowego.</value>
+  </data>
+  <data name="EditorStringId.BrushEditRadiusX" xml:space="preserve">
+    <value>Promień X</value>
+  </data>
+  <data name="EditorStringId.BrushEditRadiusXDescription" xml:space="preserve">
+    <value>Pobiera lub ustawia poziomy promień najbardziej zewnętrznego okręgu gradientu promieniowego.</value>
+  </data>
+  <data name="EditorStringId.BrushEditRadiusY" xml:space="preserve">
+    <value>Promień Y</value>
+  </data>
+  <data name="EditorStringId.BrushEditRadiusYDescription" xml:space="preserve">
+    <value>Pobiera lub ustawia pionowy promień najbardziej zewnętrznego okręgu gradientu promieniowego.</value>
+  </data>
+  <data name="EditorStringId.TrackBarEditSelectionStart" xml:space="preserve">
+    <value>początek</value>
+  </data>
+  <data name="EditorStringId.TrackBarEditSelectionEnd" xml:space="preserve">
+    <value>koniec</value>
+  </data>
+  <data name="EditorStringId.TokenEditorNewTokenText" xml:space="preserve">
+    <value>Nowy...</value>
+  </data>
+  <data name="EditorStringId.CameraAgainButtonCaption" xml:space="preserve">
+    <value>Spróbuj ponownie</value>
+  </data>
+  <data name="EditorStringId.CameraBrightnessCaption" xml:space="preserve">
+    <value>Jasność:</value>
+  </data>
+  <data name="EditorStringId.CameraCaptureButtonCaption" xml:space="preserve">
+    <value>Zrób zdjęcie</value>
+  </data>
+  <data name="EditorStringId.CameraContrastCaption" xml:space="preserve">
+    <value>Kontrast:</value>
+  </data>
+  <data name="EditorStringId.CameraDesaturateCaption" xml:space="preserve">
+    <value>Desaturacja:</value>
+  </data>
+  <data name="EditorStringId.CameraDeviceCaption" xml:space="preserve">
+    <value>Urządzenie:</value>
+  </data>
+  <data name="EditorStringId.CameraResetButtonCaption" xml:space="preserve">
+    <value>Resetuj do wartości domyślnych</value>
+  </data>
+  <data name="EditorStringId.CameraResolutionCaption" xml:space="preserve">
+    <value>Rozdzielczość:</value>
+  </data>
+  <data name="EditorStringId.CameraSettingsCaption" xml:space="preserve">
+    <value>Ustawienia kamery</value>
+  </data>
+  <data name="EditorStringId.CameraTakePictureCaption" xml:space="preserve">
+    <value>Wykonanie zdjęcia</value>
+  </data>
+  <data name="EditorStringId.CameraTakePictureToolTip" xml:space="preserve">
+    <value>Zrób zdjęcie za pomocą kamery</value>
+  </data>
+  <data name="EditorStringId.CameraErrorCaption" xml:space="preserve">
+    <value>Kamera internetowa jest niedostępna. Spróbuj zamknąć inne aplikacje, które mogą z niej korzystać.</value>
+  </data>
+  <data name="EditorStringId.CameraRefreshButtonCaption" xml:space="preserve">
+    <value>Odśwież</value>
+  </data>
+  <data name="EditorStringId.CameraNoDevicesErrorCaption" xml:space="preserve">
+    <value>Aplikacja nie mogła znaleźć kamery internetowej.</value>
+  </data>
+  <data name="EditorStringId.Caption_EncodingUnicode" xml:space="preserve">
+    <value>Unicode</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryAllSymbols" xml:space="preserve">
+    <value>Wszystkie symbole</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryClosePunctuation" xml:space="preserve">
+    <value>Zamykające znaki interpunkcyjne</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryConnectorPunctuation" xml:space="preserve">
+    <value>Łączące znaki interpunkcyjne</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryControl" xml:space="preserve">
+    <value>Sterujące</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryCurrencySymbol" xml:space="preserve">
+    <value>Symbol waluty</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryDashPunctuation" xml:space="preserve">
+    <value>Kreski interpunkcyjne</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryDecimalDigitNumber" xml:space="preserve">
+    <value>Liczba w postaci cyfry dziesiętnej</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryEnclosingMark" xml:space="preserve">
+    <value>Znak otaczający</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryFinalQuotePunctuation" xml:space="preserve">
+    <value>Cudzysłowy zamykające</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryFormat" xml:space="preserve">
+    <value>Formatujące</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryInitialQuotePunctuation" xml:space="preserve">
+    <value>Cudzysłowy otwierające</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryLetterNumber" xml:space="preserve">
+    <value>Liczba literowa</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryLineSeparator" xml:space="preserve">
+    <value>Separator wiersza</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryLowercaseLetter" xml:space="preserve">
+    <value>Mała litera</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryMathSymbol" xml:space="preserve">
+    <value>Symbol matematyczny</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryModifierLetter" xml:space="preserve">
+    <value>Litera modyfikująca</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryModifierSymbol" xml:space="preserve">
+    <value>Symbol modyfikujący</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryNonSpacingMark" xml:space="preserve">
+    <value>Znak bez własnej szerokości</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryOpenPunctuation" xml:space="preserve">
+    <value>Otwierające znaki interpunkcyjne</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryOtherLetter" xml:space="preserve">
+    <value>Inna litera</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryOtherNotAssigned" xml:space="preserve">
+    <value>Inne nieprzypisane</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryOtherNumber" xml:space="preserve">
+    <value>Inna liczba</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryOtherPunctuation" xml:space="preserve">
+    <value>Inne znaki interpunkcyjne</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryOtherSymbol" xml:space="preserve">
+    <value>Inny symbol</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryParagraphSeparator" xml:space="preserve">
+    <value>Separator akapitu</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryPrivateUse" xml:space="preserve">
+    <value>Użytek prywatny</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategorySpaceSeparator" xml:space="preserve">
+    <value>Separator spacji</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategorySpacingCombiningMark" xml:space="preserve">
+    <value>Znak łączący o niezerowej szerokości</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategorySurrogate" xml:space="preserve">
+    <value>Surogat</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryTitlecaseLetter" xml:space="preserve">
+    <value>Litera tytułowa</value>
+  </data>
+  <data name="EditorStringId.Caption_UnicodeCategoryUppercaseLetter" xml:space="preserve">
+    <value>Wielka litera</value>
+  </data>
+  <data name="EditorStringId.DragDropAddRecords" xml:space="preserve">
+    <value>Dodawanie rekordów</value>
+  </data>
+  <data name="EditorStringId.DragDropCannotDrop" xml:space="preserve">
+    <value>Nie można tutaj upuścić</value>
+  </data>
+  <data name="EditorStringId.DragDropInsertAfter" xml:space="preserve">
+    <value>Wstawianie po rekordzie:</value>
+  </data>
+  <data name="EditorStringId.DragDropInsertBefore" xml:space="preserve">
+    <value>Wstawianie przed rekordem:</value>
+  </data>
+  <data name="EditorStringId.DragDropMoveToChildren" xml:space="preserve">
+    <value>Przenoszenie do kolekcji elementów podrzędnych:</value>
+  </data>
+  <data name="EditorStringId.DragDropMultipleRecords" xml:space="preserve">
+    <value>Przeciąganie rekordów ({0})</value>
+  </data>
+  <data name="EditorStringId.DragDropOneRecord" xml:space="preserve">
+    <value>Przeciąganie 1 rekordu:</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOn" xml:space="preserve">
+    <value>Przypada na</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotOn" xml:space="preserve">
+    <value>Nie przypada na</value>
+  </data>
+  <data name="EditorStringId.FilterClauseBetweenDates" xml:space="preserve">
+    <value>Jest między datami</value>
+  </data>
+  <data name="EditorStringId.FilterClauseBetweenTimes" xml:space="preserve">
+    <value>Jest między godzinami</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOnDates" xml:space="preserve">
+    <value>Przypada na daty</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOnAnyOfTheFollowing" xml:space="preserve">
+    <value>Przypada na dowolną z poniższych</value>
+  </data>
+  <data name="EditorStringId.FilterValuesSortModeAvailableFirst" xml:space="preserve">
+    <value>Sortuj: dostępność</value>
+  </data>
+  <data name="EditorStringId.FilterValuesSortModeNoSort" xml:space="preserve">
+    <value>Sortuj: wartość</value>
+  </data>
+  <data name="EditorStringId.FilterValuesSortModePopularFirst" xml:space="preserve">
+    <value>Sortuj: ilość</value>
+  </data>
+  <data name="EditorStringId.FormatConditionFilters" xml:space="preserve">
+    <value>Filtry formatowania warunkowego</value>
+  </data>
+  <data name="EditorStringId.FormatConditionFiltersUpper" xml:space="preserve">
+    <value>Filtry formatowania warunkowego</value>
+  </data>
+  <data name="EditorStringId.PredefinedFormatConditionTop" xml:space="preserve">
+    <value>Pierwsze N</value>
+  </data>
+  <data name="EditorStringId.PredefinedFormatConditionBottom" xml:space="preserve">
+    <value>Ostatnie N</value>
+  </data>
+  <data name="EditorStringId.PredefinedFormatConditionAboveAverage" xml:space="preserve">
+    <value>Powyżej średniej</value>
+  </data>
+  <data name="EditorStringId.PredefinedFormatConditionBelowAverage" xml:space="preserve">
+    <value>Poniżej średniej</value>
+  </data>
+  <data name="EditorStringId.PredefinedFormatConditionUnique" xml:space="preserve">
+    <value>Unikatowe</value>
+  </data>
+  <data name="EditorStringId.PredefinedFormatConditionDuplicate" xml:space="preserve">
+    <value>Zduplikowane</value>
+  </data>
+  <data name="EditorStringId.FilterOperandValue" xml:space="preserve">
+    <value>Wartość</value>
+  </data>
+  <data name="EditorStringId.FilterOperandProperty" xml:space="preserve">
+    <value>Właściwość</value>
+  </data>
+  <data name="EditorStringId.FilterOperandDateTimeFunction" xml:space="preserve">
+    <value>Funkcja daty i czasu</value>
+  </data>
+  <data name="EditorStringId.FilterOperandParameter" xml:space="preserve">
+    <value>Parametr</value>
+  </data>
+  <data name="EditorStringId.PredefinedFilters" xml:space="preserve">
+    <value>Wstępnie zdefiniowane filtry</value>
+  </data>
+  <data name="EditorStringId.TimeSpanDays" xml:space="preserve">
+    <value>dzień</value>
+  </data>
+  <data name="EditorStringId.TimeSpanDaysPlural" xml:space="preserve">
+    <value>dni</value>
+  </data>
+  <data name="EditorStringId.TimeSpanHours" xml:space="preserve">
+    <value>godzina</value>
+  </data>
+  <data name="EditorStringId.TimeSpanMinutes" xml:space="preserve">
+    <value>minuta</value>
+  </data>
+  <data name="EditorStringId.TimeSpanMinutesPlural" xml:space="preserve">
+    <value>minuty</value>
+  </data>
+  <data name="EditorStringId.TimeSpanSeconds" xml:space="preserve">
+    <value>sekunda</value>
+  </data>
+  <data name="EditorStringId.TimeSpanSecondsPlural" xml:space="preserve">
+    <value>sekundy</value>
+  </data>
+  <data name="EditorStringId.TimeSpanMilliseconds" xml:space="preserve">
+    <value>milisekunda</value>
+  </data>
+  <data name="EditorStringId.TimeSpanMillisecondsPlural" xml:space="preserve">
+    <value>milisekundy</value>
+  </data>
+  <data name="EditorStringId.TimeSpanMillisecondsShort" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="EditorStringId.TimeSpanFractionalSeconds" xml:space="preserve">
+    <value>ułamkowa</value>
+  </data>
+  <data name="EditorStringId.TimeSpanFractionalSecondsPlural" xml:space="preserve">
+    <value>ułamkowa</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsApril" xml:space="preserve">
+    <value>W kwietniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsAugust" xml:space="preserve">
+    <value>W sierpniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsDecember" xml:space="preserve">
+    <value>W grudniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsFebruary" xml:space="preserve">
+    <value>W lutym</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsJanuary" xml:space="preserve">
+    <value>W styczniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsJuly" xml:space="preserve">
+    <value>W lipcu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsJune" xml:space="preserve">
+    <value>W czerwcu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsMarch" xml:space="preserve">
+    <value>W marcu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsMay" xml:space="preserve">
+    <value>W maju</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNovember" xml:space="preserve">
+    <value>W listopadzie</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsOctober" xml:space="preserve">
+    <value>W październiku</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsSeptember" xml:space="preserve">
+    <value>Jest we wrześniu</value>
+  </data>
+  <data name="EditorStringId.FilterExpressionEmptyValueText" xml:space="preserve">
+    <value>Wprowadź wyrażenie...</value>
+  </data>
+  <data name="EditorStringId.FilterGroupNotAndMenuCaption" xml:space="preserve">
+    <value>NIE I</value>
+  </data>
+  <data name="EditorStringId.FilterGroupNotOrMenuCaption" xml:space="preserve">
+    <value>NIE LUB</value>
+  </data>
+  <data name="EditorStringId.ThemedWindow_Minimize" xml:space="preserve">
+    <value>Minimalizuj</value>
+  </data>
+  <data name="EditorStringId.ThemedWindow_Restore" xml:space="preserve">
+    <value>Przywróć</value>
+  </data>
+  <data name="EditorStringId.ThemedWindow_Maximize" xml:space="preserve">
+    <value>Maksymalizuj</value>
+  </data>
+  <data name="EditorStringId.ThemedWindow_Close" xml:space="preserve">
+    <value>Zamknij</value>
+  </data>
+  <data name="EditorStringId.TimePicker_ValidationErrorGreaterThan" xml:space="preserve">
+    <value>Wartość musi być większa niż {0}</value>
+  </data>
+  <data name="EditorStringId.TimePicker_ValidationErrorLessThan" xml:space="preserve">
+    <value>Wartość musi być mniejsza niż {0}</value>
+  </data>
+  <data name="EditorStringId.TimePicker_ValidationErrorInRange" xml:space="preserve">
+    <value>Wartość musi mieścić się między {0} a {1}</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotApril" xml:space="preserve">
+    <value>Nie w kwietniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotAugust" xml:space="preserve">
+    <value>Nie w sierpniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotDecember" xml:space="preserve">
+    <value>Nie w grudniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotFebruary" xml:space="preserve">
+    <value>Nie w lutym</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotJanuary" xml:space="preserve">
+    <value>Nie w styczniu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotJuly" xml:space="preserve">
+    <value>Nie w lipcu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotJune" xml:space="preserve">
+    <value>Nie w czerwcu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotMarch" xml:space="preserve">
+    <value>Nie w marcu</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotMay" xml:space="preserve">
+    <value>Nie w maju</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotNovember" xml:space="preserve">
+    <value>Nie w listopadzie</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotOctober" xml:space="preserve">
+    <value>Nie w październiku</value>
+  </data>
+  <data name="EditorStringId.FilterClauseIsNotSeptember" xml:space="preserve">
+    <value>Nie we wrześniu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotBeyondThisYear" xml:space="preserve">
+    <value>Nie jest po tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotEarlierThisMonth" xml:space="preserve">
+    <value>Nie jest wcześniej w tym miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotEarlierThisWeek" xml:space="preserve">
+    <value>Nie jest wcześniej w tym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotEarlierThisYear" xml:space="preserve">
+    <value>Nie jest wcześniej w tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotLastWeek" xml:space="preserve">
+    <value>Nie jest w poprzednim tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotLaterThisMonth" xml:space="preserve">
+    <value>Nie jest później w tym miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotLaterThisWeek" xml:space="preserve">
+    <value>Nie jest później w tym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotLaterThisYear" xml:space="preserve">
+    <value>Nie jest później w tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotNextWeek" xml:space="preserve">
+    <value>Nie jest w następnym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotPriorThisYear" xml:space="preserve">
+    <value>Nie jest przed tym rokiem</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotToday" xml:space="preserve">
+    <value>Nie przypada na dzisiaj</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotTomorrow" xml:space="preserve">
+    <value>Nie przypada na jutro</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotYesterday" xml:space="preserve">
+    <value>Nie przypada na wczoraj</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsLastMonth" xml:space="preserve">
+    <value>Jest w poprzednim miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsLastYear" xml:space="preserve">
+    <value>Jest w poprzednim roku</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNextMonth" xml:space="preserve">
+    <value>Jest w następnym miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNextYear" xml:space="preserve">
+    <value>Jest w następnym roku</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotLastMonth" xml:space="preserve">
+    <value>Nie jest w poprzednim miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotLastYear" xml:space="preserve">
+    <value>Nie jest w poprzednim roku</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotNextMonth" xml:space="preserve">
+    <value>Nie jest w następnym miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotNextYear" xml:space="preserve">
+    <value>Nie jest w następnym roku</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotThisMonth" xml:space="preserve">
+    <value>Nie jest w tym miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotThisWeek" xml:space="preserve">
+    <value>Nie jest w tym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNotThisYear" xml:space="preserve">
+    <value>Nie jest w tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsThisMonth" xml:space="preserve">
+    <value>Jest w tym miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsThisWeek" xml:space="preserve">
+    <value>Jest w tym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsThisYear" xml:space="preserve">
+    <value>Jest w tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseBetween" xml:space="preserve">
+    <value>Między</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsBeyondThisYear" xml:space="preserve">
+    <value>Jest po tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsEarlierThisMonth" xml:space="preserve">
+    <value>Jest wcześniej w tym miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsEarlierThisWeek" xml:space="preserve">
+    <value>Jest wcześniej w tym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsEarlierThisYear" xml:space="preserve">
+    <value>Jest wcześniej w tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsLastWeek" xml:space="preserve">
+    <value>Jest w poprzednim tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsLaterThisMonth" xml:space="preserve">
+    <value>Jest później w tym miesiącu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsLaterThisWeek" xml:space="preserve">
+    <value>Jest później w tym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsLaterThisYear" xml:space="preserve">
+    <value>Jest później w tym roku</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsNextWeek" xml:space="preserve">
+    <value>Jest w następnym tygodniu</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsPriorThisYear" xml:space="preserve">
+    <value>Jest przed tym rokiem</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsToday" xml:space="preserve">
+    <value>Przypada na dzisiaj</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsTomorrow" xml:space="preserve">
+    <value>Przypada na jutro</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseIsYesterday" xml:space="preserve">
+    <value>Przypada na wczoraj</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseNotBetween" xml:space="preserve">
+    <value>Nie między</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseNotContains" xml:space="preserve">
+    <value>Nie zawiera</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseNotEndsWith" xml:space="preserve">
+    <value>Nie kończy się na</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseNotIn" xml:space="preserve">
+    <value>Nie należy do</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseNotLike" xml:space="preserve">
+    <value>Nie pasuje do</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseNotStartsWith" xml:space="preserve">
+    <value>Nie zaczyna się od</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseBottom" xml:space="preserve">
+    <value>Najniższe</value>
+  </data>
+  <data name="EditorStringId.FilterPanelClauseTop" xml:space="preserve">
+    <value>Największe</value>
+  </data>
+  <data name="EditorStringId.ValidationErrorTag" xml:space="preserve">
+    <value>. Błąd. </value>
+  </data>
+  <data name="EditorStringId.ValidationServiceErrorsTag" xml:space="preserve">
+    <value> ale formularz nadal zawiera błędy ({0}).</value>
+  </data>
+  <data name="EditorStringId.ValidationSuccessTag" xml:space="preserve">
+    <value>. Wartość jest teraz poprawna</value>
+  </data>
+  <data name="EditorStringId.ValidationRowErrorsTag" xml:space="preserve">
+    <value> ale wiersz nadal zawiera błędy ({0}).</value>
+  </data>
+  <data name="EditorStringId.EmptySource" xml:space="preserve">
+    <value>Brak dostępnych danych</value>
+  </data>
+  <data name="EditorStringId.BrowsePathEdit_DropNullText" xml:space="preserve">
+    <value>Upuść tutaj plik/folder</value>
+  </data>
+  <data name="EditorStringId.EndNullText" xml:space="preserve">
+    <value>Data końcowa</value>
+  </data>
+  <data name="EditorStringId.StartNullText" xml:space="preserve">
+    <value>Data początkowa</value>
+  </data>
+  <data name="EditorStringId.PreviousWeek" xml:space="preserve">
+    <value>Poprzedni tydzień</value>
+  </data>
+  <data name="EditorStringId.ThisWeek" xml:space="preserve">
+    <value>Ten tydzień</value>
+  </data>
+  <data name="EditorStringId.NextWeek" xml:space="preserve">
+    <value>Następny tydzień</value>
+  </data>
+  <data name="EditorStringId.ThisMonth" xml:space="preserve">
+    <value>Ten miesiąc</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_None" xml:space="preserve">
+    <value>Brak</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_User" xml:space="preserve">
+    <value>Zdefiniowany przez użytkownika</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Custom" xml:space="preserve">
+    <value>Niestandardowy</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_DropDown" xml:space="preserve">
+    <value>Rozwijany</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Regular" xml:space="preserve">
+    <value>Standardowy</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Right" xml:space="preserve">
+    <value>W prawo</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Left" xml:space="preserve">
+    <value>W lewo</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Up" xml:space="preserve">
+    <value>W górę</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Down" xml:space="preserve">
+    <value>W dół</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Cancel" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Apply" xml:space="preserve">
+    <value>Zastosuj</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Plus" xml:space="preserve">
+    <value>Plus</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Minus" xml:space="preserve">
+    <value>Minus</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Redo" xml:space="preserve">
+    <value>Wykonaj ponownie</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Undo" xml:space="preserve">
+    <value>Cofnąć</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Refresh" xml:space="preserve">
+    <value>Odśwież</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Search" xml:space="preserve">
+    <value>Wyszukaj</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_NextPage" xml:space="preserve">
+    <value>Następna strona</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_PrevPage" xml:space="preserve">
+    <value>Poprzednia strona</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Last" xml:space="preserve">
+    <value>Ostatni</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_First" xml:space="preserve">
+    <value>Pierwszy</value>
+  </data>
+  <data name="EditorStringId.EditorButtonGlyphHelpText_Edit" xml:space="preserve">
+    <value>Edytuj</value>
+  </data>
+  <data name="EditorStringId.EditorButtonDeleteHelpText" xml:space="preserve">
+    <value>Usuń</value>
+  </data>
+  <data name="EditorStringId.EditorButtonDateHelpText" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="EditorStringId.EditorButtonTimeHelpText" xml:space="preserve">
+    <value>Czas</value>
+  </data>
+  <data name="EditorStringId.EditorButtonDateAndTimeHelpText" xml:space="preserve">
+    <value>Data i godzina</value>
+  </data>
+  <data name="EditorStringId.EditorButtonDefaultHelpText" xml:space="preserve">
+    <value>Domyślny</value>
+  </data>
+  <data name="EditorStringId.Accordion_PaneToggleButton" xml:space="preserve">
+    <value>Nawigacja</value>
+  </data>
+  <data name="EditorStringId.Accordion_BadgeNew" xml:space="preserve">
+    <value>Nowy</value>
+  </data>
+  <data name="EditorStringId.Accordion_BadgeAttention" xml:space="preserve">
+    <value>Uwaga</value>
+  </data>
+  <data name="EditorStringId.Accordion_BadgeInformational" xml:space="preserve">
+    <value>Informacyjny</value>
+  </data>
+  <data name="EditorStringId.Accordion_BadgeSuccess" xml:space="preserve">
+    <value>Powodzenie</value>
+  </data>
+  <data name="EditorStringId.Accordion_BadgeCaution" xml:space="preserve">
+    <value>Ostrzeżenie</value>
+  </data>
+  <data name="EditorStringId.Accordion_BadgeCritical" xml:space="preserve">
+    <value>Krytyczny</value>
+  </data>
+  <data name="GridControlStringId.CellPeerName" xml:space="preserve">
+    <value>Wiersz {0}, Kolumna {1}: {2}</value>
+  </data>
+  <data name="GridControlStringId.PeerNodeLevel" xml:space="preserve">
+    <value>Poziom {0}</value>
+  </data>
+  <data name="GridControlStringId.CellPeerNameIndexes" xml:space="preserve">
+    <value>Wiersz {0} z {1}, Kolumna {2}, Kolumna {3} z {4}: {5}</value>
+  </data>
+  <data name="GridControlStringId.CellPeerNameWithoutRowCount" xml:space="preserve">
+    <value>Wiersz {0}, Kolumna {1}, Kolumna {2} z {3}: {4}</value>
+  </data>
+  <data name="GridControlStringId.CellPeerNameWithPagesIndexes" xml:space="preserve">
+    <value>Strona {0} z {1}, Wiersz {2} z {3}, Kolumna {4}, Kolumna {5} z {6}: {7}</value>
+  </data>
+  <data name="GridControlStringId.CellPeerNameWithPagesIndexesWithoutPageCount" xml:space="preserve">
+    <value>Strona {0}, Wiersz {1} z {2}, Kolumna {3}, Kolumna {4} z {5}: {6}</value>
+  </data>
+  <data name="GridControlStringId.UnknownCount" xml:space="preserve">
+    <value>Nieznana</value>
+  </data>
+  <data name="GridControlStringId.AutoFilterCellPeerName" xml:space="preserve">
+    <value>Wiersz automatycznego filtrowania, Kolumna {0}, {1}: {2}</value>
+  </data>
+  <data name="GridControlStringId.NewItemRowCellPeerName" xml:space="preserve">
+    <value>Wiersz nowego elementu, kolumna {0}, kolumna {1} z {2} : {3}</value>
+  </data>
+  <data name="GridControlStringId.GridGroupPanelText" xml:space="preserve">
+    <value>Przeciągnij tutaj nagłówek kolumny, aby grupować według tej kolumny</value>
+  </data>
+  <data name="GridControlStringId.ErrorWindowTitle" xml:space="preserve">
+    <value>Błąd</value>
+  </data>
+  <data name="GridControlStringId.InvalidRowExceptionMessage" xml:space="preserve">
+    <value>Czy chcesz poprawić wartość?</value>
+  </data>
+  <data name="GridControlStringId.GridOutlookIntervals" xml:space="preserve">
+    <value>Starsze;W zeszłym miesiącu;Wcześniej w tym miesiącu;Trzy tygodnie temu;Dwa tygodnie temu;W zeszłym tygodniu;;;;;;;;Wczoraj;Dzisiaj;Jutro;;;;;;;;W przyszłym tygodniu;Za dwa tygodnie;Za trzy tygodnie;Później w tym miesiącu;W przyszłym miesiącu;Po przyszłym miesiącu;</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupSummaryFormatString_Count" xml:space="preserve">
+    <value>Licznik={0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupSummaryFormatString_Min" xml:space="preserve">
+    <value>Min dla {1} wynosi {0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupSummaryFormatString_Max" xml:space="preserve">
+    <value>Max dla {1} wynosi {0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupSummaryFormatString_Avg" xml:space="preserve">
+    <value>Śr. dla {1} wynosi {0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupSummaryFormatString_Sum" xml:space="preserve">
+    <value>Suma dla {1} wynosi {0:0.##}</value>
+  </data>
+  <data name="GridControlStringId.DefaultTotalSummaryFormatStringInSameColumn_Count" xml:space="preserve">
+    <value>Licznik={0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultTotalSummaryFormatStringInSameColumn_Min" xml:space="preserve">
+    <value>Min={0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultTotalSummaryFormatStringInSameColumn_Max" xml:space="preserve">
+    <value>Max={0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultTotalSummaryFormatStringInSameColumn_Avg" xml:space="preserve">
+    <value>Śr.={0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultTotalSummaryFormatStringInSameColumn_Sum" xml:space="preserve">
+    <value>Suma={0:0.##}</value>
+  </data>
+  <data name="GridControlStringId.DefaultTotalSummaryFormatString_Count" xml:space="preserve">
+    <value>Licznik={0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultTotalSummaryFormatString_Min" xml:space="preserve">
+    <value>Min dla {1} wynosi {0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultTotalSummaryFormatString_Max" xml:space="preserve">
+    <value>Max dla {1} wynosi {0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultTotalSummaryFormatString_Avg" xml:space="preserve">
+    <value>Śr. dla {1} wynosi {0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultTotalSummaryFormatString_Sum" xml:space="preserve">
+    <value>Suma dla {1} wynosi {0:0.##}</value>
+  </data>
+  <data name="GridControlStringId.PopupFilterAll" xml:space="preserve">
+    <value>(Wszystkie)</value>
+  </data>
+  <data name="GridControlStringId.PopupFilterBlanks" xml:space="preserve">
+    <value>(Puste)</value>
+  </data>
+  <data name="GridControlStringId.PopupFilterNonBlanks" xml:space="preserve">
+    <value>(Niepuste)</value>
+  </data>
+  <data name="GridControlStringId.ColumnChooserCaption" xml:space="preserve">
+    <value>Wybór kolumn</value>
+  </data>
+  <data name="GridControlStringId.ColumnBandChooserCaption" xml:space="preserve">
+    <value>Dostosowywanie</value>
+  </data>
+  <data name="GridControlStringId.ColumnChooserCaptionForMasterDetail" xml:space="preserve">
+    <value>{0}: Wybór kolumn</value>
+  </data>
+  <data name="GridControlStringId.ColumnChooserDragText" xml:space="preserve">
+    <value>Przeciągnij tutaj kolumnę, aby dostosować układ</value>
+  </data>
+  <data name="GridControlStringId.BandChooserDragText" xml:space="preserve">
+    <value>Przeciągnij tutaj pasmo, aby dostosować układ</value>
+  </data>
+  <data name="GridControlStringId.ColumnBandChooserColumnsTabCaption" xml:space="preserve">
+    <value>Kolumny</value>
+  </data>
+  <data name="GridControlStringId.ColumnBandChooserBandsTabCaption" xml:space="preserve">
+    <value>Pasma</value>
+  </data>
+  <data name="GridControlStringId.GridNewRowText" xml:space="preserve">
+    <value>Kliknij tutaj, aby dodać nowy wiersz</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupSearchScopeDay" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupSearchScopeMonth" xml:space="preserve">
+    <value>Miesiąc</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupSearchScopeYear" xml:space="preserve">
+    <value>Rok</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupSearchScopeAll" xml:space="preserve">
+    <value>Wszystkie</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupValuesTabCaption" xml:space="preserve">
+    <value>WARTOŚCI FILTRU</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupFilterRulesTabCaption" xml:space="preserve">
+    <value>REGUŁY FILTRU</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupClearFilter" xml:space="preserve">
+    <value>Wyczyść filtr</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupFilterBetweenFrom" xml:space="preserve">
+    <value>Od: </value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupFilterBetweenTo" xml:space="preserve">
+    <value>Do: </value>
+  </data>
+  <data name="GridControlStringId.AddCurrentSelectionToFilter" xml:space="preserve">
+    <value>Dodaj bieżące zaznaczenie do filtru</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupSearchNullText" xml:space="preserve">
+    <value>Szukaj</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupSearchNullTextAll" xml:space="preserve">
+    <value>Szukaj (wszystkie)</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupSearchNullTextYear" xml:space="preserve">
+    <value>Szukaj roku</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupSearchNullTextMonth" xml:space="preserve">
+    <value>Szukaj miesiąca</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupSearchNullTextDate" xml:space="preserve">
+    <value>Szukaj daty</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupEnterValue" xml:space="preserve">
+    <value>Wprowadź wartość...</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupSelectValue" xml:space="preserve">
+    <value>Wybierz wartość...</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupSelectDate" xml:space="preserve">
+    <value>Wybierz datę...</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupConditionPeer" xml:space="preserve">
+    <value>Warunek filtru</value>
+  </data>
+  <data name="GridControlStringId.ExcelColumnFilterPopupValuePeer" xml:space="preserve">
+    <value>Wartość filtru</value>
+  </data>
+  <data name="GridControlStringId.ExtendedColumnChooserSearchColumns" xml:space="preserve">
+    <value>Szukaj kolumn...</value>
+  </data>
+  <data name="GridControlStringId.ExtendedColumnChooserSearchColumnsAndBands" xml:space="preserve">
+    <value>Szukaj kolumn i pasm...</value>
+  </data>
+  <data name="GridControlStringId.MenuGroupPanelFullCollapse" xml:space="preserve">
+    <value>Zwiń wszystko</value>
+  </data>
+  <data name="GridControlStringId.MenuGroupPanelFullExpand" xml:space="preserve">
+    <value>Rozwiń wszystko</value>
+  </data>
+  <data name="GridControlStringId.MenuGroupPanelClearGrouping" xml:space="preserve">
+    <value>Wyczyść grupowanie</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnSortAscending" xml:space="preserve">
+    <value>Sortuj rosnąco</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnSortDescending" xml:space="preserve">
+    <value>Sortuj malejąco</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnSortBySummaryAscending" xml:space="preserve">
+    <value>Rosnąco</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnSortBySummaryDescending" xml:space="preserve">
+    <value>Malejąco</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnClearSorting" xml:space="preserve">
+    <value>Wyczyść sortowanie</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnUnGroup" xml:space="preserve">
+    <value>Rozgrupuj</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnGroup" xml:space="preserve">
+    <value>Grupuj według tej kolumny</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnShowGroupPanel" xml:space="preserve">
+    <value>Pokaż panel grupowania</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnHideGroupPanel" xml:space="preserve">
+    <value>Ukryj panel grupowania</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnResetGroupSummarySort" xml:space="preserve">
+    <value>Wyczyść sortowanie według podsumowań</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnSortGroupBySummaryMenu" xml:space="preserve">
+    <value>Sortuj według podsumowań</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnGroupSummarySortFormat" xml:space="preserve">
+    <value>{1} według '{0}' - {2}</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnGroupSummaryEditor" xml:space="preserve">
+    <value>Edytor podsumowań grup...</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnShowColumnChooser" xml:space="preserve">
+    <value>Pokaż selektor kolumn</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnHideColumnChooser" xml:space="preserve">
+    <value>Ukryj selektor kolumn</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnShowColumnBandChooser" xml:space="preserve">
+    <value>Pokaż selektor kolumn/pasm</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnHideColumnBandChooser" xml:space="preserve">
+    <value>Ukryj selektor kolumn/pasm</value>
+  </data>
+  <data name="GridControlStringId.MenuFooterSum" xml:space="preserve">
+    <value>Suma</value>
+  </data>
+  <data name="GridControlStringId.MenuFooterMax" xml:space="preserve">
+    <value>Maks.</value>
+  </data>
+  <data name="GridControlStringId.MenuFooterMin" xml:space="preserve">
+    <value>Min</value>
+  </data>
+  <data name="GridControlStringId.MenuFooterCount" xml:space="preserve">
+    <value>Licznik</value>
+  </data>
+  <data name="GridControlStringId.MenuFooterAverage" xml:space="preserve">
+    <value>Średnia</value>
+  </data>
+  <data name="GridControlStringId.MenuFooterCustomize" xml:space="preserve">
+    <value>Dostosuj...</value>
+  </data>
+  <data name="GridControlStringId.MenuFooterRowCount" xml:space="preserve">
+    <value>Wyświetlaj liczbę wierszy</value>
+  </data>
+  <data name="GridControlStringId.GroupSummaryEditorFormCaption" xml:space="preserve">
+    <value>Podsumowania grup</value>
+  </data>
+  <data name="GridControlStringId.TotalSummaryEditorFormCaption" xml:space="preserve">
+    <value>Podsumowania dla '{0}'</value>
+  </data>
+  <data name="GridControlStringId.TotalSummaryPanelEditorFormCaption" xml:space="preserve">
+    <value>Podsumowania widoku</value>
+  </data>
+  <data name="GridControlStringId.SummaryEditorFormItemsTabCaption" xml:space="preserve">
+    <value>Elementy</value>
+  </data>
+  <data name="GridControlStringId.SummaryEditorFormOrderTabCaption" xml:space="preserve">
+    <value>Kolejność</value>
+  </data>
+  <data name="GridControlStringId.SummaryEditorFormOrderLeftSide" xml:space="preserve">
+    <value>Lewa strona:</value>
+  </data>
+  <data name="GridControlStringId.SummaryEditorFormOrderRightSide" xml:space="preserve">
+    <value>Prawa strona:</value>
+  </data>
+  <data name="GridControlStringId.SummaryEditorFormOrderAndAlignmentTabCaption" xml:space="preserve">
+    <value>Kolejność i wyrównanie</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnBestFit" xml:space="preserve">
+    <value>Autodopasowanie</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnBestFitColumns" xml:space="preserve">
+    <value>Autodopasowanie (wszystkie kolumny)</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnClearFilter" xml:space="preserve">
+    <value>Wyczyść filtr</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnFilterEditor" xml:space="preserve">
+    <value>Edytor filtrów...</value>
+  </data>
+  <data name="GridControlStringId.FilterEditorTitle" xml:space="preserve">
+    <value>Edytor filtru</value>
+  </data>
+  <data name="GridControlStringId.FilterEditorNotEditableMessage" xml:space="preserve">
+    <value>GridControl nie zawiera kolumny, do której można zastosować filtr.</value>
+  </data>
+  <data name="GridControlStringId.FilterPanelCaptionFormatStringForMasterDetail" xml:space="preserve">
+    <value>Filtr {0}:</value>
+  </data>
+  <data name="GridControlStringId.ProgressWindowTitle" xml:space="preserve">
+    <value>Ładowanie danych</value>
+  </data>
+  <data name="GridControlStringId.ProgressWindowCancel" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="GridControlStringId.ProgressWindowTitleCancelling" xml:space="preserve">
+    <value>Anulowanie</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnFixedStyle" xml:space="preserve">
+    <value>Sposób przypięcia</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnFixedNone" xml:space="preserve">
+    <value>Brak</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnFixedLeft" xml:space="preserve">
+    <value>Z lewej</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnFixedRight" xml:space="preserve">
+    <value>Z prawej</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnShowSearchPanel" xml:space="preserve">
+    <value>Pokaż panel wyszukiwania</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnHideSearchPanel" xml:space="preserve">
+    <value>Ukryj panel wyszukiwania</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnGroupInterval" xml:space="preserve">
+    <value>Interwał grupowania</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnGroupIntervalNone" xml:space="preserve">
+    <value>Brak</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnGroupIntervalDay" xml:space="preserve">
+    <value>Dzień</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnGroupIntervalMonth" xml:space="preserve">
+    <value>Miesiąc</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnGroupIntervalYear" xml:space="preserve">
+    <value>Rok</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnGroupIntervalSmart" xml:space="preserve">
+    <value>Inteligentny</value>
+  </data>
+  <data name="GridControlStringId.SummaryEditorFormMoveItemUpCaption" xml:space="preserve">
+    <value>W górę</value>
+  </data>
+  <data name="GridControlStringId.SummaryEditorFormMoveItemDownCaption" xml:space="preserve">
+    <value>W dół</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnSortBySummaryAverage" xml:space="preserve">
+    <value>Średnia</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnSortBySummaryCount" xml:space="preserve">
+    <value>Licznik</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnSortBySummaryMax" xml:space="preserve">
+    <value>Maks.</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnSortBySummaryMin" xml:space="preserve">
+    <value>Min</value>
+  </data>
+  <data name="GridControlStringId.MenuColumnSortBySummarySum" xml:space="preserve">
+    <value>Suma</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupColumnSummaryFormatStringInSameColumn_Count" xml:space="preserve">
+    <value>Licznik={0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupColumnSummaryFormatStringInSameColumn_Min" xml:space="preserve">
+    <value>Min={0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupColumnSummaryFormatStringInSameColumn_Max" xml:space="preserve">
+    <value>Max={0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupColumnSummaryFormatStringInSameColumn_Avg" xml:space="preserve">
+    <value>Śr.={0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupColumnSummaryFormatStringInSameColumn_Sum" xml:space="preserve">
+    <value>Suma={0:0.##}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupColumnSummaryFormatString_Count" xml:space="preserve">
+    <value>Licznik={0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupColumnSummaryFormatString_Min" xml:space="preserve">
+    <value>Min dla {1} wynosi {0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupColumnSummaryFormatString_Max" xml:space="preserve">
+    <value>Max dla {1} wynosi {0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupColumnSummaryFormatString_Avg" xml:space="preserve">
+    <value>Śr. dla {1} wynosi {0}</value>
+  </data>
+  <data name="GridControlStringId.DefaultGroupColumnSummaryFormatString_Sum" xml:space="preserve">
+    <value>Suma dla {1} wynosi {0:0.##}</value>
+  </data>
+  <data name="GridControlStringId.ErrorPanelTextFormatString" xml:space="preserve">
+    <value>Wystąpił błąd podczas przetwarzania żądania do serwera ({0})</value>
+  </data>
+  <data name="GridControlStringId.DDExtensionsAddRows" xml:space="preserve">
+    <value>Dodawanie wierszy</value>
+  </data>
+  <data name="GridControlStringId.DDExtensionsCannotDropHere" xml:space="preserve">
+    <value>Nie można tutaj upuścić</value>
+  </data>
+  <data name="GridControlStringId.DDExtensionsDraggingMultipleRows" xml:space="preserve">
+    <value>Przeciąganie {0} wierszy</value>
+  </data>
+  <data name="GridControlStringId.DDExtensionsDraggingOneRow" xml:space="preserve">
+    <value>Przeciąganie 1 wiersza:</value>
+  </data>
+  <data name="GridControlStringId.DDExtensionsInsertAfter" xml:space="preserve">
+    <value>Wstawianie za wierszem:</value>
+  </data>
+  <data name="GridControlStringId.DDExtensionsInsertBefore" xml:space="preserve">
+    <value>Wstawianie przed wierszem:</value>
+  </data>
+  <data name="GridControlStringId.DDExtensionsMoveToChildrenCollection" xml:space="preserve">
+    <value>Przenoszenie do kolekcji elementów podrzędnych:</value>
+  </data>
+  <data name="GridControlStringId.DDExtensionsMoveToGroup" xml:space="preserve">
+    <value>Przenoszenie do grupy:</value>
+  </data>
+  <data name="GridControlStringId.DDExtensionsRow" xml:space="preserve">
+    <value>Wiersz</value>
+  </data>
+  <data name="GridControlStringId.MenuFooterCustom" xml:space="preserve">
+    <value>Niestandardowe</value>
+  </data>
+  <data name="GridControlStringId.InvalidValueErrorMessage" xml:space="preserve">
+    <value>Nieprawidłowa wartość</value>
+  </data>
+  <data name="GridControlStringId.CheckboxSelectorColumnCaption" xml:space="preserve">
+    <value>Wybór</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_ShowAllFilterName" xml:space="preserve">
+    <value>Pokaż wszystko</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_FilterBySpecificDateFilterName" xml:space="preserve">
+    <value>Filtrowanie według określonej daty</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_PriorToThisYearFilterName" xml:space="preserve">
+    <value>Przed tym rokiem</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_EarlierThisYearFilterName" xml:space="preserve">
+    <value>Wcześniej w tym roku</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_EarlierThisMonthFilterName" xml:space="preserve">
+    <value>Wcześniej w tym miesiącu</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_LastWeekFilterName" xml:space="preserve">
+    <value>Poprzedni tydzień</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_EarlierThisWeekFilterName" xml:space="preserve">
+    <value>Wcześniej w tym tygodniu</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_YesterdayFilterName" xml:space="preserve">
+    <value>Wczoraj</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_TodayFilterName" xml:space="preserve">
+    <value>Dzisiaj</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_TomorrowFilterName" xml:space="preserve">
+    <value>Jutro</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_LaterThisWeekFilterName" xml:space="preserve">
+    <value>Później w tym tygodniu</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_NextWeekFilterName" xml:space="preserve">
+    <value>Następny tydzień</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_LaterThisMonthFilterName" xml:space="preserve">
+    <value>Później w tym miesiącu</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_LaterThisYearFilterName" xml:space="preserve">
+    <value>Później w tym roku</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_BeyondThisYearFilterName" xml:space="preserve">
+    <value>Po tym roku</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_BeyondFilterName" xml:space="preserve">
+    <value>Później</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_ThisWeekFilterName" xml:space="preserve">
+    <value>W tym tygodniu</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_ThisMonthFilterName" xml:space="preserve">
+    <value>W tym miesiącu</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_EarlierFilterName" xml:space="preserve">
+    <value>Wcześniej</value>
+  </data>
+  <data name="GridControlStringId.DateFiltering_EmptyFilterName" xml:space="preserve">
+    <value>Puste</value>
+  </data>
+  <data name="GridControlStringId.GridCardExpandButtonTooltip" xml:space="preserve">
+    <value>Rozwiń kartę</value>
+  </data>
+  <data name="GridControlStringId.GridCardCollapseButtonTooltip" xml:space="preserve">
+    <value>Zwiń kartę</value>
+  </data>
+  <data name="GridControlStringId.NavigationMoveFirstRow" xml:space="preserve">
+    <value>Pierwszy</value>
+  </data>
+  <data name="GridControlStringId.NavigationMovePrevPage" xml:space="preserve">
+    <value>Poprzednia strona</value>
+  </data>
+  <data name="GridControlStringId.NavigationMovePrevRow" xml:space="preserve">
+    <value>Wstecz</value>
+  </data>
+  <data name="GridControlStringId.NavigationMoveNextRow" xml:space="preserve">
+    <value>Dalej</value>
+  </data>
+  <data name="GridControlStringId.NavigationMoveNextPage" xml:space="preserve">
+    <value>Następna strona</value>
+  </data>
+  <data name="GridControlStringId.NavigationMoveLastRow" xml:space="preserve">
+    <value>Ostatni</value>
+  </data>
+  <data name="GridControlStringId.NavigationAddNewRow" xml:space="preserve">
+    <value>Dołącz</value>
+  </data>
+  <data name="GridControlStringId.NavigationDeleteFocusedRow" xml:space="preserve">
+    <value>Usuń</value>
+  </data>
+  <data name="GridControlStringId.NavigationEditFocusedRow" xml:space="preserve">
+    <value>Edytuj</value>
+  </data>
+  <data name="GridControlStringId.NavigationRecord" xml:space="preserve">
+    <value>Rekord {0} z {1}</value>
+  </data>
+  <data name="GridControlStringId.EditForm_CancelButton" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="GridControlStringId.EditForm_UpdateButton" xml:space="preserve">
+    <value>Aktualizuj</value>
+  </data>
+  <data name="GridControlStringId.EditForm_Cancel" xml:space="preserve">
+    <value>Czy chcesz anulować edycję?</value>
+  </data>
+  <data name="GridControlStringId.EditForm_Modified" xml:space="preserve">
+    <value>Twoje dane zostały zmodyfikowane. Czy chcesz zapisać zmiany?</value>
+  </data>
+  <data name="GridControlStringId.EditForm_Warning" xml:space="preserve">
+    <value>Ostrzeżenie</value>
+  </data>
+  <data name="GridControlStringId.MenuRowFixedTop" xml:space="preserve">
+    <value>Góra</value>
+  </data>
+  <data name="GridControlStringId.MenuRowFixedNone" xml:space="preserve">
+    <value>Brak</value>
+  </data>
+  <data name="GridControlStringId.MenuRowFixedBottom" xml:space="preserve">
+    <value>Dół</value>
+  </data>
+  <data name="GridControlStringId.MenuCompactModeShowInGroups" xml:space="preserve">
+    <value>Wyświetlaj w grupach</value>
+  </data>
+  <data name="GridControlStringId.CompactModeNoneColumn" xml:space="preserve">
+    <value>Brak</value>
+  </data>
+  <data name="GridControlStringId.CompactModeAscendingOrder" xml:space="preserve">
+    <value>Rosnąco</value>
+  </data>
+  <data name="GridControlStringId.CompactModeDescendingOrder" xml:space="preserve">
+    <value>Malejąco</value>
+  </data>
+  <data name="GridControlStringId.CompactModeBy" xml:space="preserve">
+    <value>Według</value>
+  </data>
+  <data name="GridControlStringId.CompactModeFilter" xml:space="preserve">
+    <value>Filtr</value>
+  </data>
+  <data name="GridControlStringId.MenuCompactModeArrangeBy" xml:space="preserve">
+    <value>Uporządkuj według</value>
+  </data>
+  <data name="GridControlStringId.MenuCompactModeReverseSort" xml:space="preserve">
+    <value>Odwróć sortowanie</value>
+  </data>
+  <data name="GridControlStringId.LoadingRowRetry" xml:space="preserve">
+    <value>Ponów próbę</value>
+  </data>
+  <data name="GridControlStringId.LoadingRowRefresh" xml:space="preserve">
+    <value>Odśwież dane</value>
+  </data>
+  <data name="GridControlStringId.LoadingRowLoadMore" xml:space="preserve">
+    <value>Załaduj więcej</value>
+  </data>
+  <data name="GridControlStringId.NoRecords" xml:space="preserve">
+    <value>Brak rekordów</value>
+  </data>
+  <data name="GridControlStringId.NoRecordsFound" xml:space="preserve">
+    <value>Nie znaleziono rekordów</value>
+  </data>
+  <data name="GridControlStringId.LoadingRowRefreshMessage" xml:space="preserve">
+    <value>Dodano nowe wiersze</value>
+  </data>
+  <data name="GridControlStringId.DeletionErrorCaption" xml:space="preserve">
+    <value>Nieudana operacja usunięcia</value>
+  </data>
+  <data name="GridControlStringId.UpdateRowButtonsUpdate" xml:space="preserve">
+    <value>Aktualizuj</value>
+  </data>
+  <data name="GridControlStringId.UpdateRowButtonsCancel" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="GridControlStringId.UpdateRowButtonsAdd" xml:space="preserve">
+    <value>Dodaj</value>
+  </data>
+  <data name="GridControlStringId.FilterCriteriaDefault" xml:space="preserve">
+    <value>Domyślne</value>
+  </data>
+  <data name="GridControlStringId.AutoFilterNullText" xml:space="preserve">
+    <value>Filtruj...</value>
+  </data>
+  <data name="GridControlStringId.RefreshDataSourceFailed" xml:space="preserve">
+    <value>Nie udało się odświeżyć źródła danych</value>
+  </data>
+  <data name="GridControlStringId.DialogEditFormBehavior_Save" xml:space="preserve">
+    <value>Zapisz</value>
+  </data>
+  <data name="GridControlStringId.DialogEditFormBehavior_Cancel" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="GridControlStringId.HeaderFiltered" xml:space="preserve">
+    <value>Filtrowana</value>
+  </data>
+  <data name="GridControlStringId.FilterEditorPropertyPeer" xml:space="preserve">
+    <value>Właściwość {0}</value>
+  </data>
+  <data name="GridControlStringId.FilterEditorRemoveConditionPeer" xml:space="preserve">
+    <value>Usuń warunek lub grupę</value>
+  </data>
+  <data name="GridControlStringId.FilterEditorAddChildConditionPeer" xml:space="preserve">
+    <value>Dodaj zagnieżdżony warunek lub grupę</value>
+  </data>
+  <data name="GridControlStringId.FilterEditorCustomExpression" xml:space="preserve">
+    <value>Wyrażenie niestandardowe</value>
+  </data>
+  <data name="GridControlStringId.FilterEditorAddNewConditionPeer" xml:space="preserve">
+    <value>Dodaj nowy warunek</value>
+  </data>
+  <data name="GridControlStringId.FilterEditorOperatorPeer" xml:space="preserve">
+    <value>Operator</value>
+  </data>
+  <data name="GridControlStringId.FilterPanelEnablePeer" xml:space="preserve">
+    <value>Włącz filtr</value>
+  </data>
+  <data name="GridControlStringId.FilterPanelExpandPeer" xml:space="preserve">
+    <value>Rozwiń panel</value>
+  </data>
+  <data name="GridControlStringId.FilterPanelCollapsePeer" xml:space="preserve">
+    <value>Zwiń panel</value>
+  </data>
+  <data name="GridControlStringId.FilterPanelMRUPeer" xml:space="preserve">
+    <value>Ostatnio używane filtry</value>
+  </data>
+  <data name="GridControlStringId.FilterPanelEditPeer" xml:space="preserve">
+    <value>Edytuj filtr</value>
+  </data>
+  <data name="GridControlStringId.FilterPanelClearPeer" xml:space="preserve">
+    <value>Wyczyść filtr</value>
+  </data>
+  <data name="FilterPanelLocalizerStringId.FromSeparator" xml:space="preserve">
+    <value>od</value>
+  </data>
+  <data name="FilterPanelLocalizerStringId.ToSeparator" xml:space="preserve">
+    <value>do</value>
+  </data>
+  <data name="FilterPanelLocalizerStringId.AndSeparator" xml:space="preserve">
+    <value>i</value>
+  </data>
+  <data name="FilterPanelLocalizerStringId.EmptyFilterText" xml:space="preserve">
+    <value>Brak zastosowanego filtru</value>
+  </data>
+</root>

@@ -1,0 +1,28 @@
+@* Chooses the component that displays a page. *@
+
+@switch (Page)
+{
+    case MessagesViewModel messages:
+        <CascadingValue Value="messages" IsFixed="true"><MessagesPage /></CascadingValue>
+        break;
+    case RulesViewModel rules:
+        <CascadingValue Value="rules" IsFixed="true"><RulesPage /></CascadingValue>
+        break;
+    case TrustedSendersViewModel senders:
+        <CascadingValue Value="senders" IsFixed="true"><TrustedSendersPage /></CascadingValue>
+        break;
+    case HistoryViewModel history:
+        <CascadingValue Value="history" IsFixed="true"><HistoryPage /></CascadingValue>
+        break;
+    case AccountsViewModel accounts:
+        <CascadingValue Value="accounts" IsFixed="true"><AccountsPage /></CascadingValue>
+        break;
+    case SettingsViewModel settings:
+        <CascadingValue Value="settings" IsFixed="true"><SettingsPage /></CascadingValue>
+        break;
+}
+
+@code {
+    [Parameter, EditorRequired]
+    public object? Page { get; set; }
+}

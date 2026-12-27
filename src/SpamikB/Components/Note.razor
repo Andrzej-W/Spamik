@@ -1,0 +1,19 @@
+@* Text with an icon: a warning or information. *@
+
+@if (!string.IsNullOrEmpty(Text))
+{
+    <div class="note">
+        <svg class="note-icon" aria-hidden="true">
+            <use href="_content/DevExpress.Images.Blazor/fluent-colored-16.svg#@(IsWarning ? "warning" : "info")" />
+        </svg>
+        <span>@Text</span>
+    </div>
+}
+
+@code {
+    [Parameter, EditorRequired]
+    public string? Text { get; set; }
+
+    [Parameter]
+    public bool IsWarning { get; set; }
+}

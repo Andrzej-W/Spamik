@@ -1,0 +1,10 @@
+<Project>
+
+  <!-- The WebView2 package also adds its WPF control, which is not used here and needs another version of WindowsBase. -->
+  <Target Name="RemoveWpfWebView" BeforeTargets="ResolveAssemblyReferences">
+    <ItemGroup>
+      <Reference Remove="@(Reference)" Condition="'%(Filename)' == 'Microsoft.Web.WebView2.Wpf'" />
+    </ItemGroup>
+  </Target>
+
+</Project>

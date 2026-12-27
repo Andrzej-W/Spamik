@@ -1,0 +1,42 @@
+@* Displays open dialogs. Later ones cover the earlier ones. *@
+@inherits ViewComponent
+@inject BlazorDialogs Dialogs
+
+@foreach (var dialog in Dialogs.Open)
+{
+    <ReportingBoundary @key="dialog" Failed="() => Dialogs.Abandon(dialog)">
+        <CascadingValue Value="dialog" IsFixed="true">
+            @switch (dialog.Content)
+            {
+                case Question:
+                case ErrorMessage:
+                    <MessageDialog />
+                    break;
+                case PasswordViewModel password:
+                    <CascadingValue Value="password" IsFixed="true"><PasswordDialog /></CascadingValue>
+                    break;
+                case AccountEditorViewModel account:
+                    <CascadingValue Value="account" IsFixed="true"><AccountDialog /></CascadingValue>
+                    break;
+                case MatchesViewModel matches:
+                    <CascadingValue Value="matches" IsFixed="true"><MatchesDialog /></CascadingValue>
+                    break;
+            }
+        </CascadingValue>
+    </ReportingBoundary>
+}
+
+@code {
+    protected override void OnInitialized() => Dialogs.Changed += OnDialogsChanged;
+
+    protected override void OnAfterRender(bool firstRender) => Dialogs.IsPageReady = true;
+
+    protected override void Dispose(bool disposing)
+    {
+        Dialogs.Changed -= OnDialogsChanged;
+        Dialogs.IsPageReady = false;
+        base.Dispose(disposing);
+    }
+
+    private void OnDialogsChanged(object? sender, EventArgs e) => StateHasChanged();
+}

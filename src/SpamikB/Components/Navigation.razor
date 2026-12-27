@@ -1,0 +1,99 @@
+@* Navigation pane. Items at its bottom are in a separate accordion, so they stay visible when there are many accounts. *@
+@inherits ViewComponent
+@inject MainViewModel Main
+
+<DxGridLayout CssClass="navigation">
+    <Rows>
+        <DxGridLayoutRow Height="minmax(0, 1fr)" />
+        <DxGridLayoutRow Height="auto" />
+    </Rows>
+    <Columns>
+        <DxGridLayoutColumn Width="minmax(0, 1fr)" />
+    </Columns>
+    <Items>
+        <DxGridLayoutItem Row="0" Column="0" CssClass="navigation-top">
+            <Template>
+                <DxAccordion @ref="topItems" SelectionMode="NavigationSelectionMode.Single" ExpandMode="AccordionExpandMode.MultipleOrNone"
+                             RootItemExpandButtonDisplayMode="AccordionExpandButtonDisplayMode.End">
+                    <Items>
+                        @foreach (var item in Main.Items.Where(item => !item.IsAtBottom))
+                        {
+                            @Render(item)
+                        }
+                    </Items>
+                </DxAccordion>
+            </Template>
+        </DxGridLayoutItem>
+        <DxGridLayoutItem Row="1" Column="0">
+            <Template>
+                <DxAccordion @ref="bottomItems" SelectionMode="NavigationSelectionMode.Single"
+                             RootItemExpandButtonDisplayMode="AccordionExpandButtonDisplayMode.End">
+                    <Items>
+                        @foreach (var item in Main.Items.Where(item => item.IsAtBottom))
+                        {
+                            @Render(item)
+                        }
+                    </Items>
+                </DxAccordion>
+            </Template>
+        </DxGridLayoutItem>
+    </Items>
+</DxGridLayout>
+
+@code {
+    private DxAccordion? topItems;
+    private DxAccordion? bottomItems;
+
+    protected override void OnInitialized() => Observe(Main);
+
+    protected override void OnAfterRender(bool firstRender)
+    {
+        // The accordion selects a clicked item by itself, but the user may decide to stay on the previous page.
+        var selected = Main.SelectedItem;
+        Select(topItems!, selected is { IsAtBottom: false } ? selected : null);
+        Select(bottomItems!, selected is { IsAtBottom: true } ? selected : null);
+    }
+
+    private static void Select(DxAccordion accordion, NavigationItem? item)
+    {
+        if (item is null)
+        {
+            accordion.ClearSelection();
+        }
+        else if (accordion.GetSelectedItemInfo()?.Name != GetName(item))
+        {
+            accordion.SelectItem(info => info.Name == GetName(item));
+        }
+    }
+
+    /// <summary>Returns a unique name. Titles of accounts can repeat.</summary>
+    private static string GetName(NavigationItem item) =>
+        item.Page is FolderPage folder ? $"{folder.AccountId} {folder.Folder}" : item.Page?.GetType().Name ?? "";
+
+    private RenderFragment Render(NavigationItem item) =>
+        @<DxAccordionItem @key="item" Name="@GetName(item)" Text="@item.Title" IconUrl="@IconNames.Get(item.Icon).PaletteNeutral"
+                          CssClass="@(item.HasError ? "has-error" : null)" AllowSelection="item.CanSelect" Expanded="true"
+                          Click="() => Open(item)">
+            <HeaderTextTemplate>
+                <span class="navigation-text" title="@item.Title">@item.Title</span>
+                @if (item.Badge is not null)
+                {
+                    <span class="@(item.HasError ? "badge badge-error" : "badge")">@item.Badge</span>
+                }
+            </HeaderTextTemplate>
+            <Items>
+                @foreach (var child in item.Children)
+                {
+                    @Render(child)
+                }
+            </Items>
+        </DxAccordionItem>;
+
+    private void Open(NavigationItem item)
+    {
+        if (item.CanSelect)
+        {
+            Main.SelectedItem = item;
+        }
+    }
+}

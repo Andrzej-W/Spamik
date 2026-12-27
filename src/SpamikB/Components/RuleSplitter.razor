@@ -1,0 +1,27 @@
+@* Table in the upper part of a page and the rule editor in the lower one. The user can move the border between them. *@
+
+<DxSplitter Orientation="Orientation.Vertical" Width="100%" Height="100%" CssClass="rule-splitter">
+    <Panes>
+        <DxSplitterPane MinSize="9rem" CssClass="splitter-pane">
+            @ChildContent
+        </DxSplitterPane>
+        <DxSplitterPane Size="17.5rem" MinSize="9.5rem" CssClass="splitter-pane panel">
+            <CascadingValue Value="editor" IsFixed="true">
+                <RuleEditor />
+            </CascadingValue>
+        </DxSplitterPane>
+    </Panes>
+</DxSplitter>
+
+@code {
+    private RuleEditorViewModel editor = null!;
+
+    /// <summary>View model of the editor. Its type is not public, so it cannot be used here.</summary>
+    [Parameter, EditorRequired]
+    public object Editor { get; set; } = null!;
+
+    [Parameter, EditorRequired]
+    public RenderFragment? ChildContent { get; set; }
+
+    protected override void OnInitialized() => editor = (RuleEditorViewModel)Editor;
+}

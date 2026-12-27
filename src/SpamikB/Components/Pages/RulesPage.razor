@@ -1,0 +1,73 @@
+@* All rules with their statistics and the editor of the selected one. *@
+@inherits ViewComponent
+
+<DxGridLayout CssClass="page-layout" RowSpacing="0.5rem">
+    <Rows>
+        <DxGridLayoutRow Height="auto" />
+        <DxGridLayoutRow Height="minmax(0, 1fr)" />
+    </Rows>
+    <Columns>
+        <DxGridLayoutColumn Width="minmax(0, 1fr)" />
+    </Columns>
+    <Items>
+        <DxGridLayoutItem Row="0" Column="0">
+            <Template>
+                <PageHeader Title="@Strings.NavRules">
+                    <Buttons>
+                        <CommandButton Text="@Strings.DeleteUnusedRules" Icon="@Icons.Delete" Hint="@Strings.DeleteUnusedRulesHint"
+                                       Command="Rules.DeleteUnusedCommand" />
+                        <ColumnsButton Table="() => table" />
+                    </Buttons>
+                </PageHeader>
+            </Template>
+        </DxGridLayoutItem>
+        <DxGridLayoutItem Row="1" Column="0">
+            <Template>
+                <RuleSplitter Editor="Rules.Editor">
+                    <Table @ref="table" LayoutName="Rules" Columns="Columns" Rows="rows" SearchPrompt="@Strings.SearchRules"
+                           CurrentRow="Rules.CurrentRow" CurrentRowChanged="row => Rules.CurrentRow = (RuleRow?)row"
+                           ConfirmLeaving="@(Rules.Editor.HasChanges ? Rules.Editor.ConfirmDiscardAsync : null)" />
+                </RuleSplitter>
+            </Template>
+        </DxGridLayoutItem>
+    </Items>
+</DxGridLayout>
+
+@code {
+    private Table? table;
+    private IReadOnlyList<object> rows = [];
+
+    private static IReadOnlyList<TableColumn> Columns =>
+    [
+        new(nameof(RuleRow.Number), Strings.ColumnNumber, 70) { SortIndex = 0 },
+        new(nameof(RuleRow.IsEnabled), Strings.ColumnEnabled, 90),
+        new(nameof(RuleRow.Description), Strings.ColumnConditions, 430),
+        new(nameof(RuleRow.Week), Strings.ColumnWeek, 85),
+        new(nameof(RuleRow.Month), Strings.ColumnMonth, 85),
+        new(nameof(RuleRow.Quarter), Strings.ColumnQuarter, 85),
+        new(nameof(RuleRow.LastMatch), Strings.ColumnLastMatch, 135) { Format = "d" },
+        new(nameof(RuleRow.ModifiedAt), Strings.ColumnModifiedAt, 130) { Format = "g" },
+        new(nameof(RuleRow.CreatedAt), Strings.ColumnCreatedAt, 130) { Format = "g", IsVisible = false },
+        new(nameof(RuleRow.IsUnused), Strings.ColumnUnused, 105),
+    ];
+
+    [CascadingParameter]
+    private RulesViewModel Rules { get; set; } = null!;
+
+    protected override void OnInitialized()
+    {
+        rows = [.. Rules.Rows];
+        Observe(Rules);
+        Observe(Rules.Editor);
+    }
+
+    protected override void OnSourceChanged(string? propertyName)
+    {
+        if (propertyName == nameof(RulesViewModel.Rows))
+        {
+            rows = [.. Rules.Rows];
+        }
+
+        base.OnSourceChanged(propertyName);
+    }
+}

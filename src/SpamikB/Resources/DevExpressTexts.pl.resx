@@ -1,0 +1,639 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="DxBlazorStringId.A11y_Accordion_Item_RoleDescription" xml:space="preserve">
+    <value>Element nawigacji</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Accordion_RoleDescription" xml:space="preserve">
+    <value>Nawigacja</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_DayCell" xml:space="preserve">
+    <value>Dzień</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_InvalidEntryValidation" xml:space="preserve">
+    <value>Nieprawidłowa wartość</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_MaxDate" xml:space="preserve">
+    <value>Osiągnięto najpóźniejszą datę</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_MinDate" xml:space="preserve">
+    <value>Osiągnięto najwcześniejszą datę</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_NextCentury" xml:space="preserve">
+    <value>Następny wiek</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_NextDecade" xml:space="preserve">
+    <value>Następna dekada</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_NextMonth" xml:space="preserve">
+    <value>Następny miesiąc</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_NextYear" xml:space="preserve">
+    <value>Następny rok</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_PreviousCentury" xml:space="preserve">
+    <value>Poprzedni wiek</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_PreviousDecade" xml:space="preserve">
+    <value>Poprzednia dekada</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_PreviousMonth" xml:space="preserve">
+    <value>Poprzedni miesiąc</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_PreviousYear" xml:space="preserve">
+    <value>Poprzedni rok</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_RequiredValueValidation" xml:space="preserve">
+    <value>Wymagane</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Calendar_WeekNumber" xml:space="preserve">
+    <value>Tydzień</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_DataEditor_ClearButton" xml:space="preserve">
+    <value>Wyczyść</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_DataEditor_ClearButton_Shortcut" xml:space="preserve">
+    <value>Naciśnij Alt+Delete, aby wyczyścić pole</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_DataEditor_HidePassword" xml:space="preserve">
+    <value>Ukryj hasło</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_DataEditor_ShowPassword" xml:space="preserve">
+    <value>Pokaż hasło</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_DateEdit_DisabledDate" xml:space="preserve">
+    <value>Wybrana data jest niedostępna. Wybierz inną datę.</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_DateEdit_DropDownName" xml:space="preserve">
+    <value>Wybierz datę</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_DateRangePicker_DropDownName" xml:space="preserve">
+    <value>Wybierz zakres dat</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Dropdown_Region" xml:space="preserve">
+    <value>Listy rozwijane</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FilterBuilder_AddConditionOrGroupButton" xml:space="preserve">
+    <value>Dodaj warunek lub grupę</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FilterBuilder_AddValueButton" xml:space="preserve">
+    <value>Dodaj wartość</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FilterBuilder_Component" xml:space="preserve">
+    <value>Edytor filtra</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FilterBuilder_CriteriaExpressionTextArea" xml:space="preserve">
+    <value>Wyrażenie filtra</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FilterBuilder_DeleteConditionButton" xml:space="preserve">
+    <value>Usuń warunek</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FilterBuilder_DeleteGroupButton" xml:space="preserve">
+    <value>Usuń grupę</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FilterBuilder_FieldButton" xml:space="preserve">
+    <value>Pole {0}</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FilterBuilder_GroupButton" xml:space="preserve">
+    <value>Wybierz operator logiczny. Obecnie wybrany: {0}</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FilterBuilder_NodePosition" xml:space="preserve">
+    <value>Poziom {0}, {1} z {2}</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FilterBuilder_OperatorButton" xml:space="preserve">
+    <value>Warunek {0}</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FilterBuilder_ValueDisplayButton" xml:space="preserve">
+    <value>Naciśnij przycisk, aby wpisać wartość</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FormLayout_Group_CollapseButton" xml:space="preserve">
+    <value>Zwiń</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_FormLayout_Group_ExpandButton" xml:space="preserve">
+    <value>Rozwiń</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_CheckBoxColumn_Checked" xml:space="preserve">
+    <value>tak</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_CheckBoxColumn_Indeterminate" xml:space="preserve">
+    <value>nieokreślone</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_CheckBoxColumn_Unchecked" xml:space="preserve">
+    <value>nie</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_CollapseButton" xml:space="preserve">
+    <value>Zwiń</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_ContextMenu" xml:space="preserve">
+    <value>Menu kontekstowe</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_ContextMenu_Column" xml:space="preserve">
+    <value>Menu kolumny</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_ContextMenu_ColumnFormat" xml:space="preserve">
+    <value>Menu kolumny: {0}</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_EmptyHeaderCell" xml:space="preserve">
+    <value>Pusty nagłówek</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_ExpandButton" xml:space="preserve">
+    <value>Rozwiń</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterBuilder_ApplyButton" xml:space="preserve">
+    <value>Zastosuj</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterBuilder_CancelButton" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterMenu" xml:space="preserve">
+    <value>Menu filtra</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterMenu_Applied_Prefix" xml:space="preserve">
+    <value>Filtr zastosowany</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterMenu_ApplyButton" xml:space="preserve">
+    <value>Zastosuj</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterMenu_CancelButton" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterMenu_ClearButton" xml:space="preserve">
+    <value>Wyczyść</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterMenu_DialogHint" xml:space="preserve">
+    <value>Naciśnij Alt+strzałka w dół, aby otworzyć menu filtra</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterMenu_DialogNameFormat" xml:space="preserve">
+    <value>Wartości filtra: {0}</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterMenu_NotApplied_Prefix" xml:space="preserve">
+    <value>Brak filtra</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterMenu_SearchBox" xml:space="preserve">
+    <value>Szukaj wartości</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterPanel_ApplyFilter" xml:space="preserve">
+    <value>Włącz filtr</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterPanel_ClearButton" xml:space="preserve">
+    <value>Wyczyść filtr</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterPanel_DeactivateFilter" xml:space="preserve">
+    <value>Wyłącz filtr</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_FilterPanel_OpenFilterBuilderDialog" xml:space="preserve">
+    <value>Otwórz edytor filtra</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_Header_Apply_Sort_Instructions" xml:space="preserve">
+    <value>Naciśnij spację, aby posortować</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_Header_Change_Sort_Instructions" xml:space="preserve">
+    <value>Naciśnij spację, aby zmienić kolejność sortowania</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_SearchBox" xml:space="preserve">
+    <value>Szukaj</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Grid_Status" xml:space="preserve">
+    <value>Tabela, liczba wierszy: {0}, liczba kolumn: {1}</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_ListBox_SearchBox" xml:space="preserve">
+    <value>Szukaj</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Popup_BackButton" xml:space="preserve">
+    <value>Wstecz</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Popup_CloseButton" xml:space="preserve">
+    <value>Zamknij</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_ShortcutInstruction" xml:space="preserve">
+    <value>Naciśnij {0}, aby {1}</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Splitter_Separator_Horizontal" xml:space="preserve">
+    <value>Poziomy pasek podziału</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Splitter_Separator_RoleDescription" xml:space="preserve">
+    <value>separator</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Splitter_Separator_Vertical" xml:space="preserve">
+    <value>Pionowy pasek podziału</value>
+  </data>
+  <data name="DxBlazorStringId.A11y_Toolbar_EllipsisButton" xml:space="preserve">
+    <value>Więcej elementów…</value>
+  </data>
+  <data name="DxBlazorStringId.Calendar_ClearButton" xml:space="preserve">
+    <value>Wyczyść</value>
+  </data>
+  <data name="DxBlazorStringId.Calendar_TodayButton" xml:space="preserve">
+    <value>Dzisiaj</value>
+  </data>
+  <data name="DxBlazorStringId.CheckBoxSettings_CheckedDisplayText" xml:space="preserve">
+    <value>Tak</value>
+  </data>
+  <data name="DxBlazorStringId.CheckBoxSettings_IndeterminateDisplayText" xml:space="preserve">
+    <value>Nieokreślone</value>
+  </data>
+  <data name="DxBlazorStringId.CheckBoxSettings_UncheckedDisplayText" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="DxBlazorStringId.DataEditor_InvalidMaskValidation" xml:space="preserve">
+    <value>Wartość „{0}” nie pasuje do wymaganego formatu.</value>
+  </data>
+  <data name="DxBlazorStringId.DateEdit_ApplyButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="DxBlazorStringId.DateEdit_ChooseDate" xml:space="preserve">
+    <value>Wybierz datę</value>
+  </data>
+  <data name="DxBlazorStringId.DateEdit_ChooseDateAndTime" xml:space="preserve">
+    <value>Wybierz datę i godzinę</value>
+  </data>
+  <data name="DxBlazorStringId.DateEdit_CloseButton" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="DxBlazorStringId.DateEdit_DateTab" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="DxBlazorStringId.DateEdit_DisabledDateNotification" xml:space="preserve">
+    <value>Wybrana data jest niedostępna. Wybierz inną datę.</value>
+  </data>
+  <data name="DxBlazorStringId.DateEdit_NowButton" xml:space="preserve">
+    <value>Teraz</value>
+  </data>
+  <data name="DxBlazorStringId.DateEdit_OutOfRangeNotification" xml:space="preserve">
+    <value>Wybrana data powinna być pomiędzy {0} a {1}.</value>
+  </data>
+  <data name="DxBlazorStringId.DateEdit_TimeTab" xml:space="preserve">
+    <value>Godzina</value>
+  </data>
+  <data name="DxBlazorStringId.DateRangePicker_EndDatePlaceholder" xml:space="preserve">
+    <value>Data końcowa</value>
+  </data>
+  <data name="DxBlazorStringId.DateRangePicker_StartDatePlaceholder" xml:space="preserve">
+    <value>Data początkowa</value>
+  </data>
+  <data name="DxBlazorStringId.Editor_DropDownButton" xml:space="preserve">
+    <value>Otwórz lub zamknij listę</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_Add_Condition" xml:space="preserve">
+    <value>Dodaj warunek</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_Add_Group" xml:space="preserve">
+    <value>Dodaj grupę</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_DisplayExpressionAsTreeErrorCaption" xml:space="preserve">
+    <value>Zastosowany filtr jest nieprawidłowy lub nieobsługiwany</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_DisplayExpressionAsTreeErrorTitle" xml:space="preserve">
+    <value>Nie można wyświetlić edytora filtra</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_Enter_Value" xml:space="preserve">
+    <value>Wpisz wartość</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_Group_And" xml:space="preserve">
+    <value>I</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_Group_NotAnd" xml:space="preserve">
+    <value>Nie (I)</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_Group_NotOr" xml:space="preserve">
+    <value>Nie (Lub)</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_Group_Or" xml:space="preserve">
+    <value>Lub</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_InvalidCustomFunctionError" xml:space="preserve">
+    <value>Nieprawidłowa funkcja „{0}”</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_InvalidFieldError" xml:space="preserve">
+    <value>Nieprawidłowe pole „{0}”</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_AnyOf" xml:space="preserve">
+    <value>Jest jednym z</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_Avg" xml:space="preserve">
+    <value>Średnia</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_BeginsWith" xml:space="preserve">
+    <value>Zaczyna się od</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_Between" xml:space="preserve">
+    <value>Jest pomiędzy</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_Contains" xml:space="preserve">
+    <value>Zawiera</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_Count" xml:space="preserve">
+    <value>Liczba</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_DoesNotContain" xml:space="preserve">
+    <value>Nie zawiera</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_DoesNotEqual" xml:space="preserve">
+    <value>Jest różne od</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_EndsWith" xml:space="preserve">
+    <value>Kończy się na</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_Equals" xml:space="preserve">
+    <value>Jest równe</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_Exists" xml:space="preserve">
+    <value>Istnieje</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_Greater" xml:space="preserve">
+    <value>Jest większe niż</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_GreaterOrEqual" xml:space="preserve">
+    <value>Jest większe lub równe</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_InDateRange" xml:space="preserve">
+    <value>Jest w zakresie dat</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_InTimeRange" xml:space="preserve">
+    <value>Jest w zakresie czasu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsApril" xml:space="preserve">
+    <value>Jest w kwietniu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsAugust" xml:space="preserve">
+    <value>Jest w sierpniu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsBeyondThisYear" xml:space="preserve">
+    <value>Jest po tym roku</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsDecember" xml:space="preserve">
+    <value>Jest w grudniu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsFebruary" xml:space="preserve">
+    <value>Jest w lutym</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsJanuary" xml:space="preserve">
+    <value>Jest w styczniu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsJuly" xml:space="preserve">
+    <value>Jest w lipcu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsJune" xml:space="preserve">
+    <value>Jest w czerwcu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsLastMonth" xml:space="preserve">
+    <value>Jest w zeszłym miesiącu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsLastWeek" xml:space="preserve">
+    <value>Jest w zeszłym tygodniu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsLastYear" xml:space="preserve">
+    <value>Jest w zeszłym roku</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsMarch" xml:space="preserve">
+    <value>Jest w marcu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsMay" xml:space="preserve">
+    <value>Jest w maju</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsNextMonth" xml:space="preserve">
+    <value>Jest w przyszłym miesiącu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsNextWeek" xml:space="preserve">
+    <value>Jest w przyszłym tygodniu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsNextYear" xml:space="preserve">
+    <value>Jest w przyszłym roku</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsNotNull" xml:space="preserve">
+    <value>Nie jest puste</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsNotNullOrEmpty" xml:space="preserve">
+    <value>Nie jest puste</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsNovember" xml:space="preserve">
+    <value>Jest w listopadzie</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsNull" xml:space="preserve">
+    <value>Jest puste</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsNullOrEmpty" xml:space="preserve">
+    <value>Jest puste</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsOctober" xml:space="preserve">
+    <value>Jest w październiku</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsPriorThisYear" xml:space="preserve">
+    <value>Jest przed tym rokiem</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsSameDay" xml:space="preserve">
+    <value>Jest tego samego dnia co</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsSeptember" xml:space="preserve">
+    <value>Jest we wrześniu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsThisMonth" xml:space="preserve">
+    <value>Jest w tym miesiącu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsThisWeek" xml:space="preserve">
+    <value>Jest w tym tygodniu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsThisYear" xml:space="preserve">
+    <value>Jest w tym roku</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsToday" xml:space="preserve">
+    <value>Jest dzisiaj</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsTomorrow" xml:space="preserve">
+    <value>Jest jutro</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsYearToDate" xml:space="preserve">
+    <value>Jest od początku tego roku</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_IsYesterday" xml:space="preserve">
+    <value>Jest wczoraj</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_Less" xml:space="preserve">
+    <value>Jest mniejsze niż</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_LessOrEqual" xml:space="preserve">
+    <value>Jest mniejsze lub równe</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_Like" xml:space="preserve">
+    <value>Jest podobne do</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_Max" xml:space="preserve">
+    <value>Maksimum</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_Min" xml:space="preserve">
+    <value>Minimum</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_NoneOf" xml:space="preserve">
+    <value>Nie jest żadnym z</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_NotBetween" xml:space="preserve">
+    <value>Nie jest pomiędzy</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_NotInDateRange" xml:space="preserve">
+    <value>Jest poza zakresem dat</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_NotLike" xml:space="preserve">
+    <value>Nie jest podobne do</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_OutOfTimeRange" xml:space="preserve">
+    <value>Jest poza zakresem czasu</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorType_Sum" xml:space="preserve">
+    <value>Suma</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorsGroup_BasicComparison" xml:space="preserve">
+    <value>Podstawowe porównania</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorsGroup_CustomFunctions" xml:space="preserve">
+    <value>Inne funkcje</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_OperatorsGroup_DateRanges" xml:space="preserve">
+    <value>Zakresy dat</value>
+  </data>
+  <data name="DxBlazorStringId.FilterBuilder_Values_And" xml:space="preserve">
+    <value>i</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_ClearFilterButton" xml:space="preserve">
+    <value>Wyczyść</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_ColumnChooser_HeaderText" xml:space="preserve">
+    <value>Wybór kolumn</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_CommandItem_DeselectAll" xml:space="preserve">
+    <value>Odznacz wszystko</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_CommandItem_SelectAll" xml:space="preserve">
+    <value>Zaznacz wszystko</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_ContextMenu_AutoFitAll" xml:space="preserve">
+    <value>Dopasuj szerokość wszystkich kolumn</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_ContextMenu_ClearAllSorting" xml:space="preserve">
+    <value>Wyczyść całe sortowanie</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_ContextMenu_ClearColumnSorting" xml:space="preserve">
+    <value>Wyczyść sortowanie</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_ContextMenu_HideColumn" xml:space="preserve">
+    <value>Ukryj kolumnę</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_ContextMenu_HideSearchBox" xml:space="preserve">
+    <value>Ukryj pole wyszukiwania</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_ContextMenu_ShowColumnChooser" xml:space="preserve">
+    <value>Wybór kolumn</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_ContextMenu_ShowFilterBuilder" xml:space="preserve">
+    <value>Edytor filtra</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_ContextMenu_ShowSearchBox" xml:space="preserve">
+    <value>Pokaż pole wyszukiwania</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_ContextMenu_SortColumnAscending" xml:space="preserve">
+    <value>Sortuj rosnąco</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_ContextMenu_SortColumnDescending" xml:space="preserve">
+    <value>Sortuj malejąco</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_EmptyDataRow" xml:space="preserve">
+    <value>Brak danych do wyświetlenia</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_EmptyHeaders" xml:space="preserve">
+    <value>Przeciągnij tu kolumnę…</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterBuilder_ApplyButton" xml:space="preserve">
+    <value>Zastosuj</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterBuilder_CancelButton" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterBuilder_HeaderText" xml:space="preserve">
+    <value>Edytor filtra</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterMenu_ApplyButton" xml:space="preserve">
+    <value>Zastosuj</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterMenu_BlanksItem" xml:space="preserve">
+    <value>(Puste)</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterMenu_CancelButton" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterMenu_ClearButton" xml:space="preserve">
+    <value>Wyczyść</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterMenu_SearchBoxNullText" xml:space="preserve">
+    <value>Wpisz szukany tekst…</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterMenu_SelectAll" xml:space="preserve">
+    <value>Zaznacz wszystko</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterMenu_UnsupportedColumnTypeNotification" xml:space="preserve">
+    <value>Tej kolumny nie można filtrować</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterMenu_ValuesHeaderText" xml:space="preserve">
+    <value>Wartości filtra</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterPanel_CreateFilter" xml:space="preserve">
+    <value>Utwórz filtr</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_FilterPanel_Operators_Not" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_Loading" xml:space="preserve">
+    <value>Wczytywanie…</value>
+  </data>
+  <data name="DxBlazorStringId.Grid_SearchBoxNullText" xml:space="preserve">
+    <value>Wpisz szukany tekst…</value>
+  </data>
+  <data name="DxBlazorStringId.ListBox_DeselectAll" xml:space="preserve">
+    <value>Odznacz wszystko</value>
+  </data>
+  <data name="DxBlazorStringId.ListBox_EmptyDataArea" xml:space="preserve">
+    <value>Brak danych do wyświetlenia</value>
+  </data>
+  <data name="DxBlazorStringId.ListBox_Loading" xml:space="preserve">
+    <value>Wczytywanie…</value>
+  </data>
+  <data name="DxBlazorStringId.ListBox_SelectAll" xml:space="preserve">
+    <value>Zaznacz wszystko</value>
+  </data>
+  <data name="DxBlazorStringId.Loading_Panel_Text" xml:space="preserve">
+    <value>Wczytywanie…</value>
+  </data>
+  <data name="DxBlazorStringId.MessageBox_CancelButton" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="DxBlazorStringId.MessageBox_OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="DxBlazorStringId.No" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="DxBlazorStringId.RadioGroup_NoDataText" xml:space="preserve">
+    <value>Brak danych do wyświetlenia</value>
+  </data>
+  <data name="DxBlazorStringId.SearchBox_NullText" xml:space="preserve">
+    <value>Szukaj…</value>
+  </data>
+  <data name="DxBlazorStringId.SpinEdit_DownButton" xml:space="preserve">
+    <value>Zmniejsz o {0}</value>
+  </data>
+  <data name="DxBlazorStringId.SpinEdit_UpButton" xml:space="preserve">
+    <value>Zwiększ o {0}</value>
+  </data>
+  <data name="DxBlazorStringId.Yes" xml:space="preserve">
+    <value>Tak</value>
+  </data>
+</root>

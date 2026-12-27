@@ -1,0 +1,168 @@
+<dx:ThemedWindow x:Class="Spamik.Views.AccountEditorWindow"
+                 x:ClassModifier="internal"
+                 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                 xmlns:dx="http://schemas.devexpress.com/winfx/2008/xaml/core"
+                 xmlns:dxe="http://schemas.devexpress.com/winfx/2008/xaml/editors"
+                 xmlns:dxg="http://schemas.devexpress.com/winfx/2008/xaml/grid"
+                 xmlns:dxmvvm="http://schemas.devexpress.com/winfx/2008/xaml/mvvm"
+                 xmlns:res="clr-namespace:Spamik.Shared.Resources;assembly=Spamik.Shared"
+                 xmlns:v="clr-namespace:Spamik.Views"
+                 xmlns:vm="clr-namespace:Spamik.Shared.ViewModels;assembly=Spamik.Shared"
+                 Title="{Binding Title}"
+                 Width="560"
+                 FontSize="{StaticResource TextSize}"
+                 Icon="/Assets/Spamik.ico"
+                 ResizeMode="NoResize"
+                 SizeToContent="Height">
+    <dx:ThemedWindow.Resources>
+        <BooleanToVisibilityConverter x:Key="VisibleWhenTrue" />
+        <Style x:Key="FieldLabel" BasedOn="{StaticResource Label}" TargetType="TextBlock">
+            <Setter Property="Width" Value="170" />
+            <Setter Property="Margin" Value="0,0,12,0" />
+            <Setter Property="DockPanel.Dock" Value="Left" />
+        </Style>
+        <Style x:Key="Field" TargetType="DockPanel">
+            <Setter Property="Margin" Value="0,0,0,10" />
+        </Style>
+    </dx:ThemedWindow.Resources>
+    <StackPanel Margin="20,14,20,20">
+        <DockPanel Style="{StaticResource Field}">
+            <TextBlock Style="{StaticResource FieldLabel}" Text="{x:Static res:Strings.Provider}" />
+            <dxe:ComboBoxEdit AutomationProperties.Name="{x:Static res:Strings.Provider}"
+                              DisplayMember="Text"
+                              EditValue="{Binding Provider, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                              IsTextEditable="False"
+                              ItemsSource="{x:Static vm:AccountEditorViewModel.Providers}"
+                              ValueMember="Value" />
+        </DockPanel>
+        <DockPanel Style="{StaticResource Field}">
+            <TextBlock Style="{StaticResource FieldLabel}" Text="{x:Static res:Strings.AccountName}" />
+            <dxe:TextEdit AutomationProperties.Name="{x:Static res:Strings.AccountName}"
+                          EditValue="{Binding Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                          NullText="{x:Static res:Strings.AccountNamePrompt}"
+                          ShowNullTextForEmptyValue="True" />
+        </DockPanel>
+        <StackPanel Visibility="{Binding IsCustomServer, Converter={StaticResource VisibleWhenTrue}}">
+            <Grid Margin="0,0,0,10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <TextBlock Style="{StaticResource FieldLabel}" Text="{x:Static res:Strings.Host}" />
+                <dxe:TextEdit AutomationProperties.Name="{x:Static res:Strings.Host}"
+                              Grid.Column="1"
+                              EditValue="{Binding Host, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                              NullText="imap.example.com"
+                              ShowNullTextForEmptyValue="True" />
+                <dxe:SpinEdit AutomationProperties.Name="{x:Static res:Strings.Port}"
+                              Grid.Column="2"
+                              Width="100"
+                              Margin="8,0,0,0"
+                              AllowNullInput="False"
+                              EditValue="{Binding Port, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                              IsFloatValue="False"
+                              MaskUseAsDisplayFormat="True"
+                              Mask="f0"
+                              MaxValue="65535"
+                              MinValue="1"
+                              ToolTip="{x:Static res:Strings.Port}" />
+            </Grid>
+            <DockPanel Style="{StaticResource Field}">
+                <TextBlock Style="{StaticResource FieldLabel}" Text="{x:Static res:Strings.Encryption}" />
+                <dxe:ComboBoxEdit AutomationProperties.Name="{x:Static res:Strings.Encryption}"
+                                  DisplayMember="Text"
+                                  EditValue="{Binding Security, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                  IsTextEditable="False"
+                                  ItemsSource="{x:Static vm:AccountEditorViewModel.SecurityModes}"
+                                  ValueMember="Value" />
+            </DockPanel>
+        </StackPanel>
+        <DockPanel Style="{StaticResource Field}">
+            <TextBlock Style="{StaticResource FieldLabel}" Text="{x:Static res:Strings.UserName}" />
+            <dxe:TextEdit AutomationProperties.Name="{x:Static res:Strings.UserName}"
+                          EditValue="{Binding UserName, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+        </DockPanel>
+        <DockPanel Style="{StaticResource Field}">
+            <TextBlock Style="{StaticResource FieldLabel}" Text="{Binding PasswordLabel}" />
+            <dxe:PasswordBoxEdit AutomationProperties.Name="{Binding PasswordLabel}"
+                                 EditValue="{Binding Password, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 NullText="{Binding PasswordHint}"
+                                 ShowNullTextForEmptyValue="True"
+                                 ShowPasswordButtonVisibility="Always" />
+        </DockPanel>
+        <StackPanel Margin="182,0,0,12" Visibility="{Binding NeedsAppPassword, Converter={StaticResource VisibleWhenTrue}}">
+            <TextBlock Style="{StaticResource Hint}" Text="{Binding AppPasswordNote}" />
+            <dx:SimpleButton Margin="0,6,0,0"
+                             HorizontalAlignment="Left"
+                             Command="{Binding OpenAppPasswordPageCommand}"
+                             Content="{x:Static res:Strings.OpenAppPasswordPage}"
+                             Glyph="{dx:DXImage open_external}" />
+        </StackPanel>
+        <DockPanel Style="{StaticResource Field}">
+            <TextBlock Style="{StaticResource FieldLabel}" Text="{x:Static res:Strings.SpamFolder}" />
+            <dxe:ComboBoxEdit AutomationProperties.Name="{x:Static res:Strings.SpamFolder}"
+                              EditValue="{Binding SpamFolder, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                              ItemsSource="{Binding Folders}"
+                              NullText="{x:Static res:Strings.DetectedAutomatically}"
+                              NullValueButtonPlacement="EditBox"
+                              ShowNullTextForEmptyValue="True"
+                              ValidateOnTextInput="False" />
+        </DockPanel>
+        <DockPanel Style="{StaticResource Field}">
+            <TextBlock Style="{StaticResource FieldLabel}" Text="{x:Static res:Strings.TrashFolder}" />
+            <dxe:ComboBoxEdit AutomationProperties.Name="{x:Static res:Strings.TrashFolder}"
+                              EditValue="{Binding TrashFolder, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                              ItemsSource="{Binding Folders}"
+                              NullText="{x:Static res:Strings.DetectedAutomatically}"
+                              NullValueButtonPlacement="EditBox"
+                              ShowNullTextForEmptyValue="True"
+                              ValidateOnTextInput="False" />
+        </DockPanel>
+        <CheckBox Margin="0,6,0,8" Content="{x:Static res:Strings.AccountActive}" IsChecked="{Binding IsActive}" />
+        <CheckBox Content="{x:Static res:Strings.AnalyzeInbox}" IsChecked="{Binding AnalyzeInbox}" />
+        <DockPanel Margin="0,14,0,0">
+            <DockPanel.Style>
+                <Style TargetType="DockPanel">
+                    <Style.Triggers>
+                        <DataTrigger Binding="{Binding Message}" Value="">
+                            <Setter Property="Visibility" Value="Collapsed" />
+                        </DataTrigger>
+                    </Style.Triggers>
+                </Style>
+            </DockPanel.Style>
+            <Image Width="16"
+                   Height="16"
+                   Margin="0,1,8,0"
+                   VerticalAlignment="Top">
+                <Image.Style>
+                    <Style TargetType="Image">
+                        <Setter Property="Source" Value="{dx:DXImage info, Palette=Colored}" />
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding IsMessageError}" Value="True">
+                                <Setter Property="Source" Value="{dx:DXImage warning, Palette=Colored}" />
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </Image.Style>
+            </Image>
+            <TextBlock Text="{Binding Message}" TextWrapping="Wrap" />
+        </DockPanel>
+        <DockPanel Margin="0,20,0,0" LastChildFill="False">
+            <dx:SimpleButton Command="{Binding TestCommand}"
+                             Content="{x:Static res:Strings.TestConnection}"
+                             Glyph="{dx:DXImage server, Size=Size32}" />
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                <dx:SimpleButton MinWidth="90"
+                                 Command="{Binding SaveCommand}"
+                                 Content="{x:Static res:Strings.Save}"
+                                 IsDefault="True" />
+                <dx:SimpleButton MinWidth="90"
+                                 Margin="8,0,0,0"
+                                 Content="{x:Static res:Strings.Cancel}"
+                                 IsCancel="True" />
+            </StackPanel>
+        </DockPanel>
+    </StackPanel>
+</dx:ThemedWindow>

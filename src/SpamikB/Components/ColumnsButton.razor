@@ -1,0 +1,13 @@
+@* Opens the window with hidden columns of a table. *@
+@inherits ViewComponent
+
+<DxButton Id="@id" Text="@Strings.Columns" IconUrl="@Icons.TableSettings" RenderStyle="ButtonRenderStyle.Secondary"
+          RenderStyleMode="ButtonRenderStyleMode.Outline" Click="() => Table()?.ShowColumnChooser(id)" />
+
+@code {
+    private readonly string id = $"columns-{Guid.NewGuid():N}";
+
+    /// <summary>Returns the table, which is created later than this button.</summary>
+    [Parameter, EditorRequired]
+    public Func<Table?> Table { get; set; } = () => null;
+}

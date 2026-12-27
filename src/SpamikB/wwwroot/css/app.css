@@ -1,0 +1,500 @@
+/* Layout of the pages. Colors and fonts come from the variables of the DevExpress theme, so they follow the light and dark mode. */
+
+html,
+body,
+#app {
+    height: 100%;
+    margin: 0;
+}
+
+/* Colors of the window and of the frames of its panels. The color of the window is also in Theme.cs. */
+:root {
+    --window-color: var(--dxds-color-bg-canvas);
+    --frame-color: var(--dxds-color-border-subtle);
+}
+
+/* In the light mode of the theme the window is almost as light as the panels, and the frames are hardly visible. */
+@media (prefers-color-scheme: light) {
+    :root {
+        --window-color: #f0f0f0;
+        --frame-color: var(--dxds-neutral-60);
+    }
+}
+
+body {
+    background-color: var(--window-color);
+    overflow: hidden;
+    user-select: none;
+}
+
+h1,
+h2,
+p {
+    margin: 0;
+}
+
+h1 {
+    font-size: 1.375rem;
+    line-height: 1.75rem;
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+}
+
+.hint {
+    color: var(--dxds-color-content-subtle);
+    font-size: 0.8125rem;
+}
+
+/* A framed part of a page. */
+.panel {
+    padding: 0.625rem 1rem;
+    border: 1px solid var(--frame-color);
+    border-radius: var(--dxds-border-radius-40);
+    background-color: var(--dxds-color-bg);
+    box-sizing: border-box;
+}
+
+/* Tables, lists and groups of settings already have a frame, so they are panels too. */
+.page .dxbl-grid {
+    --dxbl-grid-outer-border-color: var(--frame-color);
+    --dxbl-grid-top-panel-bg: var(--dxds-color-bg);
+}
+
+.page .dxbl-list-box {
+    --dxbl-list-box-border-color: var(--frame-color);
+}
+
+.page .dxbl-fl {
+    --dxbl-fl-group-border-color: var(--frame-color);
+}
+
+/* Main window */
+
+.shell,
+.page-area {
+    height: 100%;
+}
+
+.page {
+    height: 100%;
+    overflow: auto;
+}
+
+.page[hidden] {
+    display: none;
+}
+
+/* The icons are in line with the frames of the panels, because a button has its own space inside. */
+.main-toolbar {
+    padding: 0.25rem 0.5rem;
+}
+
+.warning-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0.25rem 0.75rem 0;
+    background-color: rgb(255 185 0 / 20%);
+}
+
+.warning-bar .note {
+    flex: 1;
+}
+
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.375rem 1rem;
+    border-top: 1px solid var(--frame-color);
+    font-size: 0.8125rem;
+}
+
+/* Displayed in place of an element with an error. */
+.failed {
+    display: grid;
+    height: 100%;
+    place-content: center;
+    justify-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* Navigation pane */
+
+.navigation {
+    height: 100%;
+    padding: 0.25rem;
+    border-right: 1px solid var(--frame-color);
+    box-sizing: border-box;
+}
+
+/* The user changes the width of the pane by dragging its edge. The separator lies on the edge of the page, so it takes no space. */
+.shell .navigation-splitter {
+    --dxbl-splitter-bg: transparent;
+    --dxbl-splitter-separator-bg: transparent;
+    --dxbl-splitter-pane-padding-x: 0;
+    --dxbl-splitter-pane-padding-y: 0;
+}
+
+.navigation-splitter > .dxbl-splitter-separator {
+    z-index: 1;
+    margin-right: -0.375rem;
+}
+
+/* Leaves enough space for the page when the window becomes narrower. The splitter ignores the minimum size of its last pane. */
+.navigation-splitter > .dxbl-splitter-pane:first-child {
+    max-width: calc(100% - 528px);
+}
+
+/* Almost black texts and icons, the same as in Spamik. */
+@media (prefers-color-scheme: light) {
+    .main-toolbar,
+    .navigation {
+        --dxds-color-content-subtle: #1a1a1a;
+    }
+}
+
+/* Only the list of mail servers is scrolled. */
+.navigation-top {
+    overflow: hidden auto;
+    scrollbar-width: thin;
+}
+
+/* Items of the top level look like the others. */
+.navigation .dxbl-accordion .dxbl-accordion-group > .dxbl-accordion-group-header {
+    padding-block: 0;
+    font-weight: inherit;
+}
+
+.navigation .dxbl-accordion .dxbl-accordion-group .dxbl-accordion-item-content {
+    min-height: 2.125rem;
+    padding-block: 0;
+}
+
+/* Long names of mail servers are cut off instead of making the menu wider. */
+.navigation .dxbl-accordion-item-content,
+.navigation .dxbl-accordion-item-text-container,
+.navigation .dxbl-text {
+    min-width: 0;
+}
+
+.navigation .dxbl-text {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Items without folders have an invisible button for them. In the folders the same button makes the indent. */
+.navigation .dxbl-accordion-group-header > .dxbl-group-expand-btn.dxbl-invisible {
+    display: none;
+}
+
+.navigation-text {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* The bar and the color of the icon mark the open page. */
+.navigation .dxbl-accordion-item-content::before {
+    flex: none;
+    width: 0.1875rem;
+    height: 1rem;
+    border-radius: 0.125rem;
+    content: "";
+}
+
+.navigation .dxbl-active > .dxbl-accordion-item-content::before,
+.navigation .dxbl-active > .dxbl-accordion-group-header > .dxbl-accordion-item-content::before {
+    background-color: var(--dxds-color-bg-primary);
+}
+
+.navigation .dxbl-active > .dxbl-accordion-item-content > svg,
+.navigation .dxbl-active > .dxbl-accordion-group-header > .dxbl-accordion-item-content > svg {
+    color: var(--dxds-color-content-primary);
+}
+
+.badge {
+    flex: none;
+    min-width: 0.75rem;
+    padding: 0 0.25rem;
+    border-radius: 0.625rem;
+    background-color: var(--dxds-color-bg-gray);
+    color: #fff;
+    font-size: 0.75rem;
+    line-height: 1.25rem;
+    text-align: center;
+}
+
+.badge-error {
+    background-color: var(--dxds-color-bg-danger);
+}
+
+/* Elements of pages */
+
+.page-layout {
+    height: 100%;
+    padding: 0.25rem 0.75rem 0.75rem;
+    box-sizing: border-box;
+}
+
+.narrow {
+    max-width: 46rem;
+}
+
+.settings {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+    padding: 0.25rem 0.75rem 0.75rem;
+    box-sizing: border-box;
+}
+
+/* Groups of settings have the same spaces as the other panels. */
+.settings .dxbl-fl {
+    --dxbl-fl-group-spacing-y: 0.5rem;
+    --dxbl-fl-group-header-padding-x: 1rem;
+    --dxbl-fl-group-content-padding-x: 1rem;
+}
+
+.settings .dxbl-fl .dxbl-row:has(> .dxbl-fl-group) {
+    --dxbl-row-item-spacing-y: 0.5rem;
+}
+
+/* In a narrow window values become narrower first, and then long captions are divided into lines. */
+.settings .dxbl-fl .dxbl-fl-item.dxbl-fl-item-horizontal > .dxbl-fl-cpt {
+    flex-shrink: 1;
+    white-space: normal;
+}
+
+.settings .dxbl-fl .dxbl-fl-item.dxbl-fl-item-horizontal > .dxbl-fl-ctrl {
+    flex-shrink: 1000;
+    min-width: 11.25rem;
+}
+
+.page-header {
+    display: grid;
+    gap: 0.625rem;
+}
+
+.page-title .buttons {
+    flex-wrap: nowrap;
+    white-space: nowrap;
+}
+
+.buttons,
+.bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.bar-space {
+    flex: 1;
+}
+
+.path {
+    overflow-wrap: anywhere;
+    user-select: text;
+}
+
+.note {
+    display: flex;
+    gap: 0.5rem;
+    white-space: pre-line;
+    user-select: text;
+}
+
+.note-icon {
+    flex: none;
+    width: 1rem;
+    height: 1rem;
+    margin-top: 0.125rem;
+}
+
+.table,
+.fill {
+    height: 100%;
+}
+
+/* Rule editor */
+
+.page .rule-splitter {
+    --dxbl-splitter-bg: transparent;
+    --dxbl-splitter-pane-padding-x: 0;
+    --dxbl-splitter-pane-padding-y: 0;
+}
+
+/* The theme sets the space inside of a pane too. */
+.page .rule-splitter .splitter-pane.panel {
+    padding: 0.625rem 1rem;
+}
+
+.splitter-pane {
+    container-type: size;
+    overflow: auto;
+}
+
+.rule-editor {
+    height: 100%;
+}
+
+.scrollable {
+    overflow: auto;
+}
+
+/* When there is no space for the conditions, the whole editor is scrolled instead of them. */
+@container (max-height: 14rem) {
+    .rule-editor {
+        height: auto;
+        min-height: 100%;
+    }
+
+    .rule-editor .scrollable {
+        overflow: visible;
+    }
+}
+
+.nothing-selected {
+    display: grid;
+    height: 100%;
+    place-items: center;
+}
+
+.mode {
+    width: 14rem;
+}
+
+.conditions {
+    height: auto;
+    padding: 0.5rem 0;
+}
+
+/* Dialogs */
+
+.message {
+    white-space: pre-line;
+}
+
+.form-dialog p {
+    padding-bottom: 0.75rem;
+}
+
+.form-dialog .note {
+    padding-top: 0.75rem;
+}
+
+.form-buttons {
+    padding-top: 1.25rem;
+}
+
+/* Help */
+
+/* The text has its own padding, so its scroll bar is at the edge of the window. */
+.dxbl-window > .dxbl-window-dialog.help-window {
+    --dxbl-window-body-padding-top: 0;
+    --dxbl-window-body-padding-bottom: 0;
+    --dxbl-window-body-padding-x: 0;
+}
+
+/* The same colors as in Spamik: the background of the main window in the light theme, the text of the menu in the dark one. */
+@media (prefers-color-scheme: light) {
+    .dxbl-window > .dxbl-window-dialog.help-window {
+        --dxbl-window-bg: var(--window-color);
+        --dxbl-window-header-bg: var(--window-color);
+        --dxbl-window-body-bg: var(--window-color);
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    .dxbl-window > .dxbl-window-dialog.help-window {
+        --dxbl-window-body-color: var(--dxds-color-content-subtle);
+    }
+}
+
+.help {
+    height: 100%;
+    padding: 0.25rem 1.5rem 1rem;
+    box-sizing: border-box;
+    overflow: auto;
+    line-height: 1.25rem;
+    user-select: text;
+}
+
+.help:focus {
+    outline: none;
+}
+
+.help h1,
+.help p,
+.help ul,
+.help ol {
+    margin: 0 0 0.625rem;
+}
+
+.help h2 {
+    margin: 1.25rem 0 0.5rem;
+}
+
+.help h3 {
+    margin: 1rem 0 0.375rem;
+    font-size: inherit;
+    line-height: inherit;
+    font-weight: 600;
+}
+
+.help ul,
+.help ol {
+    padding-left: 1.5rem;
+}
+
+.help li {
+    margin-bottom: 0.25rem;
+}
+
+.help table {
+    width: 100%;
+    margin: 0.125rem 0 0.875rem;
+    border-top: 1px solid var(--dxds-color-border-subtle);
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.help th,
+.help td {
+    padding: 0.3125rem 0.75rem 0.3125rem 0;
+    border-bottom: 1px solid var(--dxds-color-border-subtle);
+    overflow-wrap: anywhere;
+    text-align: left;
+    vertical-align: top;
+}
+
+.help th {
+    font-weight: 600;
+}
+
+/* An important note. */
+.help blockquote {
+    margin: 0.125rem 0 0.75rem;
+    padding: 0.5rem 0.75rem;
+    background-color: rgb(255 185 0 / 20%);
+}
+
+.help blockquote p {
+    margin: 0;
+}
+
+.help code {
+    background-color: rgb(128 128 128 / 15%);
+    font-family: Consolas, monospace;
+}

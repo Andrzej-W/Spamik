@@ -1,0 +1,77 @@
+@* List of mail accounts. *@
+@inherits ViewComponent
+
+<DxGridLayout CssClass="page-layout" RowSpacing="0.5rem">
+    <Rows>
+        <DxGridLayoutRow Height="auto" />
+        <DxGridLayoutRow Height="minmax(0, 1fr)" />
+    </Rows>
+    <Columns>
+        <DxGridLayoutColumn Width="minmax(0, 1fr)" />
+    </Columns>
+    <Items>
+        <DxGridLayoutItem Row="0" Column="0">
+            <Template>
+                <PageHeader Title="@Strings.NavAccounts">
+                    <div class="buttons">
+                        <CommandButton Text="@Strings.Add" Icon="@Icons.Add" Command="Accounts.AddCommand" />
+                        <CommandButton Text="@Strings.Edit" Icon="@Icons.EditPen" Command="Accounts.EditCommand" />
+                        <CommandButton Text="@Strings.Delete" Icon="@Icons.Delete" Command="Accounts.DeleteCommand" />
+                        <CommandButton Text="@Strings.MoveUp" Icon="@IconNames.ArrowUp" Command="Accounts.MoveUpCommand" />
+                        <CommandButton Text="@Strings.MoveDown" Icon="@IconNames.ArrowDown" Command="Accounts.MoveDownCommand" />
+                    </div>
+                </PageHeader>
+            </Template>
+        </DxGridLayoutItem>
+        <DxGridLayoutItem Row="1" Column="0">
+            <Template>
+                <Table Columns="Columns" Rows="rows" LayoutName="Accounts" IsPlain="true" EmptyText="@Strings.NoAccountsDescription"
+                       CurrentRow="Accounts.CurrentRow" CurrentRowChanged="row => Accounts.CurrentRow = (AccountRow?)row"
+                       RowOpened="Edit" RowMoved="Move" />
+            </Template>
+        </DxGridLayoutItem>
+    </Items>
+</DxGridLayout>
+
+@code {
+    private IReadOnlyList<object> rows = [];
+
+    private static IReadOnlyList<TableColumn> Columns =>
+    [
+        new(nameof(AccountRow.Name), Strings.AccountName, 170),
+        new(nameof(AccountRow.Server), Strings.ColumnServer, 130),
+        new(nameof(AccountRow.UserName), Strings.UserName, 200),
+        new(nameof(AccountRow.IsActive), Strings.ColumnActive, 80),
+        new(nameof(AccountRow.AnalyzeInbox), Strings.ColumnAnalyzeInbox, 140),
+        new(nameof(AccountRow.Status), Strings.ColumnStatus, 220),
+    ];
+
+    [CascadingParameter]
+    private AccountsViewModel Accounts { get; set; } = null!;
+
+    protected override void OnInitialized()
+    {
+        rows = [.. Accounts.Rows];
+        Observe(Accounts);
+    }
+
+    protected override void OnSourceChanged(string? propertyName)
+    {
+        if (propertyName == nameof(AccountsViewModel.Rows))
+        {
+            rows = [.. Accounts.Rows];
+        }
+
+        base.OnSourceChanged(propertyName);
+    }
+
+    private void Edit()
+    {
+        if (Accounts.EditCommand.CanExecute(null))
+        {
+            Accounts.EditCommand.Execute(null);
+        }
+    }
+
+    private void Move(RowMove move) => Accounts.Move((AccountRow)move.Row, (AccountRow?)move.Target, move.IsAfter);
+}

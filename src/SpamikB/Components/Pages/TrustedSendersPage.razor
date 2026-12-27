@@ -1,0 +1,70 @@
+@* Addresses and domains that no rule may classify as spam. *@
+@inherits ViewComponent
+
+<DxGridLayout CssClass="page-layout narrow" RowSpacing="0.5rem">
+    <Rows>
+        <DxGridLayoutRow Height="auto" />
+        <DxGridLayoutRow Height="minmax(0, 1fr)" />
+    </Rows>
+    <Columns>
+        <DxGridLayoutColumn Width="minmax(0, 1fr)" />
+    </Columns>
+    <Items>
+        <DxGridLayoutItem Row="0" Column="0">
+            <Template>
+                <PageHeader Title="@Strings.NavTrustedSenders" Description="@Strings.TrustedSendersDescription">
+                    <form class="bar" @onsubmit="Add">
+                        <DxTextBox Text="@Senders.NewSender" TextChanged="value => Senders.NewSender = value"
+                                   BindValueMode="BindValueMode.OnInput" NullText="@Strings.TrustedSenderPrompt"
+                                   CssClass="bar-space" aria-label="@Strings.TrustedSenderPrompt" />
+                        <CommandButton Text="@Strings.Add" Icon="@Icons.Add" Command="Senders.AddCommand" IsDefault="true" />
+                        <CommandButton Text="@Strings.Delete" Icon="@Icons.Delete" Command="Senders.DeleteCommand" />
+                    </form>
+                </PageHeader>
+            </Template>
+        </DxGridLayoutItem>
+        <DxGridLayoutItem Row="1" Column="0">
+            <Template>
+                <DxListBox Data="senders" Value="@Senders.CurrentSender" ValueChanged="(string? value) => Senders.CurrentSender = value"
+                           CssClass="fill" aria-label="@Strings.NavTrustedSenders">
+                    <EmptyDataAreaTemplate></EmptyDataAreaTemplate>
+                </DxListBox>
+            </Template>
+        </DxGridLayoutItem>
+    </Items>
+</DxGridLayout>
+
+@code {
+    private IReadOnlyList<string> senders = [];
+
+    [CascadingParameter]
+    private TrustedSendersViewModel Senders { get; set; } = null!;
+
+    protected override void OnInitialized()
+    {
+        senders = [.. Senders.Senders];
+        Observe(Senders);
+    }
+
+    protected override void OnSourceChanged(string? propertyName)
+    {
+        if (propertyName == nameof(TrustedSendersViewModel.Senders))
+        {
+            senders = [.. Senders.Senders];
+            if (Senders.CurrentSender is { } current && !senders.Contains(current))
+            {
+                Senders.CurrentSender = null;
+            }
+        }
+
+        base.OnSourceChanged(propertyName);
+    }
+
+    private void Add()
+    {
+        if (Senders.AddCommand.CanExecute(null))
+        {
+            Senders.AddCommand.Execute(null);
+        }
+    }
+}

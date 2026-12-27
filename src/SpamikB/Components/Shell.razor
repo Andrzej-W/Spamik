@@ -1,0 +1,75 @@
+@* Content of the main window without dialogs. The user can move the border between the navigation pane and the pages. *@
+@inherits ViewComponent
+@inject IJSRuntime JavaScript
+@inject MainViewModel Main
+@inject SettingsStore Settings
+
+<DxGridLayout CssClass="shell">
+    <Rows>
+        <DxGridLayoutRow Height="minmax(0, 1fr)" />
+        <DxGridLayoutRow Height="auto" />
+    </Rows>
+    <Columns>
+        <DxGridLayoutColumn Width="minmax(0, 1fr)" />
+    </Columns>
+    <Items>
+        <DxGridLayoutItem Row="0" Column="0">
+            <Template>
+                <DxSplitter Width="100%" Height="100%" SeparatorSize="0.375rem" CssClass="navigation-splitter">
+                    <Panes>
+                        <DxSplitterPane Size="@navigationSize" SizeChanged="SaveNavigationSizeAsync"
+                                        MinSize="@PagePlacement.ToPixels(AppSettings.MinNavigationWidth)">
+                            <ReportingBoundary>
+                                <Navigation />
+                            </ReportingBoundary>
+                        </DxSplitterPane>
+                        <DxSplitterPane>
+                            <PageArea />
+                        </DxSplitterPane>
+                    </Panes>
+                </DxSplitter>
+            </Template>
+        </DxGridLayoutItem>
+        <DxGridLayoutItem Row="1" Column="0">
+            <Template>
+                <footer class="status-bar">
+                    <span role="status">@Main.Status</span>
+                    <span>@Main.ModeText</span>
+                </footer>
+            </Template>
+        </DxGridLayoutItem>
+    </Items>
+</DxGridLayout>
+
+@code {
+    /// <summary>Width of the pages in the smallest window. The same value is in app.css.</summary>
+    private const double MinPageWidth = 528;
+
+    private string navigationSize = "16rem";
+
+    protected override void OnInitialized()
+    {
+        Observe(Main);
+        if (Settings.Current.NavigationWidth is { } width)
+        {
+            navigationSize = PagePlacement.ToPixels(width);
+        }
+    }
+
+    /// <summary>
+    /// Saves the size after the user has moved the border. The splitter reports the position of the mouse, also when the pane
+    /// has already stopped, because the page needs the remaining space. It notices only a size different from the previous one,
+    /// so at first it gets back the reported one.
+    /// </summary>
+    private async Task SaveNavigationSizeAsync(string size)
+    {
+        navigationSize = size;
+        if (PagePlacement.ParsePixels(size) is { } reported)
+        {
+            var page = await PagePlacement.GetPageSizeAsync(JavaScript);
+            var width = Math.Min(reported, page.Width - MinPageWidth);
+            navigationSize = PagePlacement.ToPixels(width);
+            Settings.Update(settings => settings with { NavigationWidth = width });
+        }
+    }
+}

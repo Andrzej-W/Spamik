@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <!-- The library only serves the applications in this solution, so its types stay internal. -->
+    <InternalsVisibleTo Include="Spamik" />
+    <InternalsVisibleTo Include="Spamik.Shared" />
+    <InternalsVisibleTo Include="Spamik.Core.Tests" />
+    <InternalsVisibleTo Include="Spamik.Shared.Tests" />
+    <InternalsVisibleTo Include="SpamikB" />
+    <InternalsVisibleTo Include="SpamikB.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MailKit" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,64 @@
+@* Help for the current page. The user can move and resize the window, and it does not block the page. *@
+@inherits ViewComponent
+@inject IJSRuntime JavaScript
+@inject MainViewModel Main
+@inject SettingsStore Settings
+
+<DxWindow Visible="isVisible" VisibleChanged="value => Main.Help.IsOpen = value" HeaderText="@Strings.Help"
+          PositionX="(int)placement.Left" PositionY="(int)placement.Top"
+          Width="@PagePlacement.ToPixels(placement.Width)" Height="@PagePlacement.ToPixels(placement.Height)"
+          MinWidth="20rem" MinHeight="15rem" MaxWidth="100vw" MaxHeight="100vh"
+          ShowCloseButton="true" CloseOnEscape="true" AllowDrag="true" AllowDragByHeaderOnly="true" AllowResize="true"
+          CssClass="help-window" DragCompleted="OnMoved" ResizeCompleted="OnResized">
+    <BodyContentTemplate>
+        @if (Main.Help.Text is { } text)
+        {
+            @* The key makes a new element for every text, so a new text is displayed from its beginning. *@
+            <article @key="text" class="help" tabindex="0">@((MarkupString)HelpText.ToHtml(text))</article>
+        }
+    </BodyContentTemplate>
+</DxWindow>
+
+@code {
+    private static readonly PageSize DefaultSize = new(600, 640);
+
+    private WindowPlacement placement = PagePlacement.Fit(null, DefaultSize, default);
+    private bool isVisible;
+
+    protected override void OnInitialized()
+    {
+        Observe(Main.Help);
+        Main.Help.Requested += OnRequested;
+    }
+
+    protected override void OnSourceChanged(string? propertyName)
+    {
+        isVisible &= Main.Help.IsOpen;
+        base.OnSourceChanged(propertyName);
+    }
+
+    protected override void Dispose(bool disposing)
+    {
+        Main.Help.Requested -= OnRequested;
+        base.Dispose(disposing);
+    }
+
+    private async void OnRequested(object? sender, EventArgs e)
+    {
+        var page = await PagePlacement.GetPageSizeAsync(JavaScript);
+        placement = PagePlacement.Fit(Settings.Current.HelpWindow, DefaultSize, page);
+        isVisible = Main.Help.IsOpen;
+        StateHasChanged();
+    }
+
+    private void OnMoved(WindowDragCompletedEventArgs e) => Save(placement with { Left = e.End.X, Top = e.End.Y });
+
+    private void OnResized(WindowResizeCompletedEventArgs e) =>
+        Save(placement with { Width = e.Size.Width, Height = e.Size.Height });
+
+    private void Save(WindowPlacement changed)
+    {
+        placement = changed;
+        Settings.Update(settings => settings with { HelpWindow = changed });
+    }
+}

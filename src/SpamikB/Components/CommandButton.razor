@@ -1,0 +1,62 @@
+@* Button connected with a command of a view model. It is rendered again together with its page, so it always knows whether the command is available. *@
+@inherits ViewComponent
+
+<DxButton Text="@Text" IconUrl="@Icon" Id="@Id" CssClass="@CssClass" Attributes="GetAttributes()"
+          RenderStyle="@(IsPrimary ? ButtonRenderStyle.Primary : ButtonRenderStyle.Secondary)"
+          RenderStyleMode="@(IsPrimary ? ButtonRenderStyleMode.Contained : Text is null ? ButtonRenderStyleMode.Text : ButtonRenderStyleMode.Outline)"
+          Enabled="Command.CanExecute(Argument)" SubmitFormOnClick="IsDefault" Click="Execute" />
+
+@code {
+    [Parameter, EditorRequired]
+    public ICommand Command { get; set; } = null!;
+
+    [Parameter]
+    public object? Argument { get; set; }
+
+    [Parameter]
+    public string? Text { get; set; }
+
+    [Parameter]
+    public string? Icon { get; set; }
+
+    /// <summary>Description displayed as a tooltip. Required for buttons without a text.</summary>
+    [Parameter]
+    public string? Hint { get; set; }
+
+    [Parameter]
+    public string? Id { get; set; }
+
+    [Parameter]
+    public string? CssClass { get; set; }
+
+    [Parameter]
+    public bool IsPrimary { get; set; }
+
+    /// <summary>The Enter key presses this button. The command is then executed by the form that contains the button.</summary>
+    [Parameter]
+    public bool IsDefault { get; set; }
+
+    private Dictionary<string, object>? GetAttributes()
+    {
+        if (Hint is null)
+        {
+            return null;
+        }
+
+        var attributes = new Dictionary<string, object> { ["title"] = Hint };
+        if (Text is null)
+        {
+            attributes["aria-label"] = Hint;
+        }
+
+        return attributes;
+    }
+
+    private void Execute()
+    {
+        if (!IsDefault)
+        {
+            Command.Execute(Argument);
+        }
+    }
+}

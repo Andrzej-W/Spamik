@@ -1,0 +1,94 @@
+@* Data of one mail account. *@
+@inherits ViewComponent
+
+<FormDialog Title="@Account.Title" Width="37rem" AcceptText="@Strings.Save" AcceptCommand="Account.SaveCommand">
+    <ExtraButtons>
+        <CommandButton Text="@Strings.TestConnection" Icon="@Icons.Server" Command="Account.TestCommand" />
+    </ExtraButtons>
+    <ChildContent>
+        <DxFormLayout CaptionPosition="CaptionPosition.Horizontal" ItemCaptionAlignment="ItemCaptionAlignment.All">
+            <DxFormLayoutItem Caption="@Strings.Provider" CaptionFor="provider" ColSpanMd="12">
+                <DxComboBox InputId="provider" Data="AccountEditorViewModel.Providers"
+                            ValueFieldName="@nameof(Option<>.Value)" TextFieldName="@nameof(Option<>.Text)"
+                            Value="Account.Provider" ValueChanged="(MailProvider value) => Account.Provider = value" />
+            </DxFormLayoutItem>
+            <DxFormLayoutItem Caption="@Strings.AccountName" CaptionFor="account-name" ColSpanMd="12">
+                <DxTextBox InputId="account-name" BindValueMode="BindValueMode.OnInput" NullText="@Strings.AccountNamePrompt"
+                           Text="@Account.Name" TextChanged="value => Account.Name = value" />
+            </DxFormLayoutItem>
+            <DxFormLayoutItem Caption="@Strings.Host" CaptionFor="host" ColSpanMd="12" Visible="Account.IsCustomServer">
+                <DxGridLayout ColumnSpacing="0.5rem">
+                    <Rows>
+                        <DxGridLayoutRow Height="auto" />
+                    </Rows>
+                    <Columns>
+                        <DxGridLayoutColumn Width="minmax(0, 1fr)" />
+                        <DxGridLayoutColumn Width="6.5rem" />
+                    </Columns>
+                    <Items>
+                        <DxGridLayoutItem Row="0" Column="0">
+                            <Template>
+                                <DxTextBox InputId="host" BindValueMode="BindValueMode.OnInput" NullText="imap.example.com"
+                                           Text="@Account.Host" TextChanged="value => Account.Host = value" />
+                            </Template>
+                        </DxGridLayoutItem>
+                        <DxGridLayoutItem Row="0" Column="1">
+                            <Template>
+                                <DxSpinEdit MinValue="1" MaxValue="65535" Mask="f0" aria-label="@Strings.Port" title="@Strings.Port"
+                                            Value="Account.Port" ValueChanged="(int value) => Account.Port = value" />
+                            </Template>
+                        </DxGridLayoutItem>
+                    </Items>
+                </DxGridLayout>
+            </DxFormLayoutItem>
+            <DxFormLayoutItem Caption="@Strings.Encryption" CaptionFor="encryption" ColSpanMd="12" Visible="Account.IsCustomServer">
+                <DxComboBox InputId="encryption" Data="AccountEditorViewModel.SecurityModes"
+                            ValueFieldName="@nameof(Option<>.Value)" TextFieldName="@nameof(Option<>.Text)"
+                            Value="Account.Security" ValueChanged="(ConnectionSecurity value) => Account.Security = value" />
+            </DxFormLayoutItem>
+            <DxFormLayoutItem Caption="@Strings.UserName" CaptionFor="user-name" ColSpanMd="12">
+                <DxTextBox InputId="user-name" BindValueMode="BindValueMode.OnInput"
+                           Text="@Account.UserName" TextChanged="value => Account.UserName = value" />
+            </DxFormLayoutItem>
+            <DxFormLayoutItem Caption="@Account.PasswordLabel" CaptionFor="password" ColSpanMd="12">
+                <DxTextBox InputId="password" Password="true" BindValueMode="BindValueMode.OnInput" NullText="@Account.PasswordHint"
+                           PasswordButtonDisplayMode="DataEditorPasswordButtonDisplayMode.Always"
+                           Text="@Account.Password" TextChanged="value => Account.Password = value" />
+            </DxFormLayoutItem>
+            <DxFormLayoutItem ColSpanMd="12" Visible="Account.NeedsAppPassword">
+                <p class="hint">@Account.AppPasswordNote</p>
+                <CommandButton Text="@Strings.OpenAppPasswordPage" Icon="@Icons.OpenExternal" Command="Account.OpenAppPasswordPageCommand" />
+            </DxFormLayoutItem>
+            <DxFormLayoutItem Caption="@Strings.SpamFolder" CaptionFor="spam-folder" ColSpanMd="12">
+                <DxComboBox InputId="spam-folder" Data="Account.Folders" AllowUserInput="true" NullText="@Strings.DetectedAutomatically"
+                            ClearButtonDisplayMode="DataEditorClearButtonDisplayMode.Auto"
+                            Value="@Account.SpamFolder" ValueChanged="(string? value) => Account.SpamFolder = value"
+                            Text="@Account.SpamFolder" TextChanged="value => Account.SpamFolder = value" />
+            </DxFormLayoutItem>
+            <DxFormLayoutItem Caption="@Strings.TrashFolder" CaptionFor="trash-folder" ColSpanMd="12">
+                <DxComboBox InputId="trash-folder" Data="Account.Folders" AllowUserInput="true" NullText="@Strings.DetectedAutomatically"
+                            ClearButtonDisplayMode="DataEditorClearButtonDisplayMode.Auto"
+                            Value="@Account.TrashFolder" ValueChanged="(string? value) => Account.TrashFolder = value"
+                            Text="@Account.TrashFolder" TextChanged="value => Account.TrashFolder = value" />
+            </DxFormLayoutItem>
+            <DxFormLayoutItem ColSpanMd="12">
+                <DxCheckBox Checked="Account.IsActive" CheckedChanged="(bool value) => Account.IsActive = value">
+                    @Strings.AccountActive
+                </DxCheckBox>
+            </DxFormLayoutItem>
+            <DxFormLayoutItem ColSpanMd="12">
+                <DxCheckBox Checked="Account.AnalyzeInbox" CheckedChanged="(bool value) => Account.AnalyzeInbox = value">
+                    @Strings.AnalyzeInbox
+                </DxCheckBox>
+            </DxFormLayoutItem>
+        </DxFormLayout>
+        <Note Text="@Account.Message" IsWarning="Account.IsMessageError" />
+    </ChildContent>
+</FormDialog>
+
+@code {
+    [CascadingParameter]
+    private AccountEditorViewModel Account { get; set; } = null!;
+
+    protected override void OnInitialized() => Observe(Account);
+}

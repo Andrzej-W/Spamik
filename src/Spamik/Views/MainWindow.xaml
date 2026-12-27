@@ -1,0 +1,271 @@
+<dx:ThemedWindow x:Class="Spamik.Views.MainWindow"
+                 x:ClassModifier="internal"
+                 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                 xmlns:app="clr-namespace:Spamik"
+                 xmlns:dx="http://schemas.devexpress.com/winfx/2008/xaml/core"
+                 xmlns:dxa="http://schemas.devexpress.com/winfx/2008/xaml/accordion"
+                 xmlns:dxat="http://schemas.devexpress.com/winfx/2008/xaml/accordion/themekeys"
+                 xmlns:dxb="http://schemas.devexpress.com/winfx/2008/xaml/bars"
+                 xmlns:dxmvvm="http://schemas.devexpress.com/winfx/2008/xaml/mvvm"
+                 xmlns:dxt="http://schemas.devexpress.com/winfx/2008/xaml/core/themekeys"
+                 xmlns:res="clr-namespace:Spamik.Shared.Resources;assembly=Spamik.Shared"
+                 xmlns:v="clr-namespace:Spamik.Views"
+                 xmlns:vm="clr-namespace:Spamik.Shared.ViewModels;assembly=Spamik.Shared"
+                 Title="{x:Static app:App.ProductName}"
+                 Width="1280"
+                 Height="820"
+                 MinWidth="920"
+                 MinHeight="690"
+                 FontSize="{StaticResource TextSize}"
+                 Icon="/Assets/Spamik.ico"
+                 WindowStartupLocation="CenterScreen">
+    <dx:ThemedWindow.Resources>
+        <BooleanToVisibilityConverter x:Key="VisibleWhenTrue" />
+        <dxmvvm:BooleanToObjectConverter x:Key="ItemPlacement"
+                                         FalseValue="{x:Static dxa:AccordionItemPlacement.Top}"
+                                         TrueValue="{x:Static dxa:AccordionItemPlacement.Bottom}" />
+        <!-- Items of the bars do not take the size of the text from the window. -->
+        <DataTemplate x:Key="ToolBarText">
+            <TextBlock FontSize="{StaticResource TextSize}" Text="{Binding}" />
+        </DataTemplate>
+        <!-- The same colors as in SpamikB. In the dark theme the text is gray and becomes white under the mouse. -->
+        <Style x:Key="ToolBarButton" TargetType="dxb:BarButtonItem">
+            <Setter Property="BarItemDisplayMode" Value="ContentAndGlyph" />
+            <Setter Property="ContentTemplate" Value="{StaticResource ToolBarText}" />
+            <Setter Property="Foreground" Value="{LWThemeValue Default=Brush.Foreground.Primary, Win11Dark=#CBCBCB}" />
+            <Style.Triggers>
+                <Trigger Property="dxb:BarItemLinkControlProperties.IsMouseOver" Value="True">
+                    <Setter Property="Foreground" Value="{LWThemeValue Default=Brush.Foreground.Primary}" />
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <DataTemplate x:Key="StatusBarText">
+            <TextBlock FontSize="{StaticResource SmallTextSize}" Text="{Binding}" />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:MessagesViewModel}">
+            <v:MessagesView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:RulesViewModel}">
+            <v:RulesView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:TrustedSendersViewModel}">
+            <v:TrustedSendersView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:HistoryViewModel}">
+            <v:HistoryView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:AccountsViewModel}">
+            <v:AccountsView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:SettingsViewModel}">
+            <v:SettingsView />
+        </DataTemplate>
+    </dx:ThemedWindow.Resources>
+    <Grid SizeChanged="LimitNavigationWidth">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition x:Name="NavigationColumn" Width="251" />
+            <ColumnDefinition />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <Border BorderBrush="{LWThemeValue Default=Brush.PanelBorder}"
+                BorderThickness="0,0,1,0"
+                KeyboardNavigation.TabIndex="0"
+                KeyboardNavigation.TabNavigation="Local">
+            <Grid x:Name="NavigationArea">
+                <!-- Only mail servers are scrolled: by default the control would also scroll more than 4 items at the bottom.
+                     With virtualization the list moves to another place when the user selects an item. -->
+                <dxa:AccordionControl AllowVirtualization="False"
+                                      ChildrenPath="Children"
+                                      DisplayMemberPath="Title"
+                                      FooterMaxItemCount="10"
+                                      IsCollapseButtonVisible="False"
+                                      ItemsSource="{Binding Items}"
+                                      OpenPaneWidth="{Binding ActualWidth, ElementName=NavigationArea}"
+                                      PaneDisplayMode="Expanded"
+                                      RootItemDisplayMode="Item"
+                                      ScrollBarMode="Standard"
+                                      SelectedItem="{Binding SelectedItem, Mode=TwoWay}"
+                                      ViewMode="NavigationRail">
+                    <dxa:AccordionControl.Resources>
+                        <!-- In the dark theme only the selected item is white, like in SpamikB. -->
+                        <SolidColorBrush x:Key="{dxat:LWKey AccordionItem.ItemHeaderDefaultForeground, ThemeName=Win11Dark}" Color="{StaticResource DarkThemeText}" />
+                        <SolidColorBrush x:Key="{dxat:LWKey AccordionItem.RootItemHeaderDefaultForeground, ThemeName=Win11Dark}" Color="{StaticResource DarkThemeText}" />
+                        <dx:WpfSvgPalette x:Key="{dxat:LWKey AccordionItem.ItemSvgPalette, ThemeName=Win11Dark}">
+                            <SolidColorBrush x:Key="currentColor" Color="{StaticResource DarkThemeText}" />
+                            <dx:WpfSvgPalette.States>
+                                <dx:WpfSvgPalette x:Key="Hover">
+                                    <SolidColorBrush x:Key="currentColor" Color="White" />
+                                </dx:WpfSvgPalette>
+                                <dx:WpfSvgPalette x:Key="Pressed">
+                                    <SolidColorBrush x:Key="currentColor" Color="White" />
+                                </dx:WpfSvgPalette>
+                                <dx:WpfSvgPalette x:Key="Selected">
+                                    <SolidColorBrush x:Key="currentColor" Color="{StaticResource DarkThemeAccent}" />
+                                </dx:WpfSvgPalette>
+                                <dx:WpfSvgPalette x:Key="SelectedInactive">
+                                    <SolidColorBrush x:Key="currentColor" Color="{StaticResource DarkThemeAccent}" />
+                                </dx:WpfSvgPalette>
+                            </dx:WpfSvgPalette.States>
+                        </dx:WpfSvgPalette>
+                        <dx:WpfSvgPalette x:Key="{dxat:LWKey AccordionItem.RootItemSvgPalette, ThemeName=Win11Dark}">
+                            <SolidColorBrush x:Key="currentColor" Color="{StaticResource DarkThemeText}" />
+                            <dx:WpfSvgPalette.States>
+                                <dx:WpfSvgPalette x:Key="Hover">
+                                    <SolidColorBrush x:Key="currentColor" Color="White" />
+                                </dx:WpfSvgPalette>
+                                <dx:WpfSvgPalette x:Key="Pressed">
+                                    <SolidColorBrush x:Key="currentColor" Color="White" />
+                                </dx:WpfSvgPalette>
+                                <dx:WpfSvgPalette x:Key="Selected">
+                                    <SolidColorBrush x:Key="currentColor" Color="{StaticResource DarkThemeAccent}" />
+                                </dx:WpfSvgPalette>
+                                <dx:WpfSvgPalette x:Key="SelectedInactive">
+                                    <SolidColorBrush x:Key="currentColor" Color="{StaticResource DarkThemeAccent}" />
+                                </dx:WpfSvgPalette>
+                            </dx:WpfSvgPalette.States>
+                        </dx:WpfSvgPalette>
+                    </dxa:AccordionControl.Resources>
+                    <dxa:AccordionControl.ItemContainerStyle>
+                        <Style TargetType="dxa:AccordionItem">
+                            <Setter Property="CanSelect" Value="{Binding CanSelect}" />
+                            <!-- The theme has its own size of this text. -->
+                            <Setter Property="FontSize" Value="{StaticResource TextSize}" />
+                            <Setter Property="Glyph" Value="{Binding Icon, Converter={v:IconConverter}}" />
+                            <Setter Property="GlyphSize" Value="{StaticResource IconArea}" />
+                            <Setter Property="IsExpanded" Value="True" />
+                            <!-- The control reads the placement from this setter, so a trigger would have no effect. -->
+                            <Setter Property="Placement" Value="{Binding IsAtBottom, Converter={StaticResource ItemPlacement}}" />
+                            <Setter Property="dx:Badge.Badge">
+                                <Setter.Value>
+                                    <dx:Badge BadgeKind="Neutral" Content="{Binding Badge}" />
+                                </Setter.Value>
+                            </Setter>
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding HasError}" Value="True">
+                                    <Setter Property="dx:Badge.Badge">
+                                        <Setter.Value>
+                                            <dx:Badge BadgeKind="Error" Content="{Binding Badge}" />
+                                        </Setter.Value>
+                                    </Setter>
+                                </DataTrigger>
+                                <!-- An empty badge would be displayed as a dot. -->
+                                <DataTrigger Binding="{Binding Badge}" Value="{x:Null}">
+                                    <Setter Property="dx:Badge.Badge" Value="{x:Null}" />
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </dxa:AccordionControl.ItemContainerStyle>
+                </dxa:AccordionControl>
+            </Grid>
+        </Border>
+        <!-- Lies on the edge of the pages, so it does not cover the scroll bar of the menu. The TAB key would visit an element with
+             a higher ZIndex as the last one, so the order is given. -->
+        <GridSplitter Grid.Column="1"
+                      Width="6"
+                      HorizontalAlignment="Left"
+                      Panel.ZIndex="1"
+                      Background="Transparent"
+                      DragCompleted="SaveNavigationWidth"
+                      KeyUp="SaveNavigationWidth"
+                      TabIndex="1" />
+        <DockPanel Grid.Column="1">
+            <dxb:ToolBarControl AllowCustomizationMenu="False"
+                                AllowHide="False"
+                                AllowQuickCustomization="False"
+                                DockPanel.Dock="Top"
+                                GlyphSize="Medium"
+                                ShowDragWidget="False"
+                                UseWholeRow="True">
+                <dxb:ToolBarControl.Resources>
+                    <!-- Colors of icons in the theme of SpamikB. Black is the color of the parts without their own color. -->
+                    <dx:WpfSvgPalette x:Key="{dxt:LWKey BarSvgPalette.SvgPaletteInBar, ThemeName=Win11Light}">
+                        <SolidColorBrush x:Key="BlackColor" Color="#1A1A1A" />
+                        <SolidColorBrush x:Key="YellowColor" Color="#DE6C00" />
+                        <SolidColorBrush x:Key="GreenColor" Color="#379E4E" />
+                        <SolidColorBrush x:Key="BlueColor" Color="#1E8BCD" />
+                    </dx:WpfSvgPalette>
+                    <dx:WpfSvgPalette x:Key="{dxt:LWKey BarSvgPalette.SvgPaletteInBar, ThemeName=Win11Dark}">
+                        <SolidColorBrush x:Key="BlackColor" Color="{StaticResource DarkThemeText}" />
+                        <SolidColorBrush x:Key="YellowColor" Color="#F8B760" />
+                        <SolidColorBrush x:Key="GreenColor" Color="#73DD83" />
+                        <SolidColorBrush x:Key="BlueColor" Color="#3B9ADC" />
+                        <dx:WpfSvgPalette.States>
+                            <dx:WpfSvgPalette x:Key="Hover">
+                                <SolidColorBrush x:Key="BlackColor" Color="White" />
+                                <SolidColorBrush x:Key="YellowColor" Color="#F8B760" />
+                                <SolidColorBrush x:Key="GreenColor" Color="#73DD83" />
+                                <SolidColorBrush x:Key="BlueColor" Color="#3B9ADC" />
+                            </dx:WpfSvgPalette>
+                            <dx:WpfSvgPalette x:Key="Pressed">
+                                <SolidColorBrush x:Key="BlackColor" Color="White" />
+                                <SolidColorBrush x:Key="YellowColor" Color="#F8B760" />
+                                <SolidColorBrush x:Key="GreenColor" Color="#73DD83" />
+                                <SolidColorBrush x:Key="BlueColor" Color="#3B9ADC" />
+                            </dx:WpfSvgPalette>
+                        </dx:WpfSvgPalette.States>
+                    </dx:WpfSvgPalette>
+                </dxb:ToolBarControl.Resources>
+                <dxb:BarButtonItem Command="{Binding CheckNowCommand}"
+                                   Content="{x:Static res:Strings.CheckNow}"
+                                   Glyph="{dx:DXImage arrow_sync, Size=Size32}"
+                                   Hint="{x:Static res:Strings.CheckNowHint}"
+                                   KeyGesture="F5"
+                                   Style="{StaticResource ToolBarButton}" />
+                <dxb:BarButtonItem Command="{Binding CheckAllCommand}"
+                                   Content="{x:Static res:Strings.CheckAll}"
+                                   Glyph="{dx:DXImage filter_funnel_lightning}"
+                                   Hint="{x:Static res:Strings.CheckAllHint}"
+                                   Style="{StaticResource ToolBarButton}" />
+                <dxb:BarButtonItem Alignment="Far"
+                                   Command="{Binding ShowHelpCommand}"
+                                   Content="{x:Static res:Strings.Help}"
+                                   Glyph="{dx:DXImage question_circle, Size=Size32}"
+                                   Hint="{x:Static res:Strings.HelpHint}"
+                                   KeyGesture="F1"
+                                   Style="{StaticResource ToolBarButton}" />
+            </dxb:ToolBarControl>
+            <Border Margin="12,4,12,4" DockPanel.Dock="Top">
+                <Border.Style>
+                    <Style BasedOn="{StaticResource Panel}" TargetType="Border">
+                        <Setter Property="Background" Value="#33FFB900" />
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding Warning}" Value="">
+                                <Setter Property="Visibility" Value="Collapsed" />
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </Border.Style>
+                <DockPanel>
+                    <Image Width="20"
+                           Height="20"
+                           Margin="0,0,10,0"
+                           VerticalAlignment="Center"
+                           Source="{dx:DXImage warning, Palette=Colored}" />
+                    <dx:SimpleButton Margin="12,0,0,0"
+                                     Command="{Binding UnlockCommand}"
+                                     Content="{x:Static res:Strings.EnterPassword}"
+                                     DockPanel.Dock="Right"
+                                     Visibility="{Binding IsLocked, Converter={StaticResource VisibleWhenTrue}}" />
+                    <TextBlock Style="{StaticResource Label}" Text="{Binding Warning}" />
+                </DockPanel>
+            </Border>
+            <v:PageHost Focusable="False" Page="{Binding CurrentPage}" />
+        </DockPanel>
+        <Border Grid.Row="1"
+                Grid.ColumnSpan="2"
+                BorderBrush="{LWThemeValue Default=Brush.PanelBorder}"
+                BorderThickness="0,1,0,0">
+            <dxb:StatusBarControl ShowSizeGrip="False">
+                <dxb:BarStaticItem Content="{Binding Status}" ContentTemplate="{StaticResource StatusBarText}" ShowBorder="False" />
+                <dxb:BarStaticItem Alignment="Far"
+                                   Content="{Binding ModeText}"
+                                   ContentTemplate="{StaticResource StatusBarText}"
+                                   ShowBorder="False" />
+            </dxb:StatusBarControl>
+        </Border>
+    </Grid>
+</dx:ThemedWindow>

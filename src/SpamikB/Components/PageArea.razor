@@ -1,0 +1,80 @@
+@* Commands for all accounts, problems that need attention and the opened pages. *@
+@inherits ViewComponent
+@inject MainViewModel Main
+
+<DxGridLayout CssClass="page-area">
+    <Rows>
+        <DxGridLayoutRow Height="auto" />
+        <DxGridLayoutRow Height="auto" />
+        <DxGridLayoutRow Height="minmax(0, 1fr)" />
+    </Rows>
+    <Columns>
+        <DxGridLayoutColumn Width="minmax(0, 1fr)" />
+    </Columns>
+    <Items>
+        <DxGridLayoutItem Row="0" Column="0">
+            <Template>
+                <div class="main-toolbar">
+                    <DxToolbar ItemRenderStyleMode="ToolbarRenderStyleMode.Plain">
+                        <DxToolbarItem Text="@Strings.CheckNow" IconUrl="@Icons.ArrowSync" Tooltip="@Strings.CheckNowHint"
+                                       Enabled="Main.CheckNowCommand.CanExecute(null)"
+                                       Click="() => Main.CheckNowCommand.Execute(null)" />
+                        <DxToolbarItem Text="@Strings.CheckAll" IconUrl="@Icons.FilterFunnelLightning" Tooltip="@Strings.CheckAllHint"
+                                       Enabled="Main.CheckAllCommand.CanExecute(null)"
+                                       Click="() => Main.CheckAllCommand.Execute(null)" />
+                        <DxToolbarItem Text="@Strings.Help" IconUrl="@Icons.QuestionCircle" Tooltip="@Strings.HelpHint"
+                                       Alignment="ToolbarItemAlignment.Right" Click="() => Main.ShowHelpCommand.Execute(null)" />
+                    </DxToolbar>
+                </div>
+            </Template>
+        </DxGridLayoutItem>
+        <DxGridLayoutItem Row="1" Column="0" Visible="Main.Warning.Length > 0">
+            <Template>
+                <div class="panel warning-bar" role="alert">
+                    <Note Text="@Main.Warning" IsWarning="true" />
+                    @if (Main.IsLocked)
+                    {
+                        <CommandButton Text="@Strings.EnterPassword" Command="Main.UnlockCommand" />
+                    }
+                </div>
+            </Template>
+        </DxGridLayoutItem>
+        <DxGridLayoutItem Row="2" Column="0">
+            <Template>
+                @foreach (var page in visitedPages)
+                {
+                    <main @key="page" class="page" hidden="@(page != Main.CurrentPage)">
+                        <ReportingBoundary>
+                            <PageContent Page="page" />
+                        </ReportingBoundary>
+                    </main>
+                }
+            </Template>
+        </DxGridLayoutItem>
+    </Items>
+</DxGridLayout>
+
+@code {
+    /// <summary>Opened pages stay in the document, so they keep filters, the scroll position and unsaved texts.</summary>
+    private readonly List<object> visitedPages = [];
+
+    protected override void OnInitialized()
+    {
+        Observe(Main);
+        AddCurrentPage();
+    }
+
+    protected override void OnSourceChanged(string? propertyName)
+    {
+        AddCurrentPage();
+        base.OnSourceChanged(propertyName);
+    }
+
+    private void AddCurrentPage()
+    {
+        if (Main.CurrentPage is { } page && !visitedPages.Contains(page))
+        {
+            visitedPages.Add(page);
+        }
+    }
+}

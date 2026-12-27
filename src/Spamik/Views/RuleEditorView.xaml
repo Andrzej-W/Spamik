@@ -1,0 +1,178 @@
+<UserControl x:Class="Spamik.Views.RuleEditorView"
+             x:ClassModifier="internal"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:dx="http://schemas.devexpress.com/winfx/2008/xaml/core"
+             xmlns:dxe="http://schemas.devexpress.com/winfx/2008/xaml/editors"
+             xmlns:dxg="http://schemas.devexpress.com/winfx/2008/xaml/grid"
+             xmlns:dxmvvm="http://schemas.devexpress.com/winfx/2008/xaml/mvvm"
+             xmlns:res="clr-namespace:Spamik.Shared.Resources;assembly=Spamik.Shared"
+             xmlns:v="clr-namespace:Spamik.Views"
+             xmlns:vm="clr-namespace:Spamik.Shared.ViewModels;assembly=Spamik.Shared">
+    <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="VisibleWhenTrue" />
+    </UserControl.Resources>
+    <Grid>
+        <TextBlock HorizontalAlignment="Center"
+                   VerticalAlignment="Center"
+                   Text="{x:Static res:Strings.NothingSelected}">
+            <TextBlock.Style>
+                <Style BasedOn="{StaticResource Hint}" TargetType="TextBlock">
+                    <Style.Triggers>
+                        <DataTrigger Binding="{Binding IsOpen}" Value="True">
+                            <Setter Property="Visibility" Value="Collapsed" />
+                        </DataTrigger>
+                    </Style.Triggers>
+                </Style>
+            </TextBlock.Style>
+        </TextBlock>
+        <!-- The TAB key visits controls in the order of this file, so it has to be the same as on the screen. -->
+        <Grid Visibility="{Binding IsOpen, Converter={StaticResource VisibleWhenTrue}}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Grid Margin="0,0,0,8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <!-- The buttons take their place first, so that a long title does not push them out of a narrow window. -->
+                <DockPanel HorizontalAlignment="Left">
+                    <StackPanel Margin="12,0,0,0"
+                                DockPanel.Dock="Right"
+                                Orientation="Horizontal"
+                                Visibility="{Binding HasManyMatches, Converter={StaticResource VisibleWhenTrue}}">
+                        <dx:SimpleButton Command="{Binding ShowPreviousCommand}"
+                                         Glyph="{dx:DXImage chevron_left}"
+                                         AutomationProperties.Name="{x:Static res:Strings.PreviousRule}"
+                                         ToolTip="{x:Static res:Strings.PreviousRule}" />
+                        <dx:SimpleButton Margin="4,0,0,0"
+                                         Command="{Binding ShowNextCommand}"
+                                         Glyph="{dx:DXImage chevron_right}"
+                                         AutomationProperties.Name="{x:Static res:Strings.NextRule}"
+                                         ToolTip="{x:Static res:Strings.NextRule}" />
+                    </StackPanel>
+                    <TextBlock Style="{StaticResource SectionTitle}"
+                               Text="{Binding Title}"
+                               TextTrimming="CharacterEllipsis"
+                               ToolTip="{Binding Title}" />
+                </DockPanel>
+                <StackPanel Grid.Column="1" Orientation="Horizontal">
+                    <dx:SimpleButton Margin="8,0,0,0"
+                                     Command="{Binding AddRuleCommand}"
+                                     Content="{x:Static res:Strings.AnotherRule}"
+                                     Glyph="{dx:DXImage add}"
+                                     Visibility="{Binding CanAddRule, Converter={StaticResource VisibleWhenTrue}}" />
+                    <dxe:ToggleSwitch AutomationProperties.Name="{x:Static res:Strings.RuleEnabled}"
+                                      Margin="16,0,0,0"
+                                      CheckedStateContent="{x:Static res:Strings.RuleEnabled}"
+                                      IsChecked="{Binding IsEnabled, Mode=TwoWay}"
+                                      ToolTip="{x:Static res:Strings.RuleEnabledHint}"
+                                      UncheckedStateContent="{x:Static res:Strings.RuleDisabled}" />
+                </StackPanel>
+            </Grid>
+            <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                <StackPanel>
+                    <StackPanel Margin="0,0,0,8" Orientation="Horizontal">
+                        <TextBlock Style="{StaticResource Label}" Text="{x:Static res:Strings.RuleModeLabel}" />
+                        <dxe:ComboBoxEdit AutomationProperties.Name="{x:Static res:Strings.RuleModeLabel}"
+                                          Width="230"
+                                          Margin="8,0,0,0"
+                                          DisplayMember="Text"
+                                          EditValue="{Binding Mode, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                          IsTextEditable="False"
+                                          ItemsSource="{x:Static vm:RuleEditorViewModel.Modes}"
+                                          ValueMember="Value" />
+                    </StackPanel>
+                    <ItemsControl Focusable="False" ItemsSource="{Binding Conditions}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Grid Margin="0,0,0,6">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="180" />
+                                        <ColumnDefinition Width="180" />
+                                        <ColumnDefinition />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <dxe:ComboBoxEdit AutomationProperties.Name="{x:Static res:Strings.ConditionField}"
+                                                      DisplayMember="Text"
+                                                      EditValue="{Binding ComparedField, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                                      IsTextEditable="False"
+                                                      ItemsSource="{x:Static vm:ConditionViewModel.Fields}"
+                                                      ValueMember="Value" />
+                                    <dxe:ComboBoxEdit AutomationProperties.Name="{x:Static res:Strings.ConditionOperator}"
+                                                      Grid.Column="1"
+                                                      Margin="6,0,0,0"
+                                                      DisplayMember="Text"
+                                                      EditValue="{Binding MatchOperator, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                                      IsTextEditable="False"
+                                                      ItemsSource="{x:Static vm:ConditionViewModel.Operators}"
+                                                      ValueMember="Value" />
+                                    <dxe:TextEdit AutomationProperties.Name="{x:Static res:Strings.ConditionValue}"
+                                                  Grid.Column="2"
+                                                  Margin="6,0,0,0"
+                                                  EditValue="{Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                                  NullText="{x:Static res:Strings.ValueRequired}"
+                                                  ShowNullTextForEmptyValue="True" />
+                                    <dx:SimpleButton Grid.Column="3"
+                                                     Margin="6,0,0,0"
+                                                     Command="{Binding DataContext.RemoveConditionCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}"
+                                                     CommandParameter="{Binding}"
+                                                     Glyph="{dx:DXImage close}"
+                                                     AutomationProperties.Name="{x:Static res:Strings.RemoveCondition}"
+                                                     ToolTip="{x:Static res:Strings.RemoveCondition}" />
+                                </Grid>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <dx:SimpleButton HorizontalAlignment="Left"
+                                     Command="{Binding AddConditionCommand}"
+                                     Content="{x:Static res:Strings.AddCondition}"
+                                     Glyph="{dx:DXImage add}" />
+                    <DockPanel Margin="0,10,0,0">
+                        <DockPanel.Style>
+                            <Style TargetType="DockPanel">
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding Notes}" Value="">
+                                        <Setter Property="Visibility" Value="Collapsed" />
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </DockPanel.Style>
+                        <Image Width="16"
+                               Height="16"
+                               Margin="0,1,8,0"
+                               VerticalAlignment="Top"
+                               Source="{dx:DXImage warning, Palette=Colored}" />
+                        <TextBlock TextWrapping="Wrap" Text="{Binding Notes}" />
+                    </DockPanel>
+                </StackPanel>
+            </ScrollViewer>
+            <DockPanel Grid.Row="2" Margin="0,8,0,0" LastChildFill="False">
+                <dx:SimpleButton MinWidth="110"
+                                 VerticalAlignment="Center"
+                                 ButtonKind="Simple"
+                                 Command="{Binding SaveCommand}"
+                                 Content="{Binding SaveText}"
+                                 Glyph="{dx:DXImage save}" />
+                <dx:SimpleButton Margin="8,0,0,0"
+                                 VerticalAlignment="Center"
+                                 Command="{Binding DiscardCommand}"
+                                 Content="{x:Static res:Strings.DiscardChanges}" />
+                <dx:SimpleButton Margin="8,0,0,0"
+                                 VerticalAlignment="Center"
+                                 Command="{Binding DeleteCommand}"
+                                 Content="{x:Static res:Strings.DeleteRule}"
+                                 Glyph="{dx:DXImage delete}" />
+                <dx:SimpleButton Margin="12,0,0,0"
+                                 VerticalAlignment="Center"
+                                 Command="{Binding ShowMatchesCommand}"
+                                 Content="{x:Static res:Strings.ShowMatches}"
+                                 DockPanel.Dock="Right" />
+                <TextBlock DockPanel.Dock="Right" Style="{StaticResource Label}" Text="{Binding PreviewText}" />
+            </DockPanel>
+        </Grid>
+    </Grid>
+</UserControl>

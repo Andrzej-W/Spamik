@@ -1,0 +1,116 @@
+@* Settings of the application. Every change takes effect at once. *@
+@inherits ViewComponent
+
+<div class="settings narrow">
+    <PageHeader Title="@Strings.NavSettings" />
+    <DxFormLayout CaptionPosition="CaptionPosition.Horizontal" ItemCaptionAlignment="ItemCaptionAlignment.All">
+        <DxFormLayoutGroup ColSpanMd="12">
+            <CaptionTemplate>
+                <h2>@Strings.SectionGeneral</h2>
+            </CaptionTemplate>
+            <Items>
+                <DxFormLayoutItem Caption="@Strings.Autostart" CaptionFor="autostart" ColSpanMd="12">
+                    <DxCheckBox InputId="autostart" CheckType="CheckType.Switch" Alignment="CheckBoxContentAlignment.Right"
+                                Checked="Settings.IsAutostartEnabled" CheckedChanged="(bool value) => Settings.IsAutostartEnabled = value" />
+                </DxFormLayoutItem>
+                <DxFormLayoutItem Caption="@Strings.InterfaceLanguage" CaptionFor="language" ColSpanMd="12">
+                    <DxComboBox InputId="language" Data="SettingsViewModel.Languages"
+                                ValueFieldName="@nameof(Option<>.Value)" TextFieldName="@nameof(Option<>.Text)"
+                                Value="@Settings.Language" ValueChanged="(string value) => Settings.Language = value" />
+                </DxFormLayoutItem>
+                <DxFormLayoutItem Caption="@Strings.InterfaceTheme" CaptionFor="theme" ColSpanMd="12">
+                    <DxComboBox InputId="theme" Data="SettingsViewModel.Themes"
+                                ValueFieldName="@nameof(Option<>.Value)" TextFieldName="@nameof(Option<>.Text)"
+                                Value="Settings.Theme" ValueChanged="(InterfaceTheme value) => Settings.Theme = value" />
+                </DxFormLayoutItem>
+            </Items>
+        </DxFormLayoutGroup>
+        <DxFormLayoutGroup ColSpanMd="12">
+            <CaptionTemplate>
+                <h2>@Strings.SectionChecking</h2>
+            </CaptionTemplate>
+            <Items>
+                <DxFormLayoutItem Caption="@Strings.CheckInterval" CaptionFor="interval" ColSpanMd="12">
+                    <DxComboBox InputId="interval" Data="SettingsViewModel.CheckIntervals"
+                                ValueFieldName="@nameof(Option<>.Value)" TextFieldName="@nameof(Option<>.Text)"
+                                Value="Settings.CheckInterval" ValueChanged="(int value) => Settings.CheckInterval = value" />
+                </DxFormLayoutItem>
+                <DxFormLayoutItem Caption="@Strings.MessageAge" CaptionFor="age" ColSpanMd="12">
+                    <DxSpinEdit InputId="age" MinValue="1m" MaxValue="SettingsViewModel.MaxMessageAge" Mask="n0"
+                                Value="Settings.MessageAge" ValueChanged="(decimal value) => Settings.MessageAge = value" />
+                </DxFormLayoutItem>
+            </Items>
+        </DxFormLayoutGroup>
+        <DxFormLayoutGroup ColSpanMd="12">
+            <CaptionTemplate>
+                <h2>@Strings.SectionDeletion</h2>
+            </CaptionTemplate>
+            <Items>
+                <DxFormLayoutItem Caption="@Strings.DeleteSpam" CaptionFor="delete-spam" ColSpanMd="12">
+                    <DxCheckBox InputId="delete-spam" CheckType="CheckType.Switch" Alignment="CheckBoxContentAlignment.Right"
+                                Checked="Settings.DeleteSpam" CheckedChanged="(bool value) => Settings.DeleteSpam = value" />
+                </DxFormLayoutItem>
+                <DxFormLayoutItem ColSpanMd="12">
+                    <p class="hint">@Strings.DeleteSpamHint</p>
+                </DxFormLayoutItem>
+                <DxFormLayoutItem ColSpanMd="12">
+                    <DxRadioGroup Items="DeletionModes" ValueFieldName="@nameof(Option<>.Value)" TextFieldName="@nameof(Option<>.Text)"
+                                  Value="Settings.UsesTrash" ValueChanged="(bool value) => ChangeMode(value)"
+                                  Enabled="Settings.DeleteSpam" />
+                </DxFormLayoutItem>
+            </Items>
+        </DxFormLayoutGroup>
+        <DxFormLayoutGroup ColSpanMd="12">
+            <CaptionTemplate>
+                <h2>@Strings.SectionSecurity</h2>
+            </CaptionTemplate>
+            <Items>
+                <DxFormLayoutItem ColSpanMd="12">
+                    <div class="bar">
+                        <span class="bar-space">@Settings.PasswordStatus</span>
+                        <CommandButton Text="@Strings.ChangePassword" Icon="@Icons.Key" Command="Settings.ChangePasswordCommand" />
+                        <CommandButton Text="@Strings.ForgottenPassword" Icon="@Icons.PasswordReset" Command="Settings.ResetPasswordCommand" />
+                    </div>
+                </DxFormLayoutItem>
+            </Items>
+        </DxFormLayoutGroup>
+        <DxFormLayoutGroup ColSpanMd="12">
+            <CaptionTemplate>
+                <h2>@Strings.SectionData</h2>
+            </CaptionTemplate>
+            <Items>
+                <DxFormLayoutItem ColSpanMd="12">
+                    <div class="bar">
+                        <span class="bar-space path">@Settings.DataFolder</span>
+                        <CommandButton Text="@Strings.OpenFolder" Icon="@Icons.FolderOpen" Command="Settings.OpenDataFolderCommand" />
+                    </div>
+                </DxFormLayoutItem>
+                <DxFormLayoutItem ColSpanMd="12">
+                    <p class="hint">@SettingsViewModel.Version</p>
+                </DxFormLayoutItem>
+            </Items>
+        </DxFormLayoutGroup>
+    </DxFormLayout>
+</div>
+
+@code {
+    private static IReadOnlyList<Option<bool>> DeletionModes { get; } =
+        [new(true, Strings.DeleteToTrash), new(false, Strings.DeletePermanently)];
+
+    [CascadingParameter]
+    private SettingsViewModel Settings { get; set; } = null!;
+
+    protected override void OnInitialized() => Observe(Settings);
+
+    private void ChangeMode(bool usesTrash)
+    {
+        if (usesTrash)
+        {
+            Settings.UsesTrash = true;
+        }
+        else
+        {
+            Settings.DeletesPermanently = true;
+        }
+    }
+}

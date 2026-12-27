@@ -1,0 +1,8 @@
+# Do not convert LF/CRLF in text files
+# * -text
+
+# Use LF in text files, but use CRLF in CMD and BAT
+# Run git add --renormalize and commit changes if there are files with different EOL characters.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf

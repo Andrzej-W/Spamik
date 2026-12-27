@@ -1,0 +1,30 @@
+@* Reports an error in displaying its content like errors from all other parts of the application, and offers to display it again.
+   Without it Blazor stops the whole page and tells about it only the console of the browser. *@
+@inherits ErrorBoundaryBase
+
+@if (CurrentException is null)
+{
+    @ChildContent
+}
+else if (!Failed.HasDelegate)
+{
+    <div class="failed">
+        <p>@Strings.DisplayFailed</p>
+        <DxButton Text="@Strings.TryAgain" RenderStyle="ButtonRenderStyle.Secondary" RenderStyleMode="ButtonRenderStyleMode.Outline"
+                  Click="Recover" />
+    </div>
+}
+
+@code {
+    /// <summary>Occurs after an error. The receiver removes the content, so nothing is displayed in its place.</summary>
+    [Parameter]
+    public EventCallback Failed { get; set; }
+
+    protected override async Task OnErrorAsync(Exception exception)
+    {
+        // The page is being rendered now, and the receiver may change it.
+        await Task.Yield();
+        await Failed.InvokeAsync();
+        ViewComponent.Report(exception);
+    }
+}

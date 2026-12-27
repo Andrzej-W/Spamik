@@ -1,0 +1,62 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <!-- The host of the web view and the icon in the notification area. -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <Product>SpamikB</Product>
+    <ApplicationIcon>Assets\SpamikB.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <SatelliteResourceLanguages>en;pl</SatelliteResourceLanguages>
+    <!-- Documentation of the libraries is not needed next to the application. -->
+    <AllowedReferenceRelatedFileExtensions>.pdb</AllowedReferenceRelatedFileExtensions>
+
+    <!--
+      CA1515: Razor components are always public, so their base class and parameters must be public too.
+      CA1812: some classes are created by the dependency injection container.
+      CA2007: the interface must continue on its own thread.
+    -->
+    <NoWarn>$(NoWarn);CA1515;CA1812;CA2007</NoWarn>
+
+    <!-- Makes the class generated from the .resx file available to the compiler. -->
+    <CoreCompileDependsOn>PrepareResourceNames;ResGen;$(CoreCompileDependsOn)</CoreCompileDependsOn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="SpamikB.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- These namespaces contain classes with names that are also used by the DevExpress library. -->
+    <Using Remove="System.Drawing" />
+    <Using Remove="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DevExpress.Blazor" />
+    <PackageReference Include="DevExpress.Images.Blazor" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebView.WindowsForms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Spamik.Shared\Spamik.Shared.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\*" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Texts of DevExpress components. The neutral file is empty, because the components contain English texts. -->
+    <EmbeddedResource Update="Resources\DevExpressTexts.resx">
+      <Generator>MSBuild:Compile</Generator>
+      <StronglyTypedFileName>$(IntermediateOutputPath)DevExpressTexts.Designer.cs</StronglyTypedFileName>
+      <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+      <StronglyTypedNamespace>SpamikB.Resources</StronglyTypedNamespace>
+      <StronglyTypedClassName>DevExpressTexts</StronglyTypedClassName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>

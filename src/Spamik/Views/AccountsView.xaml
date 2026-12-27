@@ -1,0 +1,106 @@
+<UserControl x:Class="Spamik.Views.AccountsView"
+             x:ClassModifier="internal"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:dx="http://schemas.devexpress.com/winfx/2008/xaml/core"
+             xmlns:dxe="http://schemas.devexpress.com/winfx/2008/xaml/editors"
+             xmlns:dxg="http://schemas.devexpress.com/winfx/2008/xaml/grid"
+             xmlns:dxmvvm="http://schemas.devexpress.com/winfx/2008/xaml/mvvm"
+             xmlns:res="clr-namespace:Spamik.Shared.Resources;assembly=Spamik.Shared"
+             xmlns:v="clr-namespace:Spamik.Views">
+    <DockPanel Margin="12,4,12,12">
+        <Border Margin="0,0,0,8" DockPanel.Dock="Top" Style="{StaticResource Panel}">
+            <StackPanel>
+                <TextBlock Margin="0,0,0,10"
+                           Style="{StaticResource PageTitle}"
+                           Text="{x:Static res:Strings.NavAccounts}" />
+                <WrapPanel>
+                    <dx:SimpleButton Margin="0,0,8,0"
+                                     Command="{Binding AddCommand}"
+                                     Content="{x:Static res:Strings.Add}"
+                                     Glyph="{dx:DXImage add}" />
+                    <dx:SimpleButton Margin="0,0,8,0"
+                                     Command="{Binding EditCommand}"
+                                     Content="{x:Static res:Strings.Edit}"
+                                     Glyph="{dx:DXImage edit_pen}" />
+                    <dx:SimpleButton Margin="0,0,8,0"
+                                     Command="{Binding DeleteCommand}"
+                                     Content="{x:Static res:Strings.Delete}"
+                                     Glyph="{dx:DXImage delete}" />
+                    <dx:SimpleButton Margin="0,0,8,0"
+                                     Command="{Binding MoveUpCommand}"
+                                     Content="{x:Static res:Strings.MoveUp}"
+                                     Glyph="{dx:DXImage arrow_up}" />
+                    <dx:SimpleButton Command="{Binding MoveDownCommand}"
+                                     Content="{x:Static res:Strings.MoveDown}"
+                                     Glyph="{dx:DXImage arrow_down}" />
+                </WrapPanel>
+            </StackPanel>
+        </Border>
+        <Border Style="{StaticResource FilledPanel}">
+            <Grid>
+                <dxg:GridControl CurrentItem="{Binding CurrentRow, Mode=TwoWay}" ItemsSource="{Binding Rows}" SelectionMode="None">
+                    <dxmvvm:Interaction.Behaviors>
+                        <v:TableLayoutBehavior Settings="{Binding Settings}" TableName="Accounts" />
+                    </dxmvvm:Interaction.Behaviors>
+                    <dxg:GridControl.View>
+                        <dxg:TableView AllowDragDrop="True"
+                                       AllowEditing="False"
+                                       AllowGrouping="False"
+                                       AllowSorting="False"
+                                       AllowColumnFiltering="False"
+                                       AutoWidth="True"
+                                       CompleteRecordDragDrop="OnCompleteRecordDragDrop"
+                                       DropRecord="OnDropRecord"
+                                       IsColumnMenuEnabled="False"
+                                       NavigationStyle="Row"
+                                       RowDoubleClickCommand="{Binding EditCommand, Converter={dxmvvm:ToTypedCommandConverter}}"
+                                       ShowGroupPanel="False"
+                                       ShowIndicator="False">
+                            <!-- The name of the dragged server next to the mouse pointer. -->
+                            <dxg:TableView.DragDropHintTemplate>
+                                <DataTemplate>
+                                    <Border Style="{StaticResource Panel}">
+                                        <TextBlock MaxWidth="300"
+                                                   FontSize="{StaticResource TableTextSize}"
+                                                   Text="{Binding Records[0].Name}"
+                                                   TextTrimming="CharacterEllipsis" />
+                                    </Border>
+                                </DataTemplate>
+                            </dxg:TableView.DragDropHintTemplate>
+                        </dxg:TableView>
+                    </dxg:GridControl.View>
+                    <dxg:GridColumn Width="170" FieldName="Name" Header="{x:Static res:Strings.AccountName}" />
+                    <dxg:GridColumn Width="130" FieldName="Server" Header="{x:Static res:Strings.ColumnServer}" />
+                    <dxg:GridColumn Width="200" FieldName="UserName" Header="{x:Static res:Strings.UserName}" />
+                    <dxg:GridColumn Width="80"
+                                    FieldName="IsActive"
+                                    FixedWidth="True"
+                                    Header="{x:Static res:Strings.ColumnActive}" />
+                    <dxg:GridColumn Width="130"
+                                    FieldName="AnalyzeInbox"
+                                    FixedWidth="True"
+                                    Header="{x:Static res:Strings.ColumnAnalyzeInbox}" />
+                    <dxg:GridColumn Width="260" FieldName="Status" Header="{x:Static res:Strings.ColumnStatus}" />
+                </dxg:GridControl>
+                <TextBlock MaxWidth="420"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"
+                           IsHitTestVisible="False"
+                           Text="{x:Static res:Strings.NoAccountsDescription}"
+                           TextAlignment="Center">
+                    <TextBlock.Style>
+                        <Style BasedOn="{StaticResource Hint}" TargetType="TextBlock">
+                            <Setter Property="Visibility" Value="Collapsed" />
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding IsEmpty}" Value="True">
+                                    <Setter Property="Visibility" Value="Visible" />
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </TextBlock.Style>
+                </TextBlock>
+            </Grid>
+        </Border>
+    </DockPanel>
+</UserControl>
