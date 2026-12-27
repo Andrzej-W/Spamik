@@ -5,7 +5,7 @@ Program do automatycznego usuwania spamu od znanych nadawców.
 
 ## Opis
 
-Spamik działa w zasobniku systemu Windows 11. Łączy się z serwerami IMAP, odczytuje nagłówki najnowszych wiadomości z folderu ze spamem (oraz z folderu odebrane, jeśli użytkownik tak ustawił) i usuwa te, które pasują do reguł zdefiniowanych przez użytkownika. Po zainstalowaniu program tylko zlicza trafienia. Usuwanie trzeba włączyć w ustawieniach.
+Spamik działa w zasobniku systemu Windows. Łączy się z serwerami IMAP, odczytuje nagłówki najnowszych wiadomości z folderu ze spamem (oraz z folderu odebrane, jeśli użytkownik tak ustawił) i usuwa te, które pasują do reguł zdefiniowanych przez użytkownika. Po zainstalowaniu program tylko zlicza trafienia. Usuwanie trzeba włączyć w ustawieniach.
 
 Program ma dwie wersje o takiej samej funkcjonalności. Różnią się biblioteką użytą do wyświetlania okna:
 
@@ -52,7 +52,7 @@ pwsh installer/Build-Installer.ps1 -Application SpamikB
 
 ## Wymagania
 
-Obie aplikacje działają w systemie Windows 11 (x64) i wymagają środowiska .NET Desktop Runtime 11, które instalator w razie potrzeby pobiera ze strony firmy Microsoft. SpamikB wymaga także środowiska Microsoft Edge WebView2, które jest częścią Windows 11. Jeśli go brakuje, program informuje o tym przy otwieraniu okna i proponuje otwarcie strony, z której można je pobrać. Sprawdzanie poczty działa także bez niego.
+Obie aplikacje działają w 64-bitowych (x64) systemach Windows 10 (od wersji 1607), Windows 11 i Windows Server (od wersji 2016). Wymagają środowiska .NET Desktop Runtime 11, które instalator w razie potrzeby pobiera ze strony firmy Microsoft. SpamikB wymaga także środowiska Microsoft Edge WebView2, które jest częścią Windows 11, a w starszych systemach może wymagać osobnego zainstalowania. Jeśli go brakuje, program informuje o tym przy otwieraniu okna i proponuje otwarcie strony, z której można je pobrać. Sprawdzanie poczty działa także bez niego.
 
 ## Dane
 

@@ -1,6 +1,6 @@
 # Wymagania ogólne
 
-Napisz program Spamik w języku C# z wykorzystaniem .NET 11, który będzie mógł być używany w systemie Windows 11 (x64). Program jest przeznaczony do użytku prywatnego: dla mnie i ewentualnie kilku znajomych, bez publicznej dystrybucji.
+Napisz program Spamik w języku C# z wykorzystaniem .NET 11, który będzie mógł być używany w 64-bitowych (x64) systemach Windows 10 (od wersji 1607), Windows 11 i Windows Server (od wersji 2016). Program jest przeznaczony do użytku prywatnego: dla mnie i ewentualnie kilku znajomych, bez publicznej dystrybucji.
 
 Program ma mieć dwie wersje o takiej samej funkcjonalności: `Spamik` z interfejsem użytkownika w WPF i `SpamikB` z interfejsem w technologii Blazor Hybrid. Jeśli w opisie nie zaznaczono inaczej, dotyczy on obu wersji.
 
@@ -11,7 +11,7 @@ Program ma służyć do automatycznego kasowania spamu od znanych nadawców, tzn
 ## Technologia i wygląd
 
 - Interfejs użytkownika ma być zbudowany z komponentów firmy DevExpress: w programie Spamik z komponentów WPF, a w programie SpamikB z komponentów Blazor. W razie potrzeby można używać pakietów NuGet, np. MailKit do obsługi poczty i Markdig do odczytywania tekstów pomocy.
-- Komponenty Blazor mają być wyświetlane w oknie WinForms. Tak jak w programie Spamik ikona w zasobniku i jej menu pochodzą z WinForms, a program nie wymaga innego środowiska niż .NET Desktop Runtime i Microsoft Edge WebView2, które jest częścią systemu Windows 11.
+- Komponenty Blazor mają być wyświetlane w oknie WinForms. Tak jak w programie Spamik ikona w zasobniku i jej menu pochodzą z WinForms, a program nie wymaga innego środowiska niż .NET Desktop Runtime i Microsoft Edge WebView2, które jest częścią systemu Windows 11, a w starszych systemach może wymagać osobnego zainstalowania.
 - Logika programu (poczta, reguły, statystyki, szyfrowanie, pliki) ma być w osobnym projekcie `Spamik.Core`, niezależnym od interfejsu użytkownika. Projekt `Spamik.Shared` ma zawierać wszystko, co mogą współdzielić obie aplikacje: ikonę w zasobniku i jej menu, analizę parametrów uruchomienia, pilnowanie jednej kopii programu, automatyczne uruchamianie, teksty (także pomocy) i modele widoków. W projektach `Spamik` i `SpamikB` ma pozostać tylko to, co zależy od biblioteki interfejsu.
 - Testy automatyczne mają być napisane z wykorzystaniem NUnit. Obsługa poczty ma być testowana na serwerze IMAP działającym wewnątrz testów, a komponenty Blazor za pomocą bUnit.
 - Wygląd programu SpamikB ma być zbliżony do programu Spamik, ale nie musi być identyczny. Do rozmieszczania elementów mają służyć mechanizmy układu z biblioteki (np. `DxGridLayout`, `DxFormLayout`, `DxSplitter`), a nie współrzędne w pikselach.
@@ -26,7 +26,7 @@ Program ma służyć do automatycznego kasowania spamu od znanych nadawców, tzn
 
 - Program po uruchomieniu ma wyświetlić jedynie ikonę w zasobniku (tray). Wyjątek: jeśli nie skonfigurowano jeszcze żadnego serwera pocztowego, okno ma się otworzyć samo.
 - Pojedyncze kliknięcie ikony lewym przyciskiem myszy ma wyświetlać okno programu. Kliknięcie prawym przyciskiem ma wyświetlić menu z dwoma pozycjami: `Zamknij` oraz `Otwórz`. Funkcja `Zamknij` ma zakończyć działanie programu bez wyświetlania żadnego pytania. Funkcja `Otwórz` ma wyświetlić okno programu.
-- Menu ikony ma wyglądać tak samo w obu programach: okienko z zaokrąglonymi rogami, w kolorach wybranego motywu, z wyraźnymi, kolorowymi ikonami. Ma się otwierać z prawej strony wskaźnika myszy, z rogiem dokładnie przy wskaźniku: pod nim albo, gdy na dole ekranu brakuje miejsca, nad nim. Tylko przy prawej krawędzi ekranu ma się otwierać z lewej strony wskaźnika.
+- Menu ikony ma wyglądać tak samo w obu programach: okienko z zaokrąglonymi rogami (w systemach starszych niż Windows 11 z prostymi), w kolorach wybranego motywu, z wyraźnymi, kolorowymi ikonami. Ma się otwierać z prawej strony wskaźnika myszy, z rogiem dokładnie przy wskaźniku: pod nim albo, gdy na dole ekranu brakuje miejsca, nad nim. Tylko przy prawej krawędzi ekranu ma się otwierać z lewej strony wskaźnika.
 - Określenia lewy i prawy przycisk myszy dotyczą standardowego ustawienia przycisków. Jeśli w systemie Windows zamieniono ich funkcje, ma to być brane pod uwagę.
 - Zamknięcie okna przyciskiem X ma je tylko ukryć, a program ma nadal działać w zasobniku. Ukryty program nie może być widoczny na liście programów, np. podczas naciskania klawiszy `Alt`+`Tab`.
 - Podpowiedź ikony w zasobniku ma pokazywać wynik ostatniego sprawdzania poczty. Błędy połączenia i logowania mają być widoczne jako ikona z ostrzeżeniem i opis w podpowiedzi oraz jako pasek ostrzeżenia w oknie.
@@ -191,6 +191,7 @@ Każda z aplikacji ma mieć własny instalator. Można je zainstalować na tym s
 
 ## Instalacja i aktualizacja
 
+- Instalator ma działać w systemie Windows w wersji co najmniej 10.0.14393, czyli w Windows 10 1607, Windows Server 2016 i nowszych. W starszym systemie ma o tym poinformować i niczego nie instalować.
 - Użytkownik wybiera, czy program ma być zainstalowany tylko dla bieżącego użytkownika (bez uprawnień administratora), czy dla wszystkich użytkowników.
 - Podczas instalacji ma być dostępna opcja: "Czy automatycznie uruchamiać program po zalogowaniu użytkownika?". Domyślnie ma być zaznaczona. Tworzy ona skrót w folderze Autostart.
 - Zainstalowanie aplikacji ma dodać odpowiedni wpis w menu Start systemu Windows.

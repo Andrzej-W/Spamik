@@ -28,7 +28,8 @@ OutputBaseFilename={#AppName}-{#AppVersion}-setup
 Compression=lzma2/max
 SolidCompression=yes
 WizardStyle=modern dynamic
-MinVersion=10.0.22000
+; Windows 10 version 1607 and Windows Server 2016.
+MinVersion=10.0.14393
 ArchitecturesAllowed=x64os
 ArchitecturesInstallIn64BitMode=x64os
 ; The user chooses between an installation for all users, which needs administrator rights, and only for the current one.

@@ -16,10 +16,13 @@ internal static class Theme
 
     public static bool IsDark => selected.IsDark();
 
+    /// <summary>
+    /// The browser is told about the dark mode of Windows, because it does not notice it in the oldest versions.
+    /// </summary>
     public static CoreWebView2PreferredColorScheme BrowserScheme => selected switch
     {
-        InterfaceTheme.Dark => CoreWebView2PreferredColorScheme.Dark,
         InterfaceTheme.Light => CoreWebView2PreferredColorScheme.Light,
+        _ when IsDark => CoreWebView2PreferredColorScheme.Dark,
         _ => CoreWebView2PreferredColorScheme.Auto,
     };
 
@@ -34,11 +37,9 @@ internal static class Theme
         Refresh();
     }
 
-    /// <summary>Changes the colors of Windows Forms controls. Must be called again after a change in Windows.</summary>
-    public static void Refresh() => Application.SetColorMode(selected switch
-    {
-        InterfaceTheme.Dark => SystemColorMode.Dark,
-        InterfaceTheme.Light => SystemColorMode.Classic,
-        _ => SystemColorMode.System,
-    });
+    /// <summary>
+    /// Changes the colors of Windows Forms controls. Must be called again after a change in Windows.
+    /// <see cref="SystemColorMode.System" /> is not used, because before Windows 11 it is always light.
+    /// </summary>
+    public static void Refresh() => Application.SetColorMode(IsDark ? SystemColorMode.Dark : SystemColorMode.Classic);
 }

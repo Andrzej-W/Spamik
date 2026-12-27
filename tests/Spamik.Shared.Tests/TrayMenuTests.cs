@@ -67,4 +67,13 @@ internal sealed class TrayMenuTests
     [TestCase(InterfaceTheme.Light, false)]
     public void Selected_theme_does_not_depend_on_Windows(InterfaceTheme theme, bool isDark) =>
         Assert.That(theme.IsDark(), Is.EqualTo(isDark));
+
+    /// <summary>Windows Forms reads the same setting, but only in Windows 11.</summary>
+    [Test]
+    public void Theme_of_Windows_is_the_same_as_in_Windows_Forms()
+    {
+        Assume.That(OperatingSystem.IsWindowsVersionAtLeast(10, 0, 22000));
+
+        Assert.That(InterfaceTheme.Windows.IsDark(), Is.EqualTo(Application.SystemColorMode == SystemColorMode.Dark));
+    }
 }

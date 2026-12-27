@@ -13,7 +13,7 @@ internal static class Program
         // is running. This creates a hidden window, and then the mode of handling exceptions cannot be changed.
         Application.SetUnhandledExceptionMode(UnhandledExceptionMode.CatchException);
         ApplicationConfiguration.Initialize();
-        Application.SetColorMode(SystemColorMode.System);
+        Theme.Refresh();
 
         // The common code returns to this thread through the context, which would otherwise appear with the first control.
         using var context = new WindowsFormsSynchronizationContext();
